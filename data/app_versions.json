@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T02:31:18Z",
+  "lastUpdated": "2026-11-30T13:05:29Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -593,8 +593,8 @@
       "slug": "android-studio/windows",
       "name": "Android Studio",
       "platform": "windows",
-      "version": "2026.2.2.10",
-      "installerUrl": "https://edgedl.me.gvt1.com/android/studio/install/2026.2.2.10/android-studio-rabbit2-patch2-windows.exe"
+      "version": "2026.2.2.11",
+      "installerUrl": "https://edgedl.me.gvt1.com/android/studio/install/2026.2.2.11/android-studio-rabbit2-patch3-windows.exe"
     },
     {
       "slug": "anka-virtualization/darwin",
@@ -824,8 +824,8 @@
       "slug": "autohotkey/windows",
       "name": "AutoHotkey",
       "platform": "windows",
-      "version": "2.0.32",
-      "installerUrl": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.32/AutoHotkey_2.0.32_setup.exe"
+      "version": "2.0.33",
+      "installerUrl": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.33/AutoHotkey_2.0.33_setup.exe"
     },
     {
       "slug": "autopsy/windows",
@@ -866,8 +866,8 @@
       "slug": "aws-cli/windows",
       "name": "AWS Command Line Interface v2",
       "platform": "windows",
-      "version": "2.42.5",
-      "installerUrl": "https://awscli.amazonaws.com/AWSCLIV2-2.42.5.msi"
+      "version": "2.42.6",
+      "installerUrl": "https://awscli.amazonaws.com/AWSCLIV2-2.42.6.msi"
     },
     {
       "slug": "aws-sam-cli/windows",
@@ -1552,8 +1552,8 @@
       "slug": "cato-enterprise-browser/windows",
       "name": "Cato Enterprise Browser",
       "platform": "windows",
-      "version": "1.3.2647.194",
-      "installerUrl": "https://clients.catonetworks.com/windows_enterprise_browser/1.3.2647.194/CatoBrowser.exe"
+      "version": "1.4.2648.211",
+      "installerUrl": "https://clients.catonetworks.com/windows_enterprise_browser/1.4.2648.211/CatoBrowser.exe"
     },
     {
       "slug": "cavalry/darwin",
@@ -1874,8 +1874,8 @@
       "slug": "clop/darwin",
       "name": "Clop",
       "platform": "darwin",
-      "version": "3.7.9",
-      "installerUrl": "https://files.lowtechguys.com/releases/Clop-3.7.9.dmg"
+      "version": "3.8.0",
+      "installerUrl": "https://files.lowtechguys.com/releases/Clop-3.8.0.dmg"
     },
     {
       "slug": "cloudflare-warp/darwin",
@@ -2056,8 +2056,8 @@
       "slug": "cork/darwin",
       "name": "Cork",
       "platform": "darwin",
-      "version": "2.1.2",
-      "installerUrl": "https://corkmac.app/RLS/2.1.2/Cork.zip"
+      "version": "2.1.2.1",
+      "installerUrl": "https://corkmac.app/RLS/2.1.2.1/Cork.zip"
     },
     {
       "slug": "coteditor/darwin",
@@ -2294,8 +2294,8 @@
       "slug": "datadog-agent/windows",
       "name": "Datadog Agent",
       "platform": "windows",
-      "version": "7.85.4.0",
-      "installerUrl": "https://s3.amazonaws.com/ddagent-windows-stable/ddagent-cli-7.85.4.msi"
+      "version": "7.86.0.0",
+      "installerUrl": "https://s3.amazonaws.com/ddagent-windows-stable/ddagent-cli-7.86.0.msi"
     },
     {
       "slug": "dataflare/darwin",
@@ -2536,6 +2536,13 @@
       "installerUrl": "https://windsurf-stable.codeiumdata.com/darwin-arm64-dmg/stable/a165b2eb0a68542b92a3c89cc68b4700e819a409/Devin-darwin-arm64-3.14.30833.dmg"
     },
     {
+      "slug": "devin-desktop/windows",
+      "name": "Devin Desktop",
+      "platform": "windows",
+      "version": "3.15.14",
+      "installerUrl": "https://windsurf-stable.codeiumdata.com/win32-x64/stable/cfa79668e1a5e000e036cea74fc23449b0aedec3-c16c32bf7d9d42345cd0c798c527a68e/DevinSetup-x64-3.15.14.exe"
+    },
+    {
       "slug": "devknife/darwin",
       "name": "DevKnife",
       "platform": "darwin",
@@ -2624,7 +2631,7 @@
       "name": "Dialpad",
       "platform": "windows",
       "version": "2611.1.1",
-      "installerUrl": "https://download.dialpad.com/win32/x64/DialpadSetup_x64.exe"
+      "installerUrl": "https://download.dialpad.com/win32/x64/DialpadSetup-2611.1.1_x64.exe"
     },
     {
       "slug": "dictionaries/darwin",
@@ -2994,8 +3001,8 @@
       "slug": "eclipse-temurin-jdk-8/windows",
       "name": "Eclipse Temurin JDK 8",
       "platform": "windows",
-      "version": "8.0.512.9",
-      "installerUrl": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jdk_x64_windows_hotspot_8u512b09.msi"
+      "version": "8.0.514.1",
+      "installerUrl": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_x64_windows_hotspot_8u514b01.msi"
     },
     {
       "slug": "eclipse-temurin-jre-11/windows",
@@ -3022,8 +3029,8 @@
       "slug": "eclipse-temurin-jre-8/windows",
       "name": "Eclipse Temurin JRE 8",
       "platform": "windows",
-      "version": "8.0.512.9",
-      "installerUrl": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jre_x64_windows_hotspot_8u512b09.msi"
+      "version": "8.0.514.1",
+      "installerUrl": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_x64_windows_hotspot_8u514b01.msi"
     },
     {
       "slug": "egnyte-webedit/windows",
@@ -3456,22 +3463,22 @@
       "slug": "firefox@nightly-arm64/windows",
       "name": "Mozilla Firefox Nightly (ARM64)",
       "platform": "windows",
-      "version": "163.2611.2709.0",
-      "installerUrl": "https://ftp.mozilla.org/pub/firefox/nightly/2026/11/2026-11-27-09-51-22-mozilla-central/firefox-163.0a1.multi.win64-aarch64.installer.msix"
+      "version": "163.2611.2909.0",
+      "installerUrl": "https://ftp.mozilla.org/pub/firefox/nightly/2026/11/2026-11-29-09-19-50-mozilla-central/firefox-163.0a1.multi.win64-aarch64.installer.msix"
     },
     {
       "slug": "firefox@nightly/darwin",
       "name": "Mozilla Firefox Nightly",
       "platform": "darwin",
       "version": "163.0a1",
-      "installerUrl": "https://ftp.mozilla.org/pub/firefox/nightly/2026/11/2026-11-28-08-32-09-mozilla-central/firefox-163.0a1.en-US.mac.dmg"
+      "installerUrl": "https://ftp.mozilla.org/pub/firefox/nightly/2026/11/2026-11-29-21-35-59-mozilla-central/firefox-163.0a1.en-US.mac.dmg"
     },
     {
       "slug": "firefox@nightly/windows",
       "name": "Mozilla Firefox Nightly",
       "platform": "windows",
-      "version": "163.2611.2709.0",
-      "installerUrl": "https://ftp.mozilla.org/pub/firefox/nightly/2026/11/2026-11-27-09-51-22-mozilla-central/firefox-163.0a1.multi.win64.installer.msix"
+      "version": "163.2611.2909.0",
+      "installerUrl": "https://ftp.mozilla.org/pub/firefox/nightly/2026/11/2026-11-29-09-19-50-mozilla-central/firefox-163.0a1.multi.win64.installer.msix"
     },
     {
       "slug": "fission/darwin",
@@ -3519,8 +3526,8 @@
       "slug": "flux-app/darwin",
       "name": "f.lux",
       "platform": "darwin",
-      "version": "42.2",
-      "installerUrl": "https://justgetflux.com/mac/Flux42.2.zip"
+      "version": "42.5",
+      "installerUrl": "https://justgetflux.com/mac/Flux42.5.zip"
     },
     {
       "slug": "flycut/darwin",
@@ -4303,8 +4310,8 @@
       "slug": "hive-app/darwin",
       "name": "Hive",
       "platform": "darwin",
-      "version": "1.3.5",
-      "installerUrl": "https://github.com/morapelker/hive/releases/download/v1.3.5/Hive-1.3.5-arm64.dmg"
+      "version": "1.3.7",
+      "installerUrl": "https://github.com/morapelker/hive/releases/download/v1.3.7/Hive-1.3.7-arm64.dmg"
     },
     {
       "slug": "home-assistant/darwin",
@@ -4492,8 +4499,8 @@
       "slug": "iina/darwin",
       "name": "IINA",
       "platform": "darwin",
-      "version": "1.5.1",
-      "installerUrl": "https://dl.iina.io/IINA.v1.5.1.dmg"
+      "version": "1.5.2",
+      "installerUrl": "https://dl.iina.io/IINA.v1.5.2.dmg"
     },
     {
       "slug": "imageglass/windows",
@@ -5199,7 +5206,7 @@
       "slug": "logi-options+/darwin",
       "name": "Logi Options+",
       "platform": "darwin",
-      "version": "3.0.1024647",
+      "version": "2.9.1013853",
       "installerUrl": "https://download01.logi.com/web/ftp/pub/techsupport/optionsplus/logioptionsplus_installer.zip"
     },
     {
@@ -5241,8 +5248,8 @@
       "slug": "lookaway/darwin",
       "name": "LookAway",
       "platform": "darwin",
-      "version": "2.5.0",
-      "installerUrl": "https://github.com/mysticalbits/lookaway-releases/releases/download/2.5.0/LookAway.dmg"
+      "version": "2.5.1",
+      "installerUrl": "https://github.com/mysticalbits/lookaway-releases/releases/download/2.5.1/LookAway.dmg"
     },
     {
       "slug": "loom/darwin",
@@ -5906,8 +5913,8 @@
       "slug": "modern-csv/darwin",
       "name": "Modern CSV",
       "platform": "darwin",
-      "version": "3.0",
-      "installerUrl": "https://www.moderncsv.com/release/ModernCSV-Mac-v3.0.dmg"
+      "version": "3.0.1",
+      "installerUrl": "https://www.moderncsv.com/release/ModernCSV-Mac-v3.0.1.dmg"
     },
     {
       "slug": "mongodb-compass/darwin",
@@ -6634,8 +6641,8 @@
       "slug": "opencode-desktop/darwin",
       "name": "OpenCode",
       "platform": "darwin",
-      "version": "2.4.2",
-      "installerUrl": "https://opencode.ai/files/bin/2.4.2/opencode-desktop-mac-arm64.dmg"
+      "version": "2.4.3",
+      "installerUrl": "https://opencode.ai/files/bin/2.4.3/opencode-desktop-mac-arm64.dmg"
     },
     {
       "slug": "openinterminal/darwin",
@@ -6928,8 +6935,8 @@
       "slug": "pika/darwin",
       "name": "Pika",
       "platform": "darwin",
-      "version": "2.0.3",
-      "installerUrl": "https://github.com/superhighfives/pika/releases/download/2.0.3/Pika-2.0.3.dmg"
+      "version": "2.1.0",
+      "installerUrl": "https://github.com/superhighfives/pika/releases/download/2.1.0/Pika-2.1.0.dmg"
     },
     {
       "slug": "piphero/darwin",
@@ -7467,8 +7474,8 @@
       "slug": "qgis@ltr/darwin",
       "name": "QGIS LTR",
       "platform": "darwin",
-      "version": "3.44.15",
-      "installerUrl": "https://download.qgis.org/downloads/macos/ltr/qgis_ltr_final-3_44_15.dmg"
+      "version": "3.44.16",
+      "installerUrl": "https://download.qgis.org/downloads/macos/ltr/qgis_ltr_final-3_44_16.dmg"
     },
     {
       "slug": "qgis@ltr/windows",
@@ -7649,8 +7656,8 @@
       "slug": "recut/darwin",
       "name": "Recut",
       "platform": "darwin",
-      "version": "5.1.1",
-      "installerUrl": "https://updates.getrecut.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mjg5LCJwdXIiOiJibG9iX2lkIn19--a78484f8d70c77cedd71ddb6ae851907a6e354d7/Recut_5.1.1_universal.dmg"
+      "version": "5.1.2",
+      "installerUrl": "https://updates.getrecut.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mjk5LCJwdXIiOiJibG9iX2lkIn19--d314563aeb70e3749b1eb2e2de7750719e71576a/Recut_5.1.2_universal.dmg"
     },
     {
       "slug": "redcine-x-pro/darwin",
@@ -7845,7 +7852,7 @@
       "slug": "rocket-typist/darwin",
       "name": "Rocket Typist",
       "platform": "darwin",
-      "version": "3.4.2",
+      "version": "3.5",
       "installerUrl": "https://witt-software.com/downloads/rockettypist/Rocket%20Typist.dmg"
     },
     {
@@ -8566,36 +8573,36 @@
       "slug": "sqlpro-for-mssql/darwin",
       "name": "SQLPro for MSSQL",
       "platform": "darwin",
-      "version": "2026.301",
-      "installerUrl": "https://d3fwkemdw8spx3.cloudfront.net/mssql/SQLProMSSQL.2026.301.app.zip"
+      "version": "2026.331",
+      "installerUrl": "https://d3fwkemdw8spx3.cloudfront.net/mssql/SQLProMSSQL.2026.331.dmg"
     },
     {
       "slug": "sqlpro-for-mysql/darwin",
       "name": "SQLPro for MySQL",
       "platform": "darwin",
-      "version": "2026.301",
-      "installerUrl": "https://d3fwkemdw8spx3.cloudfront.net/mysql/SQLProMySQL.2026.301.app.zip"
+      "version": "2026.331",
+      "installerUrl": "https://d3fwkemdw8spx3.cloudfront.net/mysql/SQLProMySQL.2026.331.dmg"
     },
     {
       "slug": "sqlpro-for-postgres/darwin",
       "name": "SQLPro for Postgres",
       "platform": "darwin",
-      "version": "2026.301",
-      "installerUrl": "https://d3fwkemdw8spx3.cloudfront.net/postgres/SQLProPostgres.2026.301.app.zip"
+      "version": "2026.331",
+      "installerUrl": "https://d3fwkemdw8spx3.cloudfront.net/postgres/SQLProPostgres.2026.331.dmg"
     },
     {
       "slug": "sqlpro-for-sqlite/darwin",
       "name": "SQLPro for SQLite",
       "platform": "darwin",
-      "version": "2026.301",
-      "installerUrl": "https://d3fwkemdw8spx3.cloudfront.net/sqlite/SQLProSQLite.2026.301.2.app.zip"
+      "version": "2026.331",
+      "installerUrl": "https://d3fwkemdw8spx3.cloudfront.net/sqlite/SQLProSQLite.2026.331.dmg"
     },
     {
       "slug": "sqlpro-studio/darwin",
       "name": "SQLPro Studio",
       "platform": "darwin",
-      "version": "2026.301",
-      "installerUrl": "https://d3fwkemdw8spx3.cloudfront.net/studio/SQLProStudio.2026.301.3.app.zip"
+      "version": "2026.331",
+      "installerUrl": "https://d3fwkemdw8spx3.cloudfront.net/studio/SQLProStudio.2026.331.dmg"
     },
     {
       "slug": "squash/darwin",
@@ -8636,8 +8643,8 @@
       "slug": "stats/darwin",
       "name": "Stats",
       "platform": "darwin",
-      "version": "3.1.1",
-      "installerUrl": "https://github.com/exelban/stats/releases/download/v3.1.1/Stats.dmg"
+      "version": "3.1.2",
+      "installerUrl": "https://github.com/exelban/stats/releases/download/v3.1.2/Stats.dmg"
     },
     {
       "slug": "steam/darwin",
@@ -8973,7 +8980,7 @@
       "name": "Telegram",
       "platform": "darwin",
       "version": "13.3.0",
-      "installerUrl": "https://osx.telegram.org/updates/Telegram-13.3.0.283602.app.zip"
+      "installerUrl": "https://osx.telegram.org/updates/Telegram-13.3.0.283603.app.zip"
     },
     {
       "slug": "telegram/windows",
@@ -9575,7 +9582,7 @@
       "name": "Visual Paradigm",
       "platform": "darwin",
       "version": "18.1",
-      "installerUrl": "https://eu8.dl.visual-paradigm.com/visual-paradigm/vp18.1/20261101/Visual_Paradigm_18_1_20261101_OSX_AArch64.dmg"
+      "installerUrl": "https://www.visual-paradigm.com/downloads/vp18.1/Visual_Paradigm_18_1_OSX_AArch64.dmg"
     },
     {
       "slug": "visual-studio-2022-community/windows",
@@ -9956,13 +9963,6 @@
       "installerUrl": "https://github.com/Windscribe/Desktop-App/releases/download/v2.25.8/Windscribe_2.25.8_amd64.exe"
     },
     {
-      "slug": "windsurf/windows",
-      "name": "Windsurf",
-      "platform": "windows",
-      "version": "2.3.15",
-      "installerUrl": "https://windsurf-stable.codeiumdata.com/win32-x64/stable/c46c49e94b4d3f41181204d59809d8f1b2c48d68/WindsurfSetup-x64-2.3.15.exe"
-    },
-    {
       "slug": "winlogbeat/windows",
       "name": "Winlogbeat",
       "platform": "windows",
@@ -10267,8 +10267,8 @@
       "slug": "zen/darwin",
       "name": "Zen Browser",
       "platform": "darwin",
-      "version": "1.24.3b",
-      "installerUrl": "https://github.com/zen-browser/desktop/releases/download/1.24.3b/zen.macos-universal.dmg"
+      "version": "1.25b",
+      "installerUrl": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.macos-universal.dmg"
     },
     {
       "slug": "zeplin/darwin",
