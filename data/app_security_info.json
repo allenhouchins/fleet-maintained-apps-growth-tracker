@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T02:34:35Z",
+  "lastUpdated": "2026-11-30T13:26:54Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -866,14 +866,14 @@
     {
       "slug": "android-studio/windows",
       "name": "Android Studio",
-      "version": "2026.2.2.10",
-      "sha256": "0134413486f97a31ba42f12281e759f9c5985040a966898c8388fb05f01dc7b9",
+      "version": "2026.2.2.11",
+      "sha256": "0e790c951d19e34e1cf4dbbeb7441c18e445bf594be08c9176b150229134c7fd",
       "publisher": "CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0B50CF246B263EFD85A729315158F3FF",
       "thumbprint": "607A3EDAA64933E94422FC8F0C80388E0590986C",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-22T08:13:54Z"
+      "lastUpdated": "2026-11-30T13:26:54Z"
     },
     {
       "slug": "anka-virtualization/darwin",
@@ -14968,28 +14968,6 @@
       "thumbprint": "3B0322CF15A028A8A61FE9AE9CB5DF00E39BBF8B",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
       "lastUpdated": "2026-11-21T00:19:52Z"
-    },
-    {
-      "slug": "windsurf/darwin",
-      "name": "Windsurf",
-      "version": "2.3.15",
-      "sha256": "4691b857cef923f209652a346cdba42dc31e50be7602bd6dc59bdef953955d96",
-      "cdhash": "aa883605d74ac144245f6b8144a86be839f5e49d",
-      "signingId": "83Z2LHX6XW:com.exafunction.windsurf",
-      "teamId": "83Z2LHX6XW",
-      "lastUpdated": "2026-05-29T04:34:42Z"
-    },
-    {
-      "slug": "windsurf/windows",
-      "name": "Windsurf",
-      "version": "2.3.15",
-      "sha256": "d30ff9c6a490597aac354746b689335587f6bf8da671b935e8d1be51b3825d15",
-      "publisher": "CN=\"Exafunction, Inc.\", O=\"Exafunction, Inc.\", L=Mountain View, S=California, C=US",
-      "issuer": "CN=Microsoft ID Verified CS AOC CA 03, O=Microsoft Corporation, C=US",
-      "serialNumber": "3300015E9BA4ECBE3A8EDD7419000000015E9B",
-      "thumbprint": "B8612EF7E0B7BC4121F3832298C6DB2FAA12F6CA",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-05-29T04:38:09Z"
     },
     {
       "slug": "winlogbeat/windows",
