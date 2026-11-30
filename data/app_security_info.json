@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T13:26:54Z",
+  "lastUpdated": "2026-11-30T13:29:05Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -1210,9 +1210,9 @@
     {
       "slug": "autohotkey/windows",
       "name": "AutoHotkey",
-      "version": "2.0.32",
-      "sha256": "e65a99001b9c4c4336b464cae77bb32b793a582dbcbcbd349606412df5226a7d",
-      "lastUpdated": "2026-11-24T04:52:40Z"
+      "version": "2.0.33",
+      "sha256": "1c732251b7fa979f243b49223c1fbde510ebce4c2ec54e0f85fb1625368095d8",
+      "lastUpdated": "2026-11-30T13:26:58Z"
     },
     {
       "slug": "autopsy/windows",
@@ -1270,14 +1270,14 @@
     {
       "slug": "aws-cli/windows",
       "name": "AWS Command Line Interface v2",
-      "version": "2.42.5",
-      "sha256": "2f18c4a8680a577aad31b233c76974b208519040a5ba4e1180544e5ac85b4527",
+      "version": "2.42.6",
+      "sha256": "d2aa5124704b3fcd3ddf3da923b37aa427199d4507067ae53cc3e9c5a270ff80",
       "publisher": "CN=\"Amazon Web Services, Inc.\", OU=AWS, O=\"Amazon Web Services, Inc.\", L=Seattle, S=Washington, C=US, SERIALNUMBER=4152954, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0590C4CF0DB014199953A68CFCE9B0E7",
       "thumbprint": "81A9EFB93199F2C7441EE14050360EDAB7E8242A",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-28T05:01:54Z"
+      "lastUpdated": "2026-11-30T13:27:29Z"
     },
     {
       "slug": "aws-sam-cli/windows",
@@ -2292,14 +2292,14 @@
     {
       "slug": "cato-enterprise-browser/windows",
       "name": "Cato Enterprise Browser",
-      "version": "1.3.2647.194",
-      "sha256": "ab0685e68e28afdd3afe5307aee49b2cd386ebb95e1b25b81ca47eb5de91ee4e",
+      "version": "1.4.2648.211",
+      "sha256": "76a3ee2e529b2b1c718a12139760fdb7aba304dcb4276db1745b65c978c3b399",
       "publisher": "CN=Cato Networks LTD., O=Cato Networks LTD., L=Tel Aviv-Yafo, C=IL, SERIALNUMBER=515196723, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=IL",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "041B760FCC10523DD1828503F5E00E62",
       "thumbprint": "3C92BB4607AC0308654BBA67BE3F8B49E3B16892",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-24T13:32:47Z"
+      "lastUpdated": "2026-11-30T13:27:44Z"
     },
     {
       "slug": "cavalry/darwin",
@@ -3404,14 +3404,14 @@
     {
       "slug": "datadog-agent/windows",
       "name": "Datadog Agent",
-      "version": "7.85.4.0",
-      "sha256": "8e3d04767d6273c1414523aeaa015f81ffffbcbd5d696a6393f223e41cbbcb30",
+      "version": "7.86.0.0",
+      "sha256": "b6c20242eba2e26a52972d2d1070923d36e91113a8e54acb157b5b9433b96b1f",
       "publisher": "CN=\"Datadog, Inc.\", O=\"Datadog, Inc.\", L=New York, S=New York, C=US, SERIALNUMBER=4832851, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0D7EC899FD69D9A241A912ED9B3D1C39",
       "thumbprint": "A0FB7BEE153FE31431062731306903B3A5CB1824",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-19T17:44:25Z"
+      "lastUpdated": "2026-11-30T13:28:32Z"
     },
     {
       "slug": "dataflare/darwin",
@@ -3775,6 +3775,18 @@
       "signingId": "83Z2LHX6XW:com.exafunction.windsurf",
       "teamId": "83Z2LHX6XW",
       "lastUpdated": "2026-11-21T06:05:33Z"
+    },
+    {
+      "slug": "devin-desktop/windows",
+      "name": "Devin Desktop",
+      "version": "3.15.14",
+      "sha256": "3406c7a1cb330f5dd302addee3577209236780480eb5e233a46ed8d77fe76d6d",
+      "publisher": "CN=\"Exafunction, Inc.\", O=\"Exafunction, Inc.\", L=Mountain View, S=California, C=US",
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000B1616BA74CEFFF9AFCDCD0000000B1616",
+      "thumbprint": "BF7C6F98849ACE1B7E46D4D3163F7D9DAA591FF3",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-11-30T13:28:41Z"
     },
     {
       "slug": "devknife/darwin",
@@ -4489,14 +4501,14 @@
     {
       "slug": "eclipse-temurin-jdk-8/windows",
       "name": "Eclipse Temurin JDK 8",
-      "version": "8.0.512.9",
-      "sha256": "86f2dd6fbb080c5d349be12b441c4b0d715558a9f27b019384801db2384b4ff3",
+      "version": "8.0.514.1",
+      "sha256": "df9317b34eac371ed88812edb0cc48f04449d0a039b46334bbb1ebbcb49551bd",
       "publisher": "CN=Eclipse Foundation, O=Eclipse Foundation, L=Bruxelles, C=BE",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0E8BFB0BA3ADBC5D86A958D792B7BE25",
       "thumbprint": "F621CFCD35923BF836B2C2AED71EE689262AFE5D",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-05T20:19:03Z"
+      "lastUpdated": "2026-11-30T13:28:51Z"
     },
     {
       "slug": "eclipse-temurin-jre-11/windows",
@@ -4537,14 +4549,14 @@
     {
       "slug": "eclipse-temurin-jre-8/windows",
       "name": "Eclipse Temurin JRE 8",
-      "version": "8.0.512.9",
-      "sha256": "ad8b6305f6746f0180fdf440703761e0c3c60648f33936991d260e01ff5f769a",
+      "version": "8.0.514.1",
+      "sha256": "3603635e57d537533be3c644d2d58a7157dca7ab8d9498b312ec960bdcaba61b",
       "publisher": "CN=Eclipse Foundation, O=Eclipse Foundation, L=Bruxelles, C=BE",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0E8BFB0BA3ADBC5D86A958D792B7BE25",
       "thumbprint": "F621CFCD35923BF836B2C2AED71EE689262AFE5D",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-05T20:19:08Z"
+      "lastUpdated": "2026-11-30T13:28:56Z"
     },
     {
       "slug": "egnyte-webedit/windows",
@@ -5196,14 +5208,14 @@
     {
       "slug": "firefox@nightly-arm64/windows",
       "name": "Mozilla Firefox Nightly (ARM64)",
-      "version": "163.2611.2709.0",
-      "sha256": "8344aa7d07a34355bb19a8baac6cdc6820163af1d890cad8eed25d8a50648bde",
+      "version": "163.2611.2909.0",
+      "sha256": "0857e63450ca60ff0efec7373383ded71f8bd449c759db839f418cf6390ec312",
       "publisher": "CN=Mozilla Corporation, OU=Firefox Engineering Operations, O=Mozilla Corporation, L=San Francisco, S=California, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0F0EF7C2D819273E8C13F016D2E09B25",
       "thumbprint": "6663D5C4FDAF9EFD5F823A26C9C410DC9928C44A",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-28T05:02:57Z"
+      "lastUpdated": "2026-11-30T13:29:00Z"
     },
     {
       "slug": "firefox@nightly/darwin",
@@ -5218,14 +5230,14 @@
     {
       "slug": "firefox@nightly/windows",
       "name": "Mozilla Firefox Nightly",
-      "version": "163.2611.2709.0",
-      "sha256": "93b94d536c9632cc43d1e0469267570916fc01175250488f0e296205227f38e0",
+      "version": "163.2611.2909.0",
+      "sha256": "dab0b272bbfd745dc76d71be86903281250c2373d93f47dcbe3cd5a058c64550",
       "publisher": "CN=Mozilla Corporation, OU=Firefox Engineering Operations, O=Mozilla Corporation, L=San Francisco, S=California, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0F0EF7C2D819273E8C13F016D2E09B25",
       "thumbprint": "6663D5C4FDAF9EFD5F823A26C9C410DC9928C44A",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-28T05:03:04Z"
+      "lastUpdated": "2026-11-30T13:29:05Z"
     },
     {
       "slug": "fission/darwin",
