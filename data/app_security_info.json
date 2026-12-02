@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T21:29:10Z",
+  "lastUpdated": "2026-12-02T21:31:46Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -8465,6 +8465,18 @@
       "lastUpdated": "2026-11-07T08:35:21Z"
     },
     {
+      "slug": "microsoft-copilot/windows",
+      "name": "Microsoft Copilot",
+      "version": "158.0.4370.45",
+      "sha256": "93163dc0ce42c3971c1adf4389a598b12a68819904f70e0a6193366bf0631f61",
+      "publisher": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "issuer": "CN=Microsoft Code Signing PCA 2024, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000002F99AD7B61969A0E8310000000002F9",
+      "thumbprint": "B2989172F6DC2A8DD97241B3E4DD10995A85CFA3",
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:591A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-02T21:29:55Z"
+    },
+    {
       "slug": "microsoft-defender/darwin",
       "name": "Microsoft Defender",
       "version": "101.26092.0012",
@@ -8943,14 +8955,14 @@
     {
       "slug": "mongodb-compass/windows",
       "name": "MongoDB Compass",
-      "version": "1.53.3.0",
-      "sha256": "44e0c06cdc2b8ce1522753b4378d6e32e3bee67aa7cf6ab3613b842e84a8bcb7",
+      "version": "1.53.4.0",
+      "sha256": "6fec4ebc1f7e1cad7aa86a9b9ff7b85676c732a5611a6e948ddf29589843d7bb",
       "publisher": "CN=\"MongoDB, Inc.\", O=\"MongoDB, Inc.\", L=New York, S=New York, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0AA53660E79501275B3225A90063E43C",
       "thumbprint": "A5BBE2A6DA1D2A6E057EF870267E6A91E4D56BAA",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-21T00:18:33Z"
+      "lastUpdated": "2026-12-02T21:30:07Z"
     },
     {
       "slug": "monitorcontrol/darwin",
@@ -10570,6 +10582,18 @@
       "lastUpdated": "2026-11-24T04:58:14Z"
     },
     {
+      "slug": "poly-studio/windows",
+      "name": "Poly Studio",
+      "version": "5.2.0.741",
+      "sha256": "faadcc953929ec08aa466f2e8bc1569a3259963ca39880ca4f966ece1e2a6d6b",
+      "publisher": "CN=HP Inc., O=HP Inc., L=Palo Alto, S=California, C=US",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "094D5F14D04D5D2AF85AC867693A9F5B",
+      "thumbprint": "39AF901498DB0873564010AC82C6E7547F4D6E3D",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-02T21:30:24Z"
+    },
+    {
       "slug": "popchar/darwin",
       "name": "PopChar X",
       "version": "11.0",
@@ -11089,14 +11113,14 @@
     {
       "slug": "proxifier/windows",
       "name": "Proxifier",
-      "version": "4.14",
-      "sha256": "db20473361892bef8a3516b7017ea414790edd12ba2ef1b41a7350375c31b4c4",
-      "publisher": "E=info@ventobyte.com, CN=VENTOBYTE SL, O=VENTOBYTE SL, STREET=C/ Los Prados 166, L=Gijón, S=Asturias, C=ES, OID.1.3.6.1.4.1.311.60.2.1.3=ES, SERIALNUMBER=000237148, OID.2.5.4.15=Private Organization",
+      "version": "4.15",
+      "sha256": "0dfe0030c0f7ee6f9a717a695ae54de85fa946d86ae6f39c29064cb9df2fcf6d",
+      "publisher": "E=info@ventobyte.com, CN=VENTOBYTE SL, O=VENTOBYTE SL, STREET=Calle Los Prados 166, L=Gijón, S=Asturias, C=ES, OID.1.3.6.1.4.1.311.60.2.1.3=ES, SERIALNUMBER=B13735899, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
-      "serialNumber": "5FDA67EF716415CDF13698FB",
-      "thumbprint": "B9E47F5A1DB1501C86257826F1D2D0A999401A72",
-      "timestamp": "CN=Globalsign TSA for CodeSign1 - R6, O=GlobalSign nv-sa, C=BE",
-      "lastUpdated": "2026-06-07T13:46:39Z"
+      "serialNumber": "70C7B415E1ED7B9B5547CE6B",
+      "thumbprint": "B0E18F54CA009CA1ED41FEBE361D418A67B396EF",
+      "timestamp": "CN=Globalsign R45 TSA for CodeSign 202610, O=GlobalSign nv-sa, C=BE",
+      "lastUpdated": "2026-12-02T21:30:26Z"
     },
     {
       "slug": "proxyman/darwin",
@@ -13165,6 +13189,18 @@
       "lastUpdated": "2026-11-25T07:51:30Z"
     },
     {
+      "slug": "superhuman/windows",
+      "name": "Superhuman",
+      "version": "1045.0.6",
+      "sha256": "6daf1c15f2448a03db6be9a26db214c9e889a5fd48c95cbae4c83e25c815a71b",
+      "publisher": "CN=\"Superhuman, Inc\", O=\"Superhuman, Inc\", L=San Francisco, S=California, C=US",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "0A0BCF17803963830760E6C8C1C0D8B6",
+      "thumbprint": "95EA78DDCB7DB6C73DF3FCFD3ACBF15A0650F01C",
+      "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
+      "lastUpdated": "2026-12-02T21:30:33Z"
+    },
+    {
       "slug": "superkey/darwin",
       "name": "Superkey",
       "version": "1.69",
@@ -13337,14 +13373,14 @@
     {
       "slug": "tableau-desktop/windows",
       "name": "Tableau Desktop",
-      "version": "26.3.2162",
-      "sha256": "7f31a12a932f65eec1999725b2771041beaea23a9e28c876de2145e796ec76ff",
+      "version": "26.3.3010",
+      "sha256": "a81c59666f27a46866171294b0675e0edf50615fd7e157a3af16c644cf4314f0",
       "publisher": "CN=\"Salesforce, Inc.\", O=\"Salesforce, Inc.\", L=San Francisco, S=California, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0287D7ACF1C9D1569438BE30B4C3C501",
       "thumbprint": "6EC079B49DD49CF11593F42720CC4A6AA2C0D1FC",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-02T00:37:52Z"
+      "lastUpdated": "2026-12-02T21:30:57Z"
     },
     {
       "slug": "tableau-prep/darwin",
@@ -13359,14 +13395,14 @@
     {
       "slug": "tableau-prep/windows",
       "name": "Tableau Prep",
-      "version": "26.3.46814",
-      "sha256": "0fc5e888692c566371fa8c41a45907c378ef32d3654a46bb177247cd316f9666",
+      "version": "26.3.47160",
+      "sha256": "869be9fdf3dba829bf20b615daee82f13184d4c5af6925773a796f6c02226ac4",
       "publisher": "CN=\"Salesforce, Inc.\", O=\"Salesforce, Inc.\", L=San Francisco, S=California, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0287D7ACF1C9D1569438BE30B4C3C501",
       "thumbprint": "6EC079B49DD49CF11593F42720CC4A6AA2C0D1FC",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-02T00:38:27Z"
+      "lastUpdated": "2026-12-02T21:31:26Z"
     },
     {
       "slug": "tableau-reader/windows",
@@ -15100,14 +15136,14 @@
     {
       "slug": "wispr-flow/windows",
       "name": "Wispr Flow",
-      "version": "1.6.1655",
-      "sha256": "45acd8bc51d2956bb636f7d672c8aa8fdb75277ac79fdbb0bf2a9cc9a6df5654",
+      "version": "1.6.1689",
+      "sha256": "25c0885b8403f2e10fd5d768568ce012a15bce8a986e895b1e6b991de3b17911",
       "publisher": "CN=\"Wispr AI, Inc.\", O=\"Wispr AI, Inc.\", STREET=444 Townsend St, L=San Francisco, S=California, C=US, PostalCode=94107",
-      "issuer": "CN=Microsoft ID Verified CS EOC CA 03, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000B48769DD04660DD3BD6650000000B4876",
-      "thumbprint": "26E49AFC1A8087BA9073677C30E201A1E2D7D487",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-11-29T11:48:53Z"
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000B9960227F82BBA27FC0E30000000B9960",
+      "thumbprint": "8C0DE831571850FB0DDB1098C2F00705F9D49877",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-02T21:31:41Z"
     },
     {
       "slug": "wondershare-edrawmax/darwin",
