@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T12:08:25Z",
+  "lastUpdated": "2026-12-05T12:09:09Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -7951,14 +7951,14 @@
     {
       "slug": "loom/windows",
       "name": "Loom",
-      "version": "0.389.1",
-      "sha256": "fe4f980e1d29ebdf0c0c6d7783a2de396dc3f2d577b9972fa0adf0a7873f6894",
+      "version": "0.390.0",
+      "sha256": "bed5f9f35799d5c1e5ea34ea4f1a03e3c86f5f231cad29fd65677983ddc918b8",
       "publisher": "CN=\"Atlassian US, Inc.\", O=\"Atlassian US, Inc.\", L=San Francisco, S=California, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0D679731F67ACEED9BC1BC96EA682BBE",
       "thumbprint": "9D0FDB25D523F94CA3EF4FEFDCDC10160970570B",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-04T12:13:52Z"
+      "lastUpdated": "2026-12-05T12:08:31Z"
     },
     {
       "slug": "loop/darwin",
@@ -9302,6 +9302,18 @@
       "lastUpdated": "2026-11-18T18:13:04Z"
     },
     {
+      "slug": "netbird-app/windows",
+      "name": "NetBird",
+      "version": "0.84.1",
+      "sha256": "7b265139f407fc10d5bae10725370ff42aedf43c49e335114db5a47af7ec6300",
+      "publisher": "CN=NetBird GmbH, O=NetBird GmbH, STREET=Brunnenstrasse 196, L=Berlin, S=Berlin, C=DE, OID.1.3.6.1.4.1.311.60.2.1.1=Berlin (Charlottenburg), OID.1.3.6.1.4.1.311.60.2.1.2=Berlin, OID.1.3.6.1.4.1.311.60.2.1.3=DE, SERIALNUMBER=HRB 237529, OID.2.5.4.15=Private Organization",
+      "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "52B3DEDD8DC2CAFD47F968FA",
+      "thumbprint": "7B41FCCAFCB794720FE07D381F9CBDF18AB5900F",
+      "timestamp": "CN=Globalsign R45 TSA for CodeSign 202610, O=GlobalSign nv-sa, C=BE",
+      "lastUpdated": "2026-12-05T12:08:37Z"
+    },
+    {
       "slug": "netiquette/darwin",
       "name": "Netiquette",
       "version": "2.3.0",
@@ -9966,14 +9978,14 @@
     {
       "slug": "onedrive/windows",
       "name": "OneDrive",
-      "version": "26.212.1029.0006",
-      "sha256": "0289df108a99023ed40f8aa3095afa746af249f6b04b6a4ab66a15a62a4cede2",
+      "version": "26.213.1101.0009",
+      "sha256": "4e52168fb4795e968b9b588ef8e0610c86affa4d0f859887e1b868333eee8212",
       "publisher": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "issuer": "CN=Microsoft Windows Code Signing PCA 2024, O=Microsoft Corporation, C=US",
       "serialNumber": "3300000102027DBC9D2A9D3307000000000102",
       "thumbprint": "84B71332947747A3826D84017DFD36960E99B370",
-      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:DC00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-11-24T04:58:03Z"
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:8900-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-05T12:08:43Z"
     },
     {
       "slug": "onionshare/darwin",
@@ -10873,14 +10885,14 @@
     {
       "slug": "preform/windows",
       "name": "PreForm",
-      "version": "3.65.1.672",
-      "sha256": "7f7c583d92bf4c234435ef3aff5002c543128af2f6ed276bdf08ad15c1ef30d8",
+      "version": "3.65.2.676",
+      "sha256": "f5b3b44263a5fe981ca1b23678cb14a5f2ff074ecee83d3ab2fda9985c285eb3",
       "publisher": "CN=Formlabs Inc., O=Formlabs Inc., L=Somerville, S=Massachusetts, C=US",
-      "issuer": "CN=Microsoft ID Verified CS AOC CA 04, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000C6EDB481094A48E1E4C980000000C6EDB",
-      "thumbprint": "2C47C3BDCAF83C3BD2FD4A710F195086685DF0FE",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-11-21T00:19:10Z"
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000BE59DFC80C1CD8F88E5C90000000BE59D",
+      "thumbprint": "03EAE5AF995C37ABBDA90442958793E99C42C5EB",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-05T12:08:54Z"
     },
     {
       "slug": "principle/darwin",
@@ -15659,14 +15671,14 @@
     {
       "slug": "zotero/windows",
       "name": "Zotero",
-      "version": "10.0.8",
-      "sha256": "1ba5d091fd24b50db1159c71650f55303d99c82e66494dc09eddab76a4179d73",
+      "version": "10.0.10",
+      "sha256": "e26f719abf1d6a2eecd37cd9dad65e42430773c28a76ebe33a1b4ca0b789471e",
       "publisher": "OID.1.3.6.1.4.1.311.60.2.1.3=US, OID.1.3.6.1.4.1.311.60.2.1.2=Virginia, OID.2.5.4.15=Private Organization, CN=Corporation for Digital Scholarship, SERIALNUMBER=07147937, O=Corporation for Digital Scholarship, L=Vienna, S=Virginia, C=US",
       "issuer": "CN=SSL.com EV Code Signing Intermediate CA RSA R3, O=SSL Corp, L=Houston, S=Texas, C=US",
       "serialNumber": "7EABCE145218073C976D8392786A729B",
       "thumbprint": "1667BFAB98EFEB0E290B9B9C8EFF503AD1CFD33D",
       "timestamp": "CN=SSL.com Timestamping Unit 2026 E1, O=SSL Corp, L=Houston, S=Texas, C=US",
-      "lastUpdated": "2026-11-07T08:53:57Z"
+      "lastUpdated": "2026-12-05T12:09:09Z"
     },
     {
       "slug": "zulip/darwin",
