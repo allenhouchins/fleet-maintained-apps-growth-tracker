@@ -2,141 +2,6 @@
   "changes": [
     {
       "date": "2026-11-19T17:09:30Z",
-      "appName": "Cursor (ARM64)",
-      "slug": "cursor-arm64/windows",
-      "platform": "windows",
-      "oldVersion": "3.29.15",
-      "newVersion": "3.30.14",
-      "installerUrl": "https://downloads.cursor.com/production/5f54c8173e5552412beb40702adac16275677fa0/win32/arm64/system-setup/CursorSetup-arm64-3.30.14.exe"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "Dropbox",
-      "slug": "dropbox/windows",
-      "platform": "windows",
-      "oldVersion": "270.4.3312",
-      "newVersion": "279.4.5723",
-      "installerUrl": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20279.4.5723%20Enterprise%20Installer.x64.msi"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "Mozilla Firefox",
-      "slug": "firefox/windows",
-      "platform": "windows",
-      "oldVersion": "160.0",
-      "newVersion": "160.0.1",
-      "installerUrl": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/en-US/Firefox%20Setup%20160.0.1.exe"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "Google Chrome (ARM64)",
-      "slug": "google-chrome-arm64/windows",
-      "platform": "windows",
-      "oldVersion": "157.0.8103.79",
-      "newVersion": "158.0.8127.37",
-      "installerUrl": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise_arm64.msi"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "DBeaver",
-      "slug": "dbeaver-community/windows",
-      "platform": "windows",
-      "oldVersion": "26.2.4",
-      "newVersion": "26.2.5",
-      "installerUrl": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5/dbeaver-ce-26.2.5-windows-x86_64.exe"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "Brave",
-      "slug": "brave-browser/windows",
-      "platform": "windows",
-      "oldVersion": "157.1.99.56",
-      "newVersion": "158.1.100.58",
-      "installerUrl": "https://github.com/brave/brave-browser/releases/download/v1.100.58/BraveBrowserStandaloneSilentSetup.exe"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "PostgreSQL 15",
-      "slug": "postgresql-15/windows",
-      "platform": "windows",
-      "oldVersion": "15.20-1",
-      "newVersion": "15.20-2",
-      "installerUrl": "https://get.enterprisedb.com/postgresql/postgresql-15.20-2-windows-x64.exe"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "Kaleidoscope",
-      "slug": "kaleidoscope/darwin",
-      "platform": "darwin",
-      "oldVersion": "7.0.2",
-      "newVersion": "7.1",
-      "installerUrl": "https://updates.kaleidoscope.app/v7/prod/Kaleidoscope-7.1-11253.app.zip"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "squash",
-      "slug": "squash/darwin",
-      "platform": "darwin",
-      "oldVersion": "3.3.0",
-      "newVersion": "4.0.0",
-      "installerUrl": "https://dl.devant-cdn.io/v1/app/4ad73d1f-7ab7-4f7f-b9df-8d2d906ef718/Squash-1115.zip/Squash.zip"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "ChatGPT Desktop",
-      "slug": "chatgpt/windows",
-      "platform": "windows",
-      "oldVersion": "26.1111.2228.0",
-      "newVersion": "26.1111.9664.0",
-      "installerUrl": "https://persistent.oaistatic.com/codex-app-prod/releases/26.1111.9664.0/ChatGPT-x64.msix"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "BitBox",
-      "slug": "bitbox/darwin",
-      "platform": "darwin",
-      "oldVersion": "4.52.0",
-      "newVersion": "4.53.0",
-      "installerUrl": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/download/v4.53.0/BitBox-4.53.0-macOS.dmg"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "Hidden Bar",
-      "slug": "hiddenbar/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.13.1",
-      "newVersion": "1.13.2",
-      "installerUrl": "https://github.com/consolelabs/hidden/releases/download/v1.13.2/Hidden-Bar-v1.13.2-macos.zip"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "Granola",
-      "slug": "granola/windows",
-      "platform": "windows",
-      "oldVersion": "7.786.3",
-      "newVersion": "7.821.0",
-      "installerUrl": "https://dr2v7l5emb758.cloudfront.net/7.821.0/Granola-7.821.0-win-x64.exe"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "Google Drive",
-      "slug": "google-drive/windows",
-      "platform": "windows",
-      "oldVersion": "133.0.2.0",
-      "newVersion": "134.0.1.0",
-      "installerUrl": "https://dl.google.com/release2/drive-file-stream/acntgjfhxz7igs6ef3bcjc565iua_134.0.1.0/setup.exe"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
-      "appName": "Surge",
-      "slug": "surge/darwin",
-      "platform": "darwin",
-      "oldVersion": "6.11.0",
-      "newVersion": "6.12.0",
-      "installerUrl": "https://dl.nssurge.com/mac/v6/Surge-6.12.0-12900-4cd13c6603b4e8f631f5c2687239c783.zip"
-    },
-    {
-      "date": "2026-11-19T17:09:30Z",
       "appName": "Mactracker",
       "slug": "mactracker/darwin",
       "platform": "darwin",
@@ -8999,6 +8864,141 @@
       "oldVersion": "2026.3.0.1",
       "newVersion": "2026.3.1",
       "installerUrl": "https://download.jetbrains.com/webide/PhpStorm-2026.3.1.exe"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "Grok Build",
+      "slug": "cursor/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.33.17",
+      "newVersion": "3.33.23",
+      "installerUrl": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/darwin/arm64/Cursor-darwin-arm64.zip"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "Proton Meet",
+      "slug": "proton-meet/darwin",
+      "platform": "darwin",
+      "oldVersion": "1.0.14",
+      "newVersion": "1.0.15",
+      "installerUrl": "https://proton.me/download/meet/macos/1.0.15/ProtonMeet-desktop.dmg"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "Cisco Jabber",
+      "slug": "cisco-jabber/darwin",
+      "platform": "darwin",
+      "oldVersion": "15.2.1",
+      "newVersion": "15.3.1",
+      "installerUrl": "https://binaries.webex.com/jabberclientmac/20260917083054/Install_Cisco-Jabber-Mac.pkg"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "Grok Build",
+      "slug": "cursor/windows",
+      "platform": "windows",
+      "oldVersion": "3.32.25",
+      "newVersion": "3.33.23",
+      "installerUrl": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/x64/system-setup/CursorSetup-x64-3.33.23.exe"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "Logseq",
+      "slug": "logseq/darwin",
+      "platform": "darwin",
+      "oldVersion": "2.0.3",
+      "newVersion": "2.0.4",
+      "installerUrl": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-arm64-2.0.4.dmg"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "Mozilla Firefox Nightly",
+      "slug": "firefox@nightly/darwin",
+      "platform": "darwin",
+      "oldVersion": "163.0a1",
+      "newVersion": "164.0a1",
+      "installerUrl": "https://ftp.mozilla.org/pub/firefox/nightly/2026/12/2026-12-04-07-13-55-mozilla-central/firefox-164.0a1.en-US.mac.dmg"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "3DF Zephyr Free",
+      "slug": "3df-zephyr-free/windows",
+      "platform": "windows",
+      "oldVersion": "9.503",
+      "newVersion": "9.505",
+      "installerUrl": "https://3df-eu.fra1.digitaloceanspaces.com/9.505/3DF%20Zephyr%20Free%20v9.505%20(x64).exe"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "Copilot",
+      "slug": "copilot-money/darwin",
+      "platform": "darwin",
+      "oldVersion": "7.0.0",
+      "newVersion": "7.0.1",
+      "installerUrl": "https://storage.googleapis.com/copilot-mac-releases/images/Copilot-7.0.1-343-51876885.dmg"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "NordLayer",
+      "slug": "nordlayer/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.13.1",
+      "newVersion": "3.14.0",
+      "installerUrl": "https://downloads.nordlayer.com/mac/latest/NordLayer_v3.14.0.pkg"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "SecureSafe",
+      "slug": "securesafe/darwin",
+      "platform": "darwin",
+      "oldVersion": "2.25.4",
+      "newVersion": "2.25.0",
+      "installerUrl": "https://app.securesafe.com/app/download/securesafe-2.25.0.pkg"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "Grok Build (ARM64)",
+      "slug": "cursor-arm64/windows",
+      "platform": "windows",
+      "oldVersion": "3.32.25",
+      "newVersion": "3.33.23",
+      "installerUrl": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/arm64/system-setup/CursorSetup-arm64-3.33.23.exe"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "Google Drive",
+      "slug": "google-drive/darwin",
+      "platform": "darwin",
+      "oldVersion": "134.0",
+      "newVersion": "135.0",
+      "installerUrl": "https://dl.google.com/drive-file-stream/5-percent/GoogleDrive.dmg"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "Read AI",
+      "slug": "read-ai/windows",
+      "platform": "windows",
+      "oldVersion": "1.49.0",
+      "newVersion": "1.49.1",
+      "installerUrl": "https://desktop.read.ai/updates/windows/x86_64/1.49.1/Read%20AI_1.49.1_x64-setup.exe"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "SmartSVN",
+      "slug": "smartsvn/darwin",
+      "platform": "darwin",
+      "oldVersion": "14.5.1",
+      "newVersion": "14.6.0",
+      "installerUrl": "https://download.syntevo.com/smartsvn/smartsvn-14_6_0-macos-arm64.dmg"
+    },
+    {
+      "date": "2026-12-05T02:21:17Z",
+      "appName": "Telegram",
+      "slug": "telegram/windows",
+      "platform": "windows",
+      "oldVersion": "7.4.7",
+      "newVersion": "7.5.1",
+      "installerUrl": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-setup-win-x64-7.5.1.exe"
     }
   ]
 }
