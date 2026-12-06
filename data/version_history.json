@@ -1,87 +1,6 @@
 {
   "changes": [
     {
-      "date": "2026-11-20T08:10:39Z",
-      "appName": "Dropbox",
-      "slug": "dropbox/windows",
-      "platform": "windows",
-      "oldVersion": "279.4.5723",
-      "newVersion": "280.4.5053",
-      "installerUrl": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20280.4.5053%20Enterprise%20Installer.x64.msi"
-    },
-    {
-      "date": "2026-11-20T08:10:39Z",
-      "appName": "Dropbox",
-      "slug": "dropbox/darwin",
-      "platform": "darwin",
-      "oldVersion": "278.4.4020",
-      "newVersion": "280.4.5053",
-      "installerUrl": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20280.4.5053.arm64.dmg"
-    },
-    {
-      "date": "2026-11-20T08:10:39Z",
-      "appName": "Joplin",
-      "slug": "joplin/darwin",
-      "platform": "darwin",
-      "oldVersion": "3.7.22",
-      "newVersion": "3.7.24",
-      "installerUrl": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.DMG"
-    },
-    {
-      "date": "2026-11-20T08:10:39Z",
-      "appName": "Beekeeper Studio",
-      "slug": "beekeeper-studio/darwin",
-      "platform": "darwin",
-      "oldVersion": "6.3.2",
-      "newVersion": "6.3.3",
-      "installerUrl": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.3/Beekeeper-Studio-6.3.3-arm64.dmg"
-    },
-    {
-      "date": "2026-11-20T08:10:39Z",
-      "appName": "Multitouch",
-      "slug": "multitouch/darwin",
-      "platform": "darwin",
-      "oldVersion": "2.1",
-      "newVersion": "2.1.1",
-      "installerUrl": "https://multitouch.app/downloads/multitouch2.1.1.dmg"
-    },
-    {
-      "date": "2026-11-20T17:37:50Z",
-      "appName": "Druva inSync (GovCloud)",
-      "slug": "druva-insync@govcloud/darwin",
-      "platform": "darwin",
-      "oldVersion": "8.1.8",
-      "newVersion": "8.1.9",
-      "installerUrl": "https://downloads.druva.com/downloads/inSync/MAC/8.1.9_Gov/inSync-8.1.9-r111001.dmg"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "T3 Code",
-      "slug": "t3-code/darwin",
-      "platform": "darwin",
-      "oldVersion": "0.1.10",
-      "newVersion": "0.1.11",
-      "installerUrl": "https://github.com/pingdotgg/t3code/releases/download/v0.1.11/T3-Code-0.1.11-arm64.dmg"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "Citrix Workspace",
-      "slug": "citrix-workspace/windows",
-      "platform": "windows",
-      "oldVersion": "",
-      "newVersion": "26.10.0.31",
-      "installerUrl": "https://downloadplugins.citrix.com/ReceiverUpdates/Prod/Receiver/Win/CitrixWorkspaceApp_x64_26.10.0.31.exe"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "MongoDB Compass",
-      "slug": "mongodb-compass/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.53.2",
-      "newVersion": "1.53.3",
-      "installerUrl": "https://downloads.mongodb.com/compass/mongodb-compass-1.53.3-darwin-arm64.dmg"
-    },
-    {
       "date": "2026-11-20T23:46:44Z",
       "appName": "Windscribe",
       "slug": "windscribe/windows",
@@ -8999,6 +8918,87 @@
       "oldVersion": "0.1.13",
       "newVersion": "0.1.14",
       "installerUrl": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14/T3-Code-0.1.14-arm64.dmg"
+    },
+    {
+      "date": "2026-12-06T18:43:28Z",
+      "appName": "Biscuit",
+      "slug": "biscuit/windows",
+      "platform": "windows",
+      "oldVersion": "2.2.12",
+      "newVersion": "2.2.13",
+      "installerUrl": "https://github.com/agata/dl.biscuit/releases/download/2.2.13/Biscuit-2.2.13-setup.exe"
+    },
+    {
+      "date": "2026-12-06T18:43:28Z",
+      "appName": "Vorssaint",
+      "slug": "vorssaint/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.4.5",
+      "newVersion": "3.4.6",
+      "installerUrl": "https://github.com/vorssaint/vorssaint-utils/releases/download/v3.4.6/Vorssaint-3.4.6.dmg"
+    },
+    {
+      "date": "2026-12-06T18:43:28Z",
+      "appName": "Cog",
+      "slug": "cog-app/darwin",
+      "platform": "darwin",
+      "oldVersion": "4035",
+      "newVersion": "4039",
+      "installerUrl": "https://cogcdn.cog.losno.co/Cog-cce8a52b6.zip"
+    },
+    {
+      "date": "2026-12-06T18:43:28Z",
+      "appName": "Cato Client",
+      "slug": "cato-client/windows",
+      "platform": "windows",
+      "oldVersion": "6.18.0.9152",
+      "newVersion": "6.20.1.9213",
+      "installerUrl": "https://clients.catonetworks.com/windows/6.20.1.9213/setup.msi"
+    },
+    {
+      "date": "2026-12-06T18:43:28Z",
+      "appName": "Superset",
+      "slug": "superset/darwin",
+      "platform": "darwin",
+      "oldVersion": "2.0.14",
+      "newVersion": "2.0.15",
+      "installerUrl": "https://github.com/ParadevAI/Paradev/releases/download/desktop-v2.0.15/Paradev-arm64.dmg"
+    },
+    {
+      "date": "2026-12-06T18:43:28Z",
+      "appName": "Super Productivity",
+      "slug": "super-productivity/darwin",
+      "platform": "darwin",
+      "oldVersion": "20.2.0",
+      "newVersion": "20.3.2",
+      "installerUrl": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-arm64.dmg"
+    },
+    {
+      "date": "2026-12-06T18:43:28Z",
+      "appName": "iMazing",
+      "slug": "imazing/windows",
+      "platform": "windows",
+      "oldVersion": "3.6.5.0",
+      "newVersion": "3.6.7.0",
+      "installerUrl": "https://downloads.imazing.com/windows/iMazing/3.6.7/iMazing_3.6.7.exe"
+    },
+    {
+      "date": "2026-12-06T18:43:28Z",
+      "appName": "PostgreSQL 18",
+      "slug": "postgresql-18/windows",
+      "platform": "windows",
+      "oldVersion": "18.7-2",
+      "newVersion": "18.7-3",
+      "installerUrl": "https://get.enterprisedb.com/postgresql/postgresql-18.7-3-windows-x64.exe"
+    },
+    {
+      "date": "2026-12-06T18:43:28Z",
+      "appName": "BetterTouchTool",
+      "slug": "bettertouchtool/darwin",
+      "platform": "darwin",
+      "oldVersion": "6.1211",
+      "newVersion": "6.1216",
+      "installerUrl": "https://folivora.ai/releases/btt6.1216-2026120602.zip"
     }
   ]
 }
