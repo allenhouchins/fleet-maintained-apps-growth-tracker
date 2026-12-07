@@ -2,141 +2,6 @@
   "changes": [
     {
       "date": "2026-11-20T23:46:44Z",
-      "appName": "Windscribe",
-      "slug": "windscribe/windows",
-      "platform": "windows",
-      "oldVersion": "",
-      "newVersion": "2.25.8",
-      "installerUrl": "https://github.com/Windscribe/Desktop-App/releases/download/v2.25.8/Windscribe_2.25.8_amd64.exe"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "Rectangle",
-      "slug": "rectangle/darwin",
-      "platform": "darwin",
-      "oldVersion": "2.0.4",
-      "newVersion": "2.0.5",
-      "installerUrl": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.5/Rectangle2.0.5.dmg"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "ChatGPT Desktop",
-      "slug": "chatgpt/darwin",
-      "platform": "darwin",
-      "oldVersion": "26.1111.71704",
-      "newVersion": "26.1117.31558",
-      "installerUrl": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1117.31558.zip"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "WhatsApp",
-      "slug": "whatsapp/darwin",
-      "platform": "darwin",
-      "oldVersion": "26.46.17",
-      "newVersion": "26.46.21",
-      "installerUrl": "https://web.whatsapp.com/desktop/mac_native/release/?configuration=Release\u0026src=whatsapp_downloads_page"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "Notion",
-      "slug": "notion/darwin",
-      "platform": "darwin",
-      "oldVersion": "7.44.0",
-      "newVersion": "7.44.1",
-      "installerUrl": "https://desktop-release.notion-static.com/Notion-7.44.1-arm64.dmg"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "Parsec",
-      "slug": "parsec/darwin",
-      "platform": "darwin",
-      "oldVersion": "",
-      "newVersion": "150.101.1",
-      "installerUrl": "https://builds.parsec.app/package/parsec-macos.pkg"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "ZeroTier One",
-      "slug": "zerotier-one/windows",
-      "platform": "windows",
-      "oldVersion": "",
-      "newVersion": "1.16.2",
-      "installerUrl": "https://download.zerotier.com/RELEASES/1.16.2/dist/ZeroTierOne.msi"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "HEY",
-      "slug": "hey-desktop/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.3.9",
-      "newVersion": "1.3.10",
-      "installerUrl": "https://hey.com/desktop/HEY-1.3.10-arm64-mac.zip"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "DbVisualizer",
-      "slug": "dbvisualizer/windows",
-      "platform": "windows",
-      "oldVersion": "26.2.5",
-      "newVersion": "26.3",
-      "installerUrl": "https://www.dbvis.com/product_download/dbvis-26.3/media/dbvis_windows-x64_26_3_jre.exe"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "IBM Semeru Runtime Open Edition JRE 8",
-      "slug": "ibm-semeru-jre-8/windows",
-      "platform": "windows",
-      "oldVersion": "8.0.504.5",
-      "newVersion": "8.0.512.0",
-      "installerUrl": "https://github.com/ibmruntimes/semeru8-binaries/releases/download/jdk-8.0.512.0/ibm-semeru-open-jre_x64_windows_8.0.512.0.msi"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "Beeper",
-      "slug": "beeper/darwin",
-      "platform": "darwin",
-      "oldVersion": "4.3.334",
-      "newVersion": "4.3.340",
-      "installerUrl": "https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.340-arm64-mac.zip"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "Weasis",
-      "slug": "weasis/darwin",
-      "platform": "darwin",
-      "oldVersion": "4.8.0",
-      "newVersion": "4.8.1",
-      "installerUrl": "https://github.com/nroduit/Weasis/releases/download/v4.8.1/Weasis-4.8.1-aarch64.pkg"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "PreForm",
-      "slug": "preform/windows",
-      "platform": "windows",
-      "oldVersion": "3.65.0.671",
-      "newVersion": "3.65.1.672",
-      "installerUrl": "https://downloads.formlabs.com/PreForm/Release/3.65.1/PreForm_win_3.65.1_release_releaser_672_140371.exe"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "Vivaldi",
-      "slug": "vivaldi/darwin",
-      "platform": "darwin",
-      "oldVersion": "8.3.4191.45",
-      "newVersion": "8.3.4191.47",
-      "installerUrl": "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.47.universal.dmg"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
-      "appName": "Eclipse Temurin JRE 17",
-      "slug": "eclipse-temurin-jre-17/windows",
-      "platform": "windows",
-      "oldVersion": "17.0.21.9",
-      "newVersion": "17.0.21.10002",
-      "installerUrl": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1+2/OpenJDK17U-jre_x64_windows_hotspot_17.0.21.1_2.msi"
-    },
-    {
-      "date": "2026-11-20T23:46:44Z",
       "appName": "Loom",
       "slug": "loom/darwin",
       "platform": "darwin",
@@ -8999,6 +8864,141 @@
       "oldVersion": "6.1211",
       "newVersion": "6.1216",
       "installerUrl": "https://folivora.ai/releases/btt6.1216-2026120602.zip"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "Git",
+      "slug": "git/windows",
+      "platform": "windows",
+      "oldVersion": "2.56.1",
+      "newVersion": "2.56.1.2",
+      "installerUrl": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "Cog",
+      "slug": "cog-app/darwin",
+      "platform": "darwin",
+      "oldVersion": "4039",
+      "newVersion": "4040",
+      "installerUrl": "https://cogcdn.cog.losno.co/Cog-33adca1ff.zip"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "Marked",
+      "slug": "marked-app/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.2.40",
+      "newVersion": "3.2.41",
+      "installerUrl": "https://updates.markedapp.com/updates/Marked%203.2.41-1269.zip"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "Git (ARM64)",
+      "slug": "git-arm64/windows",
+      "platform": "windows",
+      "oldVersion": "2.56.1",
+      "newVersion": "2.56.1.2",
+      "installerUrl": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-arm64.exe"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "Melodics",
+      "slug": "melodics/darwin",
+      "platform": "darwin",
+      "oldVersion": "5.0.2055",
+      "newVersion": "5.0.2083",
+      "installerUrl": "https://web-cdn.melodics.com/download/53A3C2E9-BBD2-4BFE-9178-572BB16F53F9.zip"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "Biscuit",
+      "slug": "biscuit/darwin",
+      "platform": "darwin",
+      "oldVersion": "2.2.12",
+      "newVersion": "2.2.13",
+      "installerUrl": "https://github.com/agata/dl.biscuit/releases/download/2.2.13/Biscuit-2.2.13-arm64.dmg"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "GrandPerspective",
+      "slug": "grandperspective/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.8.1",
+      "newVersion": "3.8.2",
+      "installerUrl": "https://downloads.sourceforge.net/grandperspectiv/grandperspective/3.8.2/GrandPerspective-3_8_2.dmg"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "Portfolio Performance",
+      "slug": "portfolioperformance/windows",
+      "platform": "windows",
+      "oldVersion": "0.90.0",
+      "newVersion": "0.91.0",
+      "installerUrl": "https://github.com/portfolio-performance/portfolio/releases/download/0.91.0/PortfolioPerformance-0.91.0-setup.exe"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "Bitfocus Companion",
+      "slug": "companion/darwin",
+      "platform": "darwin",
+      "oldVersion": "5.1.3",
+      "newVersion": "5.1.4",
+      "installerUrl": "https://cf-pub.bitfocus.io/companion/companion/companion-mac-arm64-5.1.4-10065-stable-6b1f1ee943.dmg"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "Syncovery",
+      "slug": "syncovery/darwin",
+      "platform": "darwin",
+      "oldVersion": "12.11.2",
+      "newVersion": "12.11.5",
+      "installerUrl": "https://www.syncovery.com/release/SyncoveryMac12.11.5-Apple.dmg"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "4K Video Downloader+",
+      "slug": "4k-video-downloader-plus/windows",
+      "platform": "windows",
+      "oldVersion": "26.4.0.406",
+      "newVersion": "26.4.1.409",
+      "installerUrl": "https://dl.4kdownload.com/app/4kvideodownloaderplus_26.4.1_x64_offline.exe?source=winget"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "Rowel",
+      "slug": "rowel/darwin",
+      "platform": "darwin",
+      "oldVersion": "1.2.2",
+      "newVersion": "1.2.3",
+      "installerUrl": "https://github.com/fwdai/rowel/releases/download/v1.2.3/Rowel_1.2.3_universal.dmg"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "Graphviz",
+      "slug": "graphviz/windows",
+      "platform": "windows",
+      "oldVersion": "16.1.2",
+      "newVersion": "16.1.3",
+      "installerUrl": "https://gitlab.com/api/v4/projects/4207231/packages/generic/graphviz-releases/16.1.3/windows_10_cmake_Release_graphviz-install-16.1.3-win64.exe"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "Stats",
+      "slug": "stats/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.1.2",
+      "newVersion": "3.1.3",
+      "installerUrl": "https://github.com/exelban/stats/releases/download/v3.1.3/Stats.dmg"
+    },
+    {
+      "date": "2026-12-07T11:07:53Z",
+      "appName": "OnlySwitch",
+      "slug": "only-switch/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.7.0",
+      "newVersion": "3.8.0",
+      "installerUrl": "https://github.com/jacklandrin/OnlySwitch/releases/download/release_3.8.0/OnlySwitch.dmg"
     }
   ]
 }
