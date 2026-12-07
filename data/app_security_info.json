@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T19:21:58Z",
+  "lastUpdated": "2026-12-07T19:23:21Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -8348,6 +8348,18 @@
       "lastUpdated": "2026-06-12T19:05:17Z"
     },
     {
+      "slug": "ltspice/windows",
+      "name": "LTspice",
+      "version": "26.2.1.3",
+      "sha256": "df55998a759798712b74552d126255320e3555fbaac38b6b65f4994be7ee703f",
+      "publisher": "CN=Analog Devices International UC, OU=DTE, O=Analog Devices International UC, L=Ballycummin, C=IE",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "0FFDD55507591A746252D836BE26EBAC",
+      "thumbprint": "53BA245DE9C137577A09D3DBFC9DDFF13EAE1D0E",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:22:07Z"
+    },
+    {
       "slug": "lulu/darwin",
       "name": "LuLu",
       "version": "4.6.0",
@@ -8961,6 +8973,18 @@
       "lastUpdated": "2026-08-03T08:39:38Z"
     },
     {
+      "slug": "microsoft-odbc-driver-18-arm64/windows",
+      "name": "Microsoft ODBC Driver 18 for SQL Server (ARM64)",
+      "version": "18.7.1.1",
+      "sha256": "fc61b5a9c52b4bb62e0c735f275e7579ede0a62e0e4b60811ef4a63ea55ac52b",
+      "publisher": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "issuer": "CN=Microsoft Code Signing PCA 2024, O=Microsoft Corporation, C=US",
+      "serialNumber": "330000021D4D19C84ED70F574800000000021D",
+      "thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:9600-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-07T19:22:13Z"
+    },
+    {
       "slug": "microsoft-odbc-driver-18/windows",
       "name": "Microsoft ODBC Driver 18 for SQL Server",
       "version": "18.7.1.1",
@@ -9323,6 +9347,13 @@
       "lastUpdated": "2026-12-02T21:30:07Z"
     },
     {
+      "slug": "mongodb-database-tools/windows",
+      "name": "MongoDB Database Tools",
+      "version": "100.20.1",
+      "sha256": "6b1bd02ac4bbc00892a25e7661d7db893784e93b8fba691bbf35eb629832f30c",
+      "lastUpdated": "2026-12-07T19:22:18Z"
+    },
+    {
       "slug": "monitorcontrol/darwin",
       "name": "MonitorControl",
       "version": "4.4.0",
@@ -9365,14 +9396,14 @@
     {
       "slug": "morgen/windows",
       "name": "Morgen",
-      "version": "4.5.0",
-      "sha256": "432db4add085d35defa50ce63fda28bc05e8d017a391e035cd0c5f96b8dc6545",
+      "version": "4.6.0",
+      "sha256": "82118c64e5e0a645bc54dc2cf83c9f7c52f232f24b4c1d89ad1f3cf486be3c62",
       "publisher": "E=team@todesktop.com, CN=Todesktop Limited, O=Todesktop Limited, STREET=56 Carrigcourt, L=Carrigaline, S=Cork, C=IE, OID.1.3.6.1.4.1.311.60.2.1.3=IE, SERIALNUMBER=671862, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "3D79DB69038879D52B638595",
       "thumbprint": "516D3A3858D0322D8AA6A65CD45ADAE6899C5916",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-26T12:38:22Z"
+      "lastUpdated": "2026-12-07T19:22:23Z"
     },
     {
       "slug": "mos/darwin",
@@ -9637,6 +9668,13 @@
       "lastUpdated": "2026-09-29T14:59:52Z"
     },
     {
+      "slug": "neovim/windows",
+      "name": "Neovim",
+      "version": "0.12.7",
+      "sha256": "8e12ef3b5597012ee4fc8532d3f895d9a904c5759cdc81dc1c2190ac48f6a589",
+      "lastUpdated": "2026-12-07T19:22:32Z"
+    },
+    {
       "slug": "nessus-agent/windows",
       "name": "Nessus Agent",
       "version": "11.2.4.20033",
@@ -9681,6 +9719,13 @@
       "lastUpdated": "2026-06-13T03:32:59Z"
     },
     {
+      "slug": "netlogo/windows",
+      "name": "NetLogo",
+      "version": "7.0.4",
+      "sha256": "3d05162d49128c6437f199e4cf5b17e2b86629dbfce668fbd81ec564a5037c63",
+      "lastUpdated": "2026-12-07T19:22:51Z"
+    },
+    {
       "slug": "netnewswire/darwin",
       "name": "NetNewsWire",
       "version": "7.3.1",
@@ -9711,6 +9756,30 @@
       "lastUpdated": "2026-11-17T00:20:19Z"
     },
     {
+      "slug": "networkmanager/windows",
+      "name": "NETworkManager",
+      "version": "2026.11.15.0",
+      "sha256": "13ca50042ac62e6ed7ef8b17d007cad0b7641ea941f4c7fd86517bdb9fb4ed23",
+      "publisher": "CN=SignPath Foundation, O=SignPath Foundation, L=Lewes, S=Delaware, C=US",
+      "issuer": "CN=GlobalSign GCC R45 CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "62788CBF16AB711B5CEA0279",
+      "thumbprint": "1DE251732E9006847A47BBC7CF7BBF564CD30A45",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:22:57Z"
+    },
+    {
+      "slug": "new-relic-infrastructure-agent/windows",
+      "name": "New Relic Infrastructure Agent",
+      "version": "2.2.0",
+      "sha256": "5830786159d302483d073e8a026eedbb9577f3ec1c6a50fbf8e167978ec75a6d",
+      "publisher": "CN=\"New Relic, Inc.\", O=\"New Relic, Inc.\", L=San Francisco, S=California, C=US",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "01C331132C221038E2DEBD4E825F51CD",
+      "thumbprint": "99C80227B0FD6238225C5E27227115F511EC0C1A",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:23:05Z"
+    },
+    {
       "slug": "nextcloud-talk/darwin",
       "name": "Nextcloud Talk Desktop",
       "version": "2.3.5",
@@ -9719,6 +9788,18 @@
       "signingId": "NKUJUXUJ3B:com.nextcloud.talk.mac",
       "teamId": "NKUJUXUJ3B",
       "lastUpdated": "2026-11-17T07:56:09Z"
+    },
+    {
+      "slug": "nextcloud-talk/windows",
+      "name": "Nextcloud Talk Desktop",
+      "version": "2.3.5",
+      "sha256": "dfb3f7df43e6397680f68b2a469b26d1138016102bf987613f69d27975f9f16c",
+      "publisher": "CN=Nextcloud GmbH, O=Nextcloud GmbH, S=Baden-Wuerttemberg, C=DE",
+      "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "5BB214461BEA5F6C8C2AFCC728A5510F",
+      "thumbprint": "2932517EB259A454D963A39C7D003E096D968404",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:23:12Z"
     },
     {
       "slug": "nextcloud/darwin",
@@ -9773,6 +9854,18 @@
       "thumbprint": "C6D9E8DFE04715951925ACA6DEE1235F4887223D",
       "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7B1A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "lastUpdated": "2026-11-17T00:38:10Z"
+    },
+    {
+      "slug": "nodejs-22-arm64/windows",
+      "name": "Node.js 22 (ARM64)",
+      "version": "22.23.5",
+      "sha256": "c2eaa48231229b966bfef21554df203221862a9fc94ec2a6908aad5eaa6c0ba0",
+      "publisher": "CN=OpenJS Foundation, O=OpenJS Foundation, L=San Francisco, S=California, C=US",
+      "issuer": "CN=Microsoft ID Verified CS AOC CA 04, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000BCCA2D085B8E21F6245930000000BCCA2",
+      "thumbprint": "EDBAE58D521F461AEE0189F98C82E6B5B281AEF1",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-07T19:23:21Z"
     },
     {
       "slug": "nodejs-22/windows",
