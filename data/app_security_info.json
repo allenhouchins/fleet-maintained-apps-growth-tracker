@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T19:12:42Z",
+  "lastUpdated": "2026-12-07T19:15:18Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -702,6 +702,18 @@
       "lastUpdated": "2026-06-07T13:43:15Z"
     },
     {
+      "slug": "amazon-cloudwatch-agent/windows",
+      "name": "Amazon CloudWatch Agent",
+      "version": "1.4.37931",
+      "sha256": "18c34458a6bd11e1518d154363298f959eba6afbd2fd351190188171e20f596a",
+      "publisher": "CN=\"Amazon Web Services, Inc.\", OU=Amazon CloudWatch, O=\"Amazon Web Services, Inc.\", L=Seattle, S=Washington, C=US, SERIALNUMBER=4152954, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "010B29BE1F8746E86F9D16D38F7F083F",
+      "thumbprint": "71A791D3C4FDF6FEFD8B653D646EBD9CA54827AE",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:12:59Z"
+    },
+    {
       "slug": "amazon-corretto-11/windows",
       "name": "Amazon Corretto 11",
       "version": "11.0.33.1",
@@ -1085,6 +1097,18 @@
       "lastUpdated": "2026-11-27T04:42:23Z"
     },
     {
+      "slug": "arc-arm64/windows",
+      "name": "Arc (ARM64)",
+      "version": "1.134.0.312",
+      "sha256": "185bab211cb868f310e86326828b247d5c08506f8011552a4321fcfe365985bb",
+      "publisher": "E=hello@thebrowser.company, CN=THE BROWSER COMPANY OF NEW YORK INC., O=THE BROWSER COMPANY OF NEW YORK INC., STREET=295 LAFAYETTE STREET, L=New York, S=New York, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=7571542, OID.2.5.4.15=Private Organization",
+      "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "7D7A54EE336F1627FB1D6A0F",
+      "thumbprint": "946D32716C80C147BFC13566AADAF65D7CE80778",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:13:15Z"
+    },
+    {
       "slug": "arc/darwin",
       "name": "Arc",
       "version": "1.176.1",
@@ -1309,6 +1333,18 @@
       "thumbprint": "9D471972F1D7884CCD08C3C4AA4A058C4CAF09E6",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
       "lastUpdated": "2026-10-20T20:04:43Z"
+    },
+    {
+      "slug": "aws-vpn-client-arm64/windows",
+      "name": "AWS Client VPN (ARM64)",
+      "version": "6.3.1",
+      "sha256": "cec3ee03557b1cbce77be2797bb445f38172ed0569cde04006a82a326ef5e30a",
+      "publisher": "CN=Amazon.com Services LLC, OU=AWS Client VPN, O=Amazon.com Services LLC, L=Seattle, S=Washington, C=US, SERIALNUMBER=3482342, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "0BECF93F49E6F75DE323F4125098942E",
+      "thumbprint": "D17DD32F677D5AF0141F25A398A9F1DC59681A56",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:13:25Z"
     },
     {
       "slug": "aws-vpn-client/darwin",
@@ -1748,6 +1784,18 @@
       "lastUpdated": "2026-11-21T00:15:03Z"
     },
     {
+      "slug": "bitwig-studio-arm64/windows",
+      "name": "Bitwig Studio (ARM64)",
+      "version": "6.1.10",
+      "sha256": "f30da2db1bcb43749a1eb1094198035bf9da40e78369021351906e5199ba5264",
+      "publisher": "CN=Bitwig GmbH, O=Bitwig GmbH, L=Berlin, C=DE",
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000B0F854955AB0AB612D81B0000000B0F85",
+      "thumbprint": "83FA6C9E9D3E4BCC972D0B9E886CEC79B7C68893",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:491A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-07T19:13:48Z"
+    },
+    {
       "slug": "bitwig-studio/darwin",
       "name": "Bitwig Studio",
       "version": "6.1.10",
@@ -1891,6 +1939,18 @@
       "signingId": "SWQLJ53D4Z:com.bome.network",
       "teamId": "SWQLJ53D4Z",
       "lastUpdated": "2026-12-01T23:38:29Z"
+    },
+    {
+      "slug": "bonjour/windows",
+      "name": "Bonjour",
+      "version": "3.1.0.1",
+      "sha256": "e399c390687589194d8aad385055f0cfa7d52ad9e837d8ff95008b8eb2b34e50",
+      "publisher": "CN=Apple Inc., OU=Digital ID Class 3 - Microsoft Software Validation v2, O=Apple Inc., L=Cupertino, S=California, C=US",
+      "issuer": "CN=VeriSign Class 3 Code Signing 2010 CA, OU=Terms of use at https://www.verisign.com/rpa (c)10, OU=VeriSign Trust Network, O=\"VeriSign, Inc.\", C=US",
+      "serialNumber": "2B20EB3380792AB011F662C064FDB473",
+      "thumbprint": "173A28539CA6DAB5AC8C3B995ABAA692F95C5FC4",
+      "timestamp": "CN=Symantec Time Stamping Services Signer - G4, O=Symantec Corporation, C=US",
+      "lastUpdated": "2026-12-07T19:13:53Z"
     },
     {
       "slug": "boom-3d/darwin",
@@ -2368,14 +2428,26 @@
     {
       "slug": "chatbox/windows",
       "name": "Chatbox",
-      "version": "1.24.7",
-      "sha256": "2dbed9b591afa395b9d9bb3b1f388f450ac95ebf58bb670a1e518526059ace1d",
+      "version": "1.24.8",
+      "sha256": "2103a9d0c216d3a7562b47d6aeb2580a6ed75c47cdc2b494e98891527819db2f",
       "publisher": "CN=\"Mediocre, LLC\", O=\"Mediocre, LLC\", L=NEWARK, S=DELAWARE, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=10053229, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "44700F2E934C58424E9B6606",
       "thumbprint": "5DEDBB1C58FED1BB8FDE1DD6A807C931394AEF7D",
       "timestamp": "CN=Globalsign R45 TSA for CodeSign 202610, O=GlobalSign nv-sa, C=BE",
-      "lastUpdated": "2026-11-25T00:06:35Z"
+      "lastUpdated": "2026-12-07T19:13:59Z"
+    },
+    {
+      "slug": "chatgpt-arm64/windows",
+      "name": "ChatGPT Desktop (ARM64)",
+      "version": "26.1201.5006.0",
+      "sha256": "7a901ed55306f4f65cf4be896fb22a5dc6f5969138a15d4499e4ed4c1e6da9aa",
+      "publisher": "CN=50BDFD77-8903-4850-9FFE-6E8522F64D5B",
+      "issuer": "CN=Microsoft Marketplace CA G 027, OU=EOC, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "serialNumber": "3300659FAAF0F1B7F5D8D0B1BD000100659FAA",
+      "thumbprint": "CE1F37D7C5CADD57B66FDB9D0A415DD6D7DDF0B9",
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:321A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-07T19:14:16Z"
     },
     {
       "slug": "chatgpt-atlas/darwin",
@@ -2825,6 +2897,18 @@
       "lastUpdated": "2026-11-27T04:11:38Z"
     },
     {
+      "slug": "cmake-app-arm64/windows",
+      "name": "CMake (ARM64)",
+      "version": "4.4.4",
+      "sha256": "ddef94e85d8600993a07191ad776dc24f07e3026ecc6a06a4856375f177ad183",
+      "publisher": "CN=\"Kitware, Inc.\", O=\"Kitware, Inc.\", L=Clifton Park, S=New York, C=US, SERIALNUMBER=2235734, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=New York, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "026F295C7F2421F49A87D93369D05F3F",
+      "thumbprint": "7129BADA9E7F98C172FD81133C2D1C2A5012B994",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:15:09Z"
+    },
+    {
       "slug": "cmake-app/darwin",
       "name": "CMake",
       "version": "4.5.1",
@@ -2845,6 +2929,18 @@
       "thumbprint": "7129BADA9E7F98C172FD81133C2D1C2A5012B994",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
       "lastUpdated": "2026-10-06T15:31:14Z"
+    },
+    {
+      "slug": "cmtrace-open/windows",
+      "name": "CMTrace Open",
+      "version": "1.6.3",
+      "sha256": "cbcc11f9ef0c2cbea3adbce264fe67d773cd73b09993454635705bdda5996be8",
+      "publisher": "CN=Adam Gell, O=Adam Gell, L=Elizabethtown, S=pa, C=US",
+      "issuer": "CN=Microsoft ID Verified CS AOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "330008FFFF560BEF8A75BDF18700000008FFFF",
+      "thumbprint": "5F40638ADDC2073705D8E774E8C458610A1FB1E0",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-07T19:15:18Z"
     },
     {
       "slug": "cmux/darwin",
