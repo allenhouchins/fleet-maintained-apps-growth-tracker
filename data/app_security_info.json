@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T19:16:47Z",
+  "lastUpdated": "2026-12-07T19:19:35Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -5203,14 +5203,14 @@
     {
       "slug": "filebeat/windows",
       "name": "Filebeat",
-      "version": "9.5.7",
-      "sha256": "61360ba8a1933befbb76b7ab6fed68723c61b60491006ca29a01e05561ea49f9",
+      "version": "9.6.0",
+      "sha256": "d2fbc7f958c5b7bb9bb27bc76a6bdc8c936037dc8919dae7b7aabf055563f9e4",
       "publisher": "CN=\"Elasticsearch, Inc.\", O=\"Elasticsearch, Inc.\", L=Mountain View, S=California, C=US, SERIALNUMBER=5195380, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0ED3D34F2AADC84A5D3D65F14A1E05F5",
       "thumbprint": "B54BACBD648D094FD923F91C7738B2EDA75EBDCB",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-24T04:57:23Z"
+      "lastUpdated": "2026-12-07T19:16:58Z"
     },
     {
       "slug": "filemaker-pro/darwin",
@@ -5417,6 +5417,18 @@
       "signingId": "7266XEXAPM:com.rogueamoeba.Fission",
       "teamId": "7266XEXAPM",
       "lastUpdated": "2026-08-14T05:06:20Z"
+    },
+    {
+      "slug": "flameshot/windows",
+      "name": "Flameshot",
+      "version": "15.0.0",
+      "sha256": "5141c69f6838cd31534ad9112215bb4d8f0928b2061c0f8c237473ec86fd1365",
+      "publisher": "CN=SignPath Foundation, O=SignPath Foundation, L=Lewes, S=Delaware, C=US",
+      "issuer": "CN=GlobalSign GCC R45 CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "3FDD813F42DF159EBD398EA4",
+      "thumbprint": "72D6DE255FE827C23D5DA407AA0725EFAC7ECD65",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:17:04Z"
     },
     {
       "slug": "fleet-desktop/darwin",
@@ -5722,6 +5734,13 @@
       "lastUpdated": "2026-10-20T20:07:39Z"
     },
     {
+      "slug": "ganttproject/windows",
+      "name": "GanttProject",
+      "version": "3.4.3400",
+      "sha256": "f40f82852caf4e27dcc3fd83a622ca10c33ebebf7261bdb5d92f5eab57731d73",
+      "lastUpdated": "2026-12-07T19:17:13Z"
+    },
+    {
       "slug": "garmin-basecamp/windows",
       "name": "Garmin BaseCamp",
       "version": "4.7.5.0",
@@ -5917,6 +5936,13 @@
       "lastUpdated": "2026-12-07T11:24:51Z"
     },
     {
+      "slug": "git-extensions-arm64/windows",
+      "name": "Git Extensions (ARM64)",
+      "version": "7.2.1.7",
+      "sha256": "af0d0f9a260dd517b9451bbc41ab28aff8b7d92cee7c6d1f6b7f31bcf04a9161",
+      "lastUpdated": "2026-12-07T19:17:19Z"
+    },
+    {
       "slug": "git-extensions/windows",
       "name": "Git Extensions",
       "version": "7.2.1.7",
@@ -5944,6 +5970,30 @@
       "signingId": "MQ76M469AB:ag.zigz.GitFinder",
       "teamId": "MQ76M469AB",
       "lastUpdated": "2026-12-01T23:57:33Z"
+    },
+    {
+      "slug": "github-cli/windows",
+      "name": "GitHub CLI",
+      "version": "2.106.1",
+      "sha256": "2dba4233aa9e8ae3d4b779ea575d2fcc12641f6ef077fd4febe5e8fb1b895f62",
+      "publisher": "CN=\"GitHub, Inc.\", O=\"GitHub, Inc.\", L=San Francisco, S=California, C=US",
+      "issuer": "CN=Microsoft ID Verified CS AOC CA 04, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000E269C49349FE354E6E5A10000000E269C",
+      "thumbprint": "539440870A760F38B8DF6189F18D1F56BF8E0905",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-07T19:17:24Z"
+    },
+    {
+      "slug": "github-copilot-app-arm64/windows",
+      "name": "GitHub Copilot (ARM64)",
+      "version": "1.6.2",
+      "sha256": "67cdc4ec6edf5807ffde403fb1aded7eb69268ef70e0cde35e052f91e30495d1",
+      "publisher": "CN=\"GitHub, Inc.\", O=\"GitHub, Inc.\", L=San Francisco, S=California, C=US",
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000C08F0166FAEB36B9A98240000000C08F0",
+      "thumbprint": "EBC7895916CBDA6CC20809D8C072DF2405ADBE02",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-07T19:17:37Z"
     },
     {
       "slug": "github-copilot-app/darwin",
@@ -6084,6 +6134,13 @@
       "thumbprint": "83CC4E382E5E4AF554C66E429E8F66FFE499910D",
       "timestamp": "CN=Globalsign R45 TSA for CodeSign 202510, O=GlobalSign nv-sa, C=BE",
       "lastUpdated": "2026-09-24T07:49:52Z"
+    },
+    {
+      "slug": "go-arm64/windows",
+      "name": "Go (ARM64)",
+      "version": "1.27.4",
+      "sha256": "304e57e24eaa3560004540ac1d597763690789473d73bf21e98c93ba7462cee4",
+      "lastUpdated": "2026-12-07T19:18:16Z"
     },
     {
       "slug": "go/windows",
@@ -6439,6 +6496,13 @@
       "lastUpdated": "2026-12-07T11:24:56Z"
     },
     {
+      "slug": "greenfoot/windows",
+      "name": "Greenfoot",
+      "version": "3.9.0",
+      "sha256": "70d691b5ce0238bd97d394a795637199a5337abac01f163238a3d0cf2bd94ae5",
+      "lastUpdated": "2026-12-07T19:19:19Z"
+    },
+    {
       "slug": "grepwin/windows",
       "name": "grepWin",
       "version": "2.1.1434",
@@ -6505,6 +6569,18 @@
       "lastUpdated": "2026-11-26T12:37:57Z"
     },
     {
+      "slug": "gsudo/windows",
+      "name": "gsudo",
+      "version": "2.6.1",
+      "sha256": "80429dbaf959263030c87fc610c2f1052b08c63575e1dad56cac5e502eecb414",
+      "publisher": "CN=Gerardo Grignoli, O=Gerardo Grignoli, S=Ciudad Autónoma de Buenos Aires, C=AR",
+      "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "00D6105ECE8E35CF7008B535399182BFC9",
+      "thumbprint": "AABEBFAAD120BA5DDBD90BD193C2372635660AC6",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2025 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:19:30Z"
+    },
+    {
       "slug": "gyazo/darwin",
       "name": "Nota Gyazo GIF",
       "version": "11.3.0",
@@ -6555,6 +6631,18 @@
       "signingId": "UWFLB4GC25:com.pais.handy",
       "teamId": "UWFLB4GC25",
       "lastUpdated": "2026-11-24T23:47:21Z"
+    },
+    {
+      "slug": "handy/windows",
+      "name": "Handy",
+      "version": "0.10.2",
+      "sha256": "1965f965ec04edf35cd4d5c12d9b6a5213be824a30d2b8d0fa193a68708a169d",
+      "publisher": "CN=YNYNG LLC, O=YNYNG LLC, L=Sacramento, S=California, C=US",
+      "issuer": "CN=Microsoft ID Verified CS AOC CA 04, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000CEA2CC40BD1696E6EE16F0000000CEA2C",
+      "thumbprint": "2B86F018EADCBFD7B9700B37D07FC1E00D1F8B35",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-07T19:19:35Z"
     },
     {
       "slug": "harmony-sase/darwin",
