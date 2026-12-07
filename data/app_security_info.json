@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T19:23:21Z",
+  "lastUpdated": "2026-12-07T19:26:45Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -9880,6 +9880,18 @@
       "lastUpdated": "2026-11-17T00:38:22Z"
     },
     {
+      "slug": "nodejs-24-arm64/windows",
+      "name": "Node.js 24 (ARM64)",
+      "version": "24.22.3",
+      "sha256": "172e320db179ce416fc012b96b9917dacfb442beb081de57c4deaed7b5a24644",
+      "publisher": "CN=OpenJS Foundation, O=OpenJS Foundation, L=San Francisco, S=California, C=US",
+      "issuer": "CN=Microsoft ID Verified CS AOC CA 04, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000BCCA2D085B8E21F6245930000000BCCA2",
+      "thumbprint": "EDBAE58D521F461AEE0189F98C82E6B5B281AEF1",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-07T19:23:31Z"
+    },
+    {
       "slug": "nodejs-24/windows",
       "name": "Node.js 24",
       "version": "24.22.3",
@@ -9892,6 +9904,18 @@
       "lastUpdated": "2026-11-21T00:18:46Z"
     },
     {
+      "slug": "nodejs-arm64/windows",
+      "name": "Node.js (ARM64)",
+      "version": "26.12.1",
+      "sha256": "7384299eeb99f419acaa4142771689fbca72e1c942f8da02b7928ffe1744e3ff",
+      "publisher": "CN=OpenJS Foundation, O=OpenJS Foundation, L=San Francisco, S=California, C=US",
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
+      "serialNumber": "330008BE12AAF2D9FF9F9E157300000008BE12",
+      "thumbprint": "B258ED542817C6EFA6D885A317ED33457B295A0C",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-07T19:23:40Z"
+    },
+    {
       "slug": "nodejs/windows",
       "name": "Node.js",
       "version": "26.12.1",
@@ -9902,6 +9926,13 @@
       "thumbprint": "B258ED542817C6EFA6D885A317ED33457B295A0C",
       "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7800-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "lastUpdated": "2026-10-22T18:59:11Z"
+    },
+    {
+      "slug": "nomacs/windows",
+      "name": "nomacs",
+      "version": "3.22.5",
+      "sha256": "84875aef9c991aff1f38686cb5930f437d28eea062796f967dada4ae83d2683d",
+      "lastUpdated": "2026-12-07T19:23:47Z"
     },
     {
       "slug": "nordlayer/darwin",
@@ -10587,6 +10618,18 @@
       "lastUpdated": "2026-06-09T20:13:30Z"
     },
     {
+      "slug": "openvpn/windows",
+      "name": "OpenVPN",
+      "version": "2.7.1001",
+      "sha256": "5243c3a1bbb292a3e0d232cc3b40ddf5e5eb9f5be37ea6808c16418ea4a48a27",
+      "publisher": "CN=OpenVPN Inc., O=OpenVPN Inc., L=Pleasanton, S=California, C=US, SERIALNUMBER=3761256, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "02ABAA68167156159BDB97C5DF672B2D",
+      "thumbprint": "32BF9F103192726DAA416FEF348066E5F2D831CF",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:23:52Z"
+    },
+    {
       "slug": "opera/darwin",
       "name": "Opera",
       "version": "141.0",
@@ -10723,6 +10766,30 @@
       "lastUpdated": "2026-06-11T16:25:01Z"
     },
     {
+      "slug": "pandoc/windows",
+      "name": "Pandoc",
+      "version": "3.14",
+      "sha256": "944e3f15a64ffbf8e94c3ca5020c505f7f8e98aaf5f631487a6399a0442e7f71",
+      "publisher": "CN=SignPath Foundation, O=SignPath Foundation, L=Lewes, S=Delaware, C=US",
+      "issuer": "CN=GlobalSign GCC R45 CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "30AD2FD37CEBAB8E4104B43D",
+      "thumbprint": "7D11F24157EB620FC9FE4DC0717B9EF6455AEEEE",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:24:06Z"
+    },
+    {
+      "slug": "parallels-client/windows",
+      "name": "Parallels Client",
+      "version": "22.0.28160",
+      "sha256": "b51e74cc881eebdab61eb5a01b405f0e1acf74dcdfc4d5f4d196a2630a1f9913",
+      "publisher": "CN=Parallels International GmbH, O=Parallels International GmbH, L=Schaffhausen, C=CH, SERIALNUMBER=CHE-113.871.039, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Schaffhausen, OID.1.3.6.1.4.1.311.60.2.1.3=CH",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "0B070D2308862745A1A5190B01A2DA5B",
+      "thumbprint": "53E0A7430A45E49ED94973B08945D007553645CD",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:24:14Z"
+    },
+    {
       "slug": "parallels/darwin",
       "name": "Parallels Desktop",
       "version": "27.1.0",
@@ -10741,6 +10808,18 @@
       "signingId": "Y9MY52XZDB:tv.parsec.www",
       "teamId": "Y9MY52XZDB",
       "lastUpdated": "2026-11-21T00:00:37Z"
+    },
+    {
+      "slug": "password-safe/windows",
+      "name": "Password Safe",
+      "version": "3.73.0",
+      "sha256": "6f8830c50205315fa0ff0c62b7263e8a32a5cea23f5d8ee74faf56cb71453d3a",
+      "publisher": "CN=Open Source Developer Ron Shapiro, O=Open Source Developer, L=Tel Aviv-Yafo, C=IL",
+      "issuer": "CN=Certum Code Signing 2021 CA, O=Asseco Data Systems S.A., C=PL",
+      "serialNumber": "4CFA9776C78DAF5E4E51ECD2657FC881",
+      "thumbprint": "C753C2C4850D97526B34770A34473006C26B9302",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:24:20Z"
     },
     {
       "slug": "pastebot/darwin",
@@ -10781,6 +10860,30 @@
       "signingId": "6D5N473QP3:co.podzim.PDFPals",
       "teamId": "6D5N473QP3",
       "lastUpdated": "2026-10-20T19:39:29Z"
+    },
+    {
+      "slug": "pdf-xchange-editor/windows",
+      "name": "PDF-XChange Editor",
+      "version": "11.1.2.0",
+      "sha256": "c413049d24de8413018cf16182cdfcd2fc8940b98d626c3d031df62f82c31227",
+      "publisher": "CN=TRACKER SOFTWARE PRODUCTS (CANADA) LIMITED, O=TRACKER SOFTWARE PRODUCTS (CANADA) LIMITED, STREET=9622 Chemainus Rd, L=Chemainus, S=British Columbia, C=CA, OID.1.3.6.1.4.1.311.60.2.1.2=British Columbia, OID.1.3.6.1.4.1.311.60.2.1.3=CA, SERIALNUMBER=BC0831950, OID.2.5.4.15=Private Organization",
+      "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "70DF7399802D06437ADBA307",
+      "thumbprint": "0529206AEB2641F02813E52FCD6EB3CC08097FCA",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:24:39Z"
+    },
+    {
+      "slug": "pdf24-creator/windows",
+      "name": "PDF24 Creator",
+      "version": "11.36.1",
+      "sha256": "f02a9d52e942c10586fa0fdb6a95242d60eb9df0faddd81763e29f25e41c6a62",
+      "publisher": "CN=Geek Software GmbH, O=Geek Software GmbH, S=Berlin, C=DE, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=DE, SERIALNUMBER=HRB 100865",
+      "issuer": "CN=Sectigo Public Code Signing CA EV R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "00A6F1CA4CB6E0DDEDAB7628243ED33021",
+      "thumbprint": "BBD8FE2BE077B9C3DF3EF0728F65FDF580998F55",
+      "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
+      "lastUpdated": "2026-12-07T19:26:39Z"
     },
     {
       "slug": "pdfsam-basic/darwin",
@@ -11211,14 +11314,14 @@
     {
       "slug": "postman/windows",
       "name": "Postman",
-      "version": "12.39.6",
-      "sha256": "8a690f132eec1f02a536c9a3fa6aefe216084a46a7e19859ffc0552e8403d607",
+      "version": "12.40.0",
+      "sha256": "0e202c650af7cb0d047af1f968720dbf32f60eca778b9956e16a176075a21688",
       "publisher": "CN=\"Postman, Inc.\", O=\"Postman, Inc.\", L=San Francisco, S=California, C=US, SERIALNUMBER=5814450, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "07114B576EC91D5C5E9065A4EB59B264",
       "thumbprint": "1FBE5308261CD8052D21B011E99DDF62BD189A86",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-04T20:00:05Z"
+      "lastUpdated": "2026-12-07T19:26:45Z"
     },
     {
       "slug": "power-automate/windows",
