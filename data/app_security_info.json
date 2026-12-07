@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T19:28:37Z",
+  "lastUpdated": "2026-12-07T19:33:50Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -12546,6 +12546,18 @@
       "lastUpdated": "2026-12-07T11:18:18Z"
     },
     {
+      "slug": "royal-tsx-arm64/windows",
+      "name": "Royal TSX (ARM64)",
+      "version": "7.4.51113.0",
+      "sha256": "732e7dc6e9a5e85ef47c379e8fa16d098dc5e378e0e9cd81ebadb7d0a69663a0",
+      "publisher": "E=stefan.koell@royalapps.com, CN=Royal Apps GmbH, O=Royal Apps GmbH, STREET=Grimmgasse 39/3, L=Vienna, S=Vienna, C=AT, OID.1.3.6.1.4.1.311.60.2.1.1=Vienna, OID.1.3.6.1.4.1.311.60.2.1.2=Vienna, OID.1.3.6.1.4.1.311.60.2.1.3=AT, SERIALNUMBER=531364v, OID.2.5.4.15=Private Organization",
+      "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "34A446379F7487B3DFE1411D",
+      "thumbprint": "564F13E13238C21A522EAC9D8903CBA13F93D7A4",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:28:48Z"
+    },
+    {
       "slug": "royal-tsx/darwin",
       "name": "Royal TSX",
       "version": "6.4.5",
@@ -12788,6 +12800,18 @@
       "signingId": "MLZTD8K9AU:com.apptorium.ScreenFocus-dm",
       "teamId": "MLZTD8K9AU",
       "lastUpdated": "2026-06-10T15:23:01Z"
+    },
+    {
+      "slug": "screentogif/windows",
+      "name": "ScreenToGif",
+      "version": "2.43.2",
+      "sha256": "92b1cc86c9e8eec3bfb4b5208d9082b820d8624851123da942c7b34b6ec6f9da",
+      "publisher": "CN=N-Tech, O=N-Tech, L=Porto Alegre, S=Rio Grande do Sul, C=BR, PostalCode=91340-000",
+      "issuer": "CN=Microsoft ID Verified CS AOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "330003D0BB772A4C72A7196AFE00000003D0BB",
+      "thumbprint": "71C75040F38DEA7520F8C260FE35C1A3D52E82E1",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-07T19:28:55Z"
     },
     {
       "slug": "scribe/windows",
@@ -13300,6 +13324,18 @@
       "lastUpdated": "2026-11-10T20:24:03Z"
     },
     {
+      "slug": "sonicwall-netextender-arm64/windows",
+      "name": "SonicWall NetExtender (ARM64)",
+      "version": "10.3.6",
+      "sha256": "026bd31706b0a5fdc681a3d8c078b8fc0c33aab310e9501b4c1ac4394d9b8069",
+      "publisher": "CN=SonicWall Inc., O=SonicWall Inc., S=California, C=US",
+      "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "00D0DF8CCEAA649569FBD4D23BDC2C6BE2",
+      "thumbprint": "3526195EF40789915A10025FC048902B69B4CA46",
+      "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
+      "lastUpdated": "2026-12-07T19:29:01Z"
+    },
+    {
       "slug": "sonicwall-netextender/windows",
       "name": "SonicWall NetExtender",
       "version": "10.3.6",
@@ -13439,6 +13475,13 @@
       "signingId": "FC66NY57YN:app.spectra.dev",
       "teamId": "FC66NY57YN",
       "lastUpdated": "2026-11-17T17:50:57Z"
+    },
+    {
+      "slug": "speedtest/windows",
+      "name": "Speedtest by Ookla",
+      "version": "1.15.200.001",
+      "sha256": "ff722f917052a002d9627b006edb2ec19d8cce85a7c8940423cdfd301fb1e674",
+      "lastUpdated": "2026-12-07T19:29:08Z"
     },
     {
       "slug": "spitfire-audio/darwin",
@@ -13750,6 +13793,18 @@
       "lastUpdated": "2026-06-10T16:00:45Z"
     },
     {
+      "slug": "stirling-pdf/windows",
+      "name": "Stirling PDF",
+      "version": "3.5.0",
+      "sha256": "90464c9af2750165376d272459f4637b694a054faf45f1455d7fe120cf6f4286",
+      "publisher": "CN=Stirling PDF Inc., O=Stirling PDF Inc., L=San Francisco, S=California, C=US, SERIALNUMBER=4205438, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "04A6A68DD3AD16A1CD4400B09C094944",
+      "thumbprint": "5FACA0C0B4D56CDB8F073CAB3B8BD7C31B6F13BB",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:29:16Z"
+    },
+    {
       "slug": "stretchly/darwin",
       "name": "Stretchly",
       "version": "1.22.1",
@@ -13996,6 +14051,18 @@
       "lastUpdated": "2026-12-05T12:02:57Z"
     },
     {
+      "slug": "synology-drive-client/windows",
+      "name": "Synology Drive Client",
+      "version": "8.2.1.20062",
+      "sha256": "9faa7c8fd552acb2293d4f5954a17ce006b5e5a6eb8f127f2fee027e9e649b6e",
+      "publisher": "CN=Synology Inc., O=Synology Inc., S=New Taipei City, C=TW, SERIALNUMBER=70538433, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=TW",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "042D41D0EAAC6ACAB503ED7FC2F49923",
+      "thumbprint": "33ED5BC079C3770474C2AC3C791BE578104547B8",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:29:22Z"
+    },
+    {
       "slug": "syntax-highlight/darwin",
       "name": "Syntax Highlight",
       "version": "2.1.32",
@@ -14124,6 +14191,18 @@
       "lastUpdated": "2026-12-05T02:46:22Z"
     },
     {
+      "slug": "tailscale-arm64/windows",
+      "name": "Tailscale (ARM64)",
+      "version": "1.106.4",
+      "sha256": "6e60dca9f62eaa396367e6d675195fc7ccf8fe2780a43a4a2b3bedf564b2e4ee",
+      "publisher": "CN=Tailscale Inc., O=Tailscale Inc., L=Toronto, S=Ontario, C=CA, SERIALNUMBER=1131559-5, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=CA",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "0E072778983CE8A4E170BF6E51E3D225",
+      "thumbprint": "108F172FDE945B21A5C0696731D6220D67D1C39E",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:29:29Z"
+    },
+    {
       "slug": "tailscale/windows",
       "name": "Tailscale",
       "version": "1.106.4",
@@ -14168,14 +14247,14 @@
     {
       "slug": "teamviewer-host/windows",
       "name": "TeamViewer Host",
-      "version": "15.84.6",
-      "sha256": "3e6567428f34df806440b2d383c5ccf6c9bf95262cef11caaf3163ce1b470f67",
+      "version": "15.84.7",
+      "sha256": "c23a56b654d55b498e6f3d368ab2886dd3cd4b3de84bd4c18adf896c1b4a2f64",
       "publisher": "CN=TeamViewer Germany GmbH, O=TeamViewer Germany GmbH, L=Göppingen, C=DE",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "047DF4694FCC5004B5CFF6BE10BFC8E8",
       "thumbprint": "DA9105E8E66F11E8030B05B20EE9E1164ADCF893",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-04T12:16:06Z"
+      "lastUpdated": "2026-12-07T19:29:32Z"
     },
     {
       "slug": "teamviewer/darwin",
@@ -14190,14 +14269,14 @@
     {
       "slug": "teamviewer/windows",
       "name": "TeamViewer",
-      "version": "15.84.6",
-      "sha256": "23ae7010975c924f609a75cf65a5a174a7c77329589ab9f46821423e9a0fd886",
+      "version": "15.84.7",
+      "sha256": "d615c22deec06a1f217d4336a7283f44d203c85564e97ed45887a83c01e91b94",
       "publisher": "CN=TeamViewer Germany GmbH, O=TeamViewer Germany GmbH, L=Göppingen, C=DE",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "047DF4694FCC5004B5CFF6BE10BFC8E8",
       "thumbprint": "DA9105E8E66F11E8030B05B20EE9E1164ADCF893",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-04T12:16:09Z"
+      "lastUpdated": "2026-12-07T19:29:36Z"
     },
     {
       "slug": "telegram/darwin",
@@ -14302,6 +14381,13 @@
       "signingId": "966Z24PX4J:com.googlecode.mactlmgr.tlu",
       "teamId": "966Z24PX4J",
       "lastUpdated": "2026-10-02T15:47:36Z"
+    },
+    {
+      "slug": "texmaker/windows",
+      "name": "Texmaker",
+      "version": "6.0.2.0",
+      "sha256": "8df3c8834f7682cfc951abdc4fa4e1db742554509172d6ae087e2689bab28c1a",
+      "lastUpdated": "2026-12-07T19:33:50Z"
     },
     {
       "slug": "texshop/darwin",
