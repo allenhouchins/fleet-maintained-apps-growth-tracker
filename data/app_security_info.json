@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T19:19:35Z",
+  "lastUpdated": "2026-12-07T19:21:58Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -6675,6 +6675,16 @@
       "lastUpdated": "2026-11-24T04:44:22Z"
     },
     {
+      "slug": "headlamp/windows",
+      "name": "Headlamp",
+      "version": "0.46.0",
+      "sha256": "56307b61fe9b468e9f5898296c98e286fba6440110604dffcbc37b522a8ce6fb",
+      "publisher": "CN=Entrust Root Certification Authority, OU=\"(c) 2006 Entrust, Inc.\", OU=www.entrust.net/CPS is incorporated by reference, O=\"Entrust, Inc.\", C=US",
+      "issuer": "CN=Entrust Root Certification Authority, OU=\"(c) 2006 Entrust, Inc.\", OU=www.entrust.net/CPS is incorporated by reference, O=\"Entrust, Inc.\", C=US",
+      "serialNumber": "456b5054",
+      "lastUpdated": "2026-12-07T19:19:49Z"
+    },
+    {
       "slug": "heidisql/windows",
       "name": "HeidiSQL",
       "version": "12.23.0.7453",
@@ -7054,6 +7064,18 @@
       "lastUpdated": "2026-11-30T13:11:22Z"
     },
     {
+      "slug": "imageglass-arm64/windows",
+      "name": "ImageGlass (ARM64)",
+      "version": "10.0.906.0",
+      "sha256": "b7b2b7d25680d10752406d57df62d3f82782f8cfbdbd7b1d898c12a81337a3a5",
+      "publisher": "CN=Duong Dieu Phap, O=Duong Dieu Phap, S=Tây Ninh, C=VN",
+      "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "00E9762083BA6615F7AFBB72E474C6AA7B",
+      "thumbprint": "02E94EAAA87220870F7EC75073BF7B7FC6CA545E",
+      "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
+      "lastUpdated": "2026-12-07T19:19:52Z"
+    },
+    {
       "slug": "imageglass/windows",
       "name": "ImageGlass",
       "version": "10.0.906.0",
@@ -7279,6 +7301,18 @@
       "lastUpdated": "2026-09-24T22:11:21Z"
     },
     {
+      "slug": "intune-debug-toolkit/windows",
+      "name": "Intune Debug Toolkit",
+      "version": "3.0.0",
+      "sha256": "6a593fca5f0ef848df290ec2a170f4021b868bb24c10399849c3b55974e2940d",
+      "publisher": "CN=Mindcore P/S, O=Mindcore P/S, L=Kongens Lyngby, C=DK",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "02F3E855F25D6422BBEBE4221F6E9BC9",
+      "thumbprint": "D120CA0F03C3511C7C7ECD1C48827BB334DA36D1",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2025 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-07T19:19:59Z"
+    },
+    {
       "slug": "irfanview/windows",
       "name": "IrfanView",
       "version": "4.76",
@@ -7372,6 +7406,13 @@
       "thumbprint": "141B8A79F21CD21432453CBB4E46DC72AA9E830F",
       "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7B1A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "lastUpdated": "2026-11-27T04:47:33Z"
+    },
+    {
+      "slug": "jabref/windows",
+      "name": "JabRef",
+      "version": "5.15.60000",
+      "sha256": "315f6b9151a59be67e2d4652d84d0f37393299ee045ad5c7ff13c8b4c4f3841d",
+      "lastUpdated": "2026-12-07T19:20:06Z"
     },
     {
       "slug": "jami/darwin",
@@ -7500,6 +7541,13 @@
       "lastUpdated": "2026-06-10T17:24:57Z"
     },
     {
+      "slug": "jpegview/windows",
+      "name": "JPEGView",
+      "version": "1.3.46.0",
+      "sha256": "59cf443bd42a6643319898c1f30a6a1355b56281fa6aa5c9c4472fbb81bc8d0f",
+      "lastUpdated": "2026-12-07T19:20:11Z"
+    },
+    {
       "slug": "julia-app/darwin",
       "name": "Julia",
       "version": "1.13.4",
@@ -7584,6 +7632,18 @@
       "thumbprint": "7D31591AF4F25C5C1869BA51A9BA22286D422870",
       "timestamp": "CN=Certum Timestamp 2026, O=Asseco Data Systems S.A., C=PL",
       "lastUpdated": "2026-11-28T05:03:13Z"
+    },
+    {
+      "slug": "keepassxc-arm64/windows",
+      "name": "KeePassXC (ARM64)",
+      "version": "2.8.0",
+      "sha256": "7f808675c28ec6c0db15d7a3fcb1f48e8088fe85489242ab67a13fc12ce36f6a",
+      "publisher": "CN=\"DroidMonkey Apps, LLC\", O=\"DroidMonkey Apps, LLC\", S=Virginia, C=US",
+      "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "06433FCCCCE433A892CC17B746A58C65",
+      "thumbprint": "14CF22744ED6C58E48230BBAD703CB37E02CC2A1",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-07T19:20:18Z"
     },
     {
       "slug": "keepassxc/darwin",
@@ -7814,6 +7874,18 @@
       "lastUpdated": "2026-11-19T00:43:27Z"
     },
     {
+      "slug": "kreya/windows",
+      "name": "Kreya",
+      "version": "1.22.0",
+      "sha256": "67e5640daf982b0e00161309f606287551ce8fe38c8bc0c943b6c521baccacb0",
+      "publisher": "CN=riok GmbH, O=riok GmbH, S=St. Gallen, C=CH",
+      "issuer": "CN=Certum Code Signing 2021 CA, O=Asseco Data Systems S.A., C=PL",
+      "serialNumber": "783474CB228DF9676AABF8D1666FC100",
+      "thumbprint": "EEF591D074C806406F89DA84D59CB8517E225F1E",
+      "timestamp": "CN=Certum Timestamp 2026, O=Asseco Data Systems S.A., C=PL",
+      "lastUpdated": "2026-12-07T19:20:30Z"
+    },
+    {
       "slug": "krisp/darwin",
       "name": "Krisp",
       "version": "3.20.9",
@@ -7844,6 +7916,13 @@
       "thumbprint": "725E0BEF48AF51B490CC4BB92B2352DE5FB75475",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
       "lastUpdated": "2026-11-25T19:05:06Z"
+    },
+    {
+      "slug": "ksnip/windows",
+      "name": "ksnip",
+      "version": "1.10.1",
+      "sha256": "43ac34227db36321a525ebb9bfb84ad8de77a4085794ac7ba34e60021c8000c4",
+      "lastUpdated": "2026-12-07T19:20:35Z"
     },
     {
       "slug": "lapce/darwin",
@@ -7995,6 +8074,18 @@
       "lastUpdated": "2026-12-02T21:29:08Z"
     },
     {
+      "slug": "libreoffice-arm64/windows",
+      "name": "LibreOffice (ARM64)",
+      "version": "26.8.3.1",
+      "sha256": "b0fa119aa37d29a58e91534435887a95da8e89398397e5b3fa5a51adf6eee106",
+      "publisher": "CN=The Document Foundation, O=The Document Foundation, L=Berlin, S=Berlin, C=DE",
+      "issuer": "CN=Certum Code Signing 2021 CA, O=Asseco Data Systems S.A., C=PL",
+      "serialNumber": "031A5C2C1C804F0078D2D584077BBE69",
+      "thumbprint": "6B5DA216489DE6C1D7DB498ED672B7ED0F599513",
+      "timestamp": "CN=Certum Timestamp 2026, O=Asseco Data Systems S.A., C=PL",
+      "lastUpdated": "2026-12-07T19:21:49Z"
+    },
+    {
       "slug": "libreoffice/darwin",
       "name": "LibreOffice",
       "version": "26.8.3",
@@ -8133,14 +8224,14 @@
     {
       "slug": "logi-options+/windows",
       "name": "Logi Options+",
-      "version": "2.8.981479",
-      "sha256": "ebdc8c4d9647a9d17652d2129563c4251d8c74adeee5d3dedca4551633437f7a",
+      "version": "3.0.1033036",
+      "sha256": "76ceef2c2e1d6f5a7fac12f9b578065b59c766c12f6340acc32c1129f2685fc9",
       "publisher": "CN=Logitech Inc, O=Logitech Inc, L=Newark, S=California, C=US, SERIALNUMBER=1067879, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "06D8181AA12FEBCB801763DA3C910596",
       "thumbprint": "BFAB6EF922D0DDE848AE747B2AD58506E17D9ED1",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-10-04T23:04:23Z"
+      "lastUpdated": "2026-12-07T19:21:58Z"
     },
     {
       "slug": "logitech-g-hub/darwin",
