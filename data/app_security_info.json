@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T13:05:59Z",
+  "lastUpdated": "2026-12-08T13:06:42Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -15151,6 +15151,18 @@
       "lastUpdated": "2026-06-09T22:05:54Z"
     },
     {
+      "slug": "urbackup-client/windows",
+      "name": "UrBackup Client",
+      "version": "2.5.32",
+      "sha256": "03c7cd0936f02ce6fd3fe82071bc0b414ba9587f4c8143517ae07748d9b43e8d",
+      "publisher": "OID.1.3.6.1.4.1.311.60.2.1.3=DE, OID.1.3.6.1.4.1.311.60.2.1.2=Baden-Württemberg, OID.1.3.6.1.4.1.311.60.2.1.1=Ulm, OID.2.5.4.15=Private Organization, CN=Infscape UG (haftungsbeschränkt), SERIALNUMBER=HRB 733168, O=Infscape UG (haftungsbeschränkt), L=Ulm, S=Baden-Württemberg, C=DE",
+      "issuer": "CN=SSL.com EV Code Signing Intermediate CA RSA R3, O=SSL Corp, L=Houston, S=Texas, C=US",
+      "serialNumber": "3C3E4DA579B7CA93AA8E0DF5F3367AE4",
+      "thumbprint": "06DDEA242327ECE70335AC4A6175A0C1A8E69BFB",
+      "timestamp": "CN=SSL.com Timestamping Unit 2025 E1, O=SSL Corp, L=Houston, S=Texas, C=US",
+      "lastUpdated": "2026-12-08T13:06:04Z"
+    },
+    {
       "slug": "usage-app/darwin",
       "name": "Usage",
       "version": "1.4.6",
@@ -15225,6 +15237,18 @@
       "signingId": "5KKYLJ96NW:co.180g.Vellum",
       "teamId": "5KKYLJ96NW",
       "lastUpdated": "2026-11-19T07:30:31Z"
+    },
+    {
+      "slug": "veracrypt/windows",
+      "name": "VeraCrypt",
+      "version": "1.26.31",
+      "sha256": "6cadfa70db84db07a692abb377c85dcd19277a64c7b88355c6167af86757397b",
+      "publisher": "CN=IDRIX SARL, O=IDRIX SARL, STREET=5 AVENUE INGRES, L=Paris, S=Île-de-France, C=FR, OID.1.3.6.1.4.1.311.60.2.1.3=FR, SERIALNUMBER=490 000 619, OID.2.5.4.15=Private Organization",
+      "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "7C38B6B98EEF6007D89FC915",
+      "thumbprint": "86E1D426731E79117452F090188A828426B29B5F",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-08T13:06:11Z"
     },
     {
       "slug": "vernier-spectral-analysis/darwin",
@@ -15919,6 +15943,18 @@
       "lastUpdated": "2026-12-04T12:16:43Z"
     },
     {
+      "slug": "windows-exporter/windows",
+      "name": "Windows Exporter",
+      "version": "0.32.2",
+      "sha256": "e2f758a1f5a320986aecc80acbe8ae29e7cfd6c177d41c431ba48bb2cc9fa04f",
+      "publisher": "CN=windows_exporter Code Signing",
+      "issuer": "CN=windows_exporter Code Signing",
+      "serialNumber": "63E1D67F3385A9B544895482329BDC18",
+      "thumbprint": "A5A9E97BFAEB629D755EA507FED51073BA605D78",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-08T13:06:22Z"
+    },
+    {
       "slug": "windscribe/windows",
       "name": "Windscribe",
       "version": "2.25.8",
@@ -16231,6 +16267,18 @@
       "lastUpdated": "2026-11-20T00:48:09Z"
     },
     {
+      "slug": "xpipe/windows",
+      "name": "XPipe",
+      "version": "24.14",
+      "sha256": "02d98d585f5dbf92904cbc4c37a473eac360e36169be378fc660adcf580abc76",
+      "publisher": "E=hello@xpipe.io, CN=XPipe UG (haftungsbeschränkt), O=XPipe UG (haftungsbeschränkt), STREET=Reichertshalde 81, L=Ludwigsburg, S=Baden-Württemberg, C=DE, OID.1.3.6.1.4.1.311.60.2.1.1=Stuttgart, OID.1.3.6.1.4.1.311.60.2.1.2=Baden-Wuerttemberg, OID.1.3.6.1.4.1.311.60.2.1.3=DE, SERIALNUMBER=HRB 791301, OID.2.5.4.15=Private Organization",
+      "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "56B579854B23E6141FD07AC1",
+      "thumbprint": "01E4EAF0D77E71746ACAE4CA00435754E7B1BBC8",
+      "timestamp": "CN=Globalsign R45 TSA for CodeSign 202610, O=GlobalSign nv-sa, C=BE",
+      "lastUpdated": "2026-12-08T13:06:32Z"
+    },
+    {
       "slug": "xquartz/darwin",
       "name": "XQuartz",
       "version": "2.8.6",
@@ -16325,6 +16373,18 @@
       "thumbprint": "A1614CD84976030D49209B56162D9EFA69B73698",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
       "lastUpdated": "2026-11-25T00:10:29Z"
+    },
+    {
+      "slug": "yubico-piv-tool/windows",
+      "name": "Yubico PIV Tool",
+      "version": "2.7.3",
+      "sha256": "ea8fde817d0fe198bb6b9ee9cee2cdccdb2f88a755f039ee65410d9905197d63",
+      "publisher": "CN=Yubico AB, O=Yubico AB, L=STOCKHOLM, S=Stockholms län, C=SE",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "045F7F61F015CF37B0BF393282378289",
+      "thumbprint": "A1614CD84976030D49209B56162D9EFA69B73698",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2025 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-08T13:06:42Z"
     },
     {
       "slug": "yubico-yubikey-manager/darwin",
