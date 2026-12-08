@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T01:32:11Z",
+  "lastUpdated": "2026-12-08T12:57:14Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -7205,6 +7205,13 @@
       "installerUrl": "https://msp.ucsd.edu/Software/pd-0.57-0.macos.zip"
     },
     {
+      "slug": "pdf-arranger/windows",
+      "name": "PDF Arranger",
+      "platform": "windows",
+      "version": "1.14.0",
+      "installerUrl": "https://github.com/pdfarranger/pdfarranger/releases/download/1.14.0/pdfarranger-1.14.0-windows-installer.msi"
+    },
+    {
       "slug": "pdf-expert/darwin",
       "name": "PDF Expert",
       "platform": "darwin",
@@ -7681,11 +7688,25 @@
       "installerUrl": "https://github.com/processing/processing4/releases/download/processing-1436-4.5.8/processing-4.5.8-macos-aarch64.dmg"
     },
     {
+      "slug": "processing/windows",
+      "name": "Processing",
+      "platform": "windows",
+      "version": "4.5.8",
+      "installerUrl": "https://github.com/processing/processing4/releases/download/processing-1436-4.5.8/processing-4.5.8-windows-x64.msi"
+    },
+    {
       "slug": "processspy/darwin",
       "name": "ProcessSpy",
       "platform": "darwin",
       "version": "1.15.2",
       "installerUrl": "https://process-spy.app/archive/ProcessSpy_1.15.2.dmg"
+    },
+    {
+      "slug": "projectlibre/windows",
+      "name": "ProjectLibre",
+      "platform": "windows",
+      "version": "1.9.8",
+      "installerUrl": "https://sourceforge.net/projects/projectlibre/files/ProjectLibre/1.9.8/ProjectLibre-1.9.8.msi/download"
     },
     {
       "slug": "pronotes/darwin",
@@ -7798,6 +7819,13 @@
       "platform": "windows",
       "version": "26.3.0",
       "installerUrl": "https://assets.proxyman.com/windows/26.3.0/build/Proxyman%20Setup%2026.3.0.exe"
+    },
+    {
+      "slug": "prtg-desktop/windows",
+      "name": "PRTG Desktop",
+      "platform": "windows",
+      "version": "26.3.0",
+      "installerUrl": "https://downloads.paessler.com/prtg_desktop/26.3.0/64bit/PRTG_Desktop_Full_Installer.msi"
     },
     {
       "slug": "pulsar/darwin",
@@ -8171,6 +8199,13 @@
       "installerUrl": "https://cdn.devolutions.net/download/Setup.RemoteDesktopManager.win-x64.2026.3.19.0.msi"
     },
     {
+      "slug": "renderdoc/windows",
+      "name": "RenderDoc",
+      "platform": "windows",
+      "version": "1.47.0",
+      "installerUrl": "https://renderdoc.org/stable/1.47/RenderDoc_1.47_64.msi"
+    },
+    {
       "slug": "reqable/darwin",
       "name": "Reqable",
       "platform": "darwin",
@@ -8435,6 +8470,13 @@
       "platform": "windows",
       "version": "3.10.3",
       "installerUrl": "https://github.com/SafeExamBrowser/seb-win-refactoring/releases/download/v3.10.3/SEB_3.10.3.960_SetupBundle.exe"
+    },
+    {
+      "slug": "saml2aws/windows",
+      "name": "saml2aws",
+      "platform": "windows",
+      "version": "2.36.19",
+      "installerUrl": "https://github.com/Versent/saml2aws/releases/download/v2.36.19/saml2aws_2.36.19_windows_amd64.msi"
     },
     {
       "slug": "sandboxie-plus/windows",
@@ -8822,6 +8864,13 @@
       "installerUrl": "https://neededapps.com/appcasts/snapmotion/versions/5.3.0"
     },
     {
+      "slug": "snowflake-cli/windows",
+      "name": "Snowflake CLI",
+      "platform": "windows",
+      "version": "3.33.0.0",
+      "installerUrl": "https://sfc-repo.snowflakecomputing.com/snowflake-cli/windows_x86_64/3.33.0/snowflake-cli-3.33.0.0-x86_64.msi"
+    },
+    {
       "slug": "snowflake-snowsql/darwin",
       "name": "SnowSQL",
       "platform": "darwin",
@@ -8829,11 +8878,25 @@
       "installerUrl": "https://sfc-repo.snowflakecomputing.com/snowsql/bootstrap/1.5/darwin_arm64/snowsql-1.5.4-darwin_arm64.pkg"
     },
     {
+      "slug": "snowflake-snowsql/windows",
+      "name": "SnowSQL",
+      "platform": "windows",
+      "version": "1.5.4",
+      "installerUrl": "https://sfc-repo.snowflakecomputing.com/snowsql/bootstrap/1.5/windows_x86_64/snowsql-1.5.4-windows_x86_64.msi"
+    },
+    {
       "slug": "sococo/darwin",
       "name": "Sococo",
       "platform": "darwin",
       "version": "6.12.2",
       "installerUrl": "https://s.sococo.com/rs/client/mac/sococo-client-mac.dmg"
+    },
+    {
+      "slug": "sonic-pi/windows",
+      "name": "Sonic Pi",
+      "platform": "windows",
+      "version": "5.0.0",
+      "installerUrl": "https://sonic-pi.net/files/releases/v5.0.0/Sonic-Pi-for-Win-x64-v5.0.0.msi"
     },
     {
       "slug": "sonic-visualiser/darwin",
@@ -9044,6 +9107,13 @@
       "platform": "windows",
       "version": "22.12.1",
       "installerUrl": "https://download.visualstudio.microsoft.com/download/pr/646c5a89-4d3a-4f43-985e-9c4c6771f304/32a4354196367e2d983e925d84e0ce56c8932d2b037fdc118f95b10e758185c5/vs_SSMS.exe"
+    },
+    {
+      "slug": "sqlcmd/windows",
+      "name": "Sqlcmd Tools",
+      "platform": "windows",
+      "version": "1.10.0",
+      "installerUrl": "https://github.com/microsoft/go-sqlcmd/releases/download/v1.10.0/sqlcmd-amd64.msi"
     },
     {
       "slug": "sqlectron/darwin",
@@ -9991,6 +10061,13 @@
       "installerUrl": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.dmg"
     },
     {
+      "slug": "urbackup-client/windows",
+      "name": "UrBackup Client",
+      "platform": "windows",
+      "version": "2.5.32",
+      "installerUrl": "https://hndl.urbackup.org/Client/2.5.32/UrBackup%20Client%202.5.32(x64).msi"
+    },
+    {
       "slug": "usage-app/darwin",
       "name": "Usage",
       "platform": "darwin",
@@ -10038,6 +10115,13 @@
       "platform": "darwin",
       "version": "4.2.2",
       "installerUrl": "https://180g.s3.amazonaws.com/downloads/Vellum-42200.zip"
+    },
+    {
+      "slug": "veracrypt/windows",
+      "name": "VeraCrypt",
+      "platform": "windows",
+      "version": "1.26.31",
+      "installerUrl": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt_Setup_x64_1.26.31.msi"
     },
     {
       "slug": "vernier-spectral-analysis/darwin",
@@ -10509,6 +10593,13 @@
       "installerUrl": "https://res.cdn.office.net/remote-desktop-windows-client/35f4042e-ab09-43f1-a89f-c9bff9a62eba/WindowsApp_x64_Release_2.0.1747.0.msix"
     },
     {
+      "slug": "windows-exporter/windows",
+      "name": "Windows Exporter",
+      "platform": "windows",
+      "version": "0.32.2",
+      "installerUrl": "https://github.com/prometheus-community/windows_exporter/releases/download/v0.32.2/windows_exporter-0.32.2-amd64.msi"
+    },
+    {
       "slug": "windscribe/windows",
       "name": "Windscribe",
       "platform": "windows",
@@ -10719,6 +10810,13 @@
       "installerUrl": "https://download.xnview.com/old_versions/XnView_MP/XnView_MP-1.12.3-win-x64.exe"
     },
     {
+      "slug": "xpipe/windows",
+      "name": "XPipe",
+      "platform": "windows",
+      "version": "24.14",
+      "installerUrl": "https://github.com/xpipe-io/xpipe/releases/download/24.14/xpipe-installer-windows-x86_64.msi"
+    },
+    {
       "slug": "xquartz/darwin",
       "name": "XQuartz",
       "platform": "darwin",
@@ -10787,6 +10885,13 @@
       "platform": "windows",
       "version": "7.5.1",
       "installerUrl": "https://github.com/Yubico/yubioath-flutter/releases/download/7.5.1/yubico-authenticator-7.5.1-win-x64.msi"
+    },
+    {
+      "slug": "yubico-piv-tool/windows",
+      "name": "Yubico PIV Tool",
+      "platform": "windows",
+      "version": "2.7.3",
+      "installerUrl": "https://developers.yubico.com/yubico-piv-tool/Releases/yubico-piv-tool-2.7.3-win64.msi"
     },
     {
       "slug": "yubico-yubikey-manager/windows",
