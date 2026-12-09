@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T01:05:30Z",
+  "lastUpdated": "2026-12-09T01:06:55Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -9827,14 +9827,14 @@
     {
       "slug": "new-relic-infrastructure-agent/windows",
       "name": "New Relic Infrastructure Agent",
-      "version": "2.2.0",
-      "sha256": "5830786159d302483d073e8a026eedbb9577f3ec1c6a50fbf8e167978ec75a6d",
+      "version": "2.2.1",
+      "sha256": "811ffbe7b4a612ed24bdd9c1dc3f1f836d7c72cf85f74c2298180406a3ce2457",
       "publisher": "CN=\"New Relic, Inc.\", O=\"New Relic, Inc.\", L=San Francisco, S=California, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "01C331132C221038E2DEBD4E825F51CD",
       "thumbprint": "99C80227B0FD6238225C5E27227115F511EC0C1A",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-07T19:23:05Z"
+      "lastUpdated": "2026-12-09T01:05:40Z"
     },
     {
       "slug": "nextcloud-talk/darwin",
@@ -10036,14 +10036,14 @@
     {
       "slug": "nordvpn/windows",
       "name": "NordVPN",
-      "version": "8.17.2.0",
-      "sha256": "442ebe27b343a85a0154c3d93a92dc998f8f23dbd2aa2449790521f7ce5bff89",
+      "version": "8.17.3.0",
+      "sha256": "f3d440e136dd7c0ee1de68fcf637413054aedb724a05cb474cc3335f523a3c79",
       "publisher": "E=admin@nordvpn.com, CN=nordvpn s.a., O=nordvpn s.a., L=Panama City, S=Panama, C=PA, OID.1.3.6.1.4.1.311.60.2.1.3=PA, SERIALNUMBER=155694934, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "62CDF8188D36A4CF37A334FD",
       "thumbprint": "6C8460C71705A019F5F78AF957A57E55D564FB3A",
       "timestamp": "CN=Globalsign R45 TSA for CodeSign 202610, O=GlobalSign nv-sa, C=BE",
-      "lastUpdated": "2026-12-04T12:14:31Z"
+      "lastUpdated": "2026-12-09T01:05:44Z"
     },
     {
       "slug": "nosql-workbench/darwin",
@@ -10216,6 +10216,13 @@
       "signingId": "T68B595LL8:com.novabench.client",
       "teamId": "T68B595LL8",
       "lastUpdated": "2026-11-12T06:30:36Z"
+    },
+    {
+      "slug": "nswagstudio/windows",
+      "name": "NSwagStudio",
+      "version": "14.8.0",
+      "sha256": "7056db4e42b24555e450d85d952f23fbaa991dc41f396c631b851ba7ea50b655",
+      "lastUpdated": "2026-12-09T01:05:49Z"
     },
     {
       "slug": "nucleo/darwin",
@@ -10653,6 +10660,13 @@
       "lastUpdated": "2026-06-16T15:11:52Z"
     },
     {
+      "slug": "openssl-light/windows",
+      "name": "OpenSSL Light",
+      "version": "4.1.1",
+      "sha256": "8622028041d7ce39cf60da276a0601c383d2efae2e16d2631f053952c12f25a6",
+      "lastUpdated": "2026-12-09T01:06:00Z"
+    },
+    {
       "slug": "openvpn-connect/darwin",
       "name": "OpenVPN Connect",
       "version": "3.9.1",
@@ -10803,14 +10817,14 @@
     {
       "slug": "pale-moon/windows",
       "name": "Pale Moon",
-      "version": "35.0.3",
-      "sha256": "585c2fa5cda8f717f942ca66c13144f17feeabcc788f3b5eaa5c432d849131a9",
+      "version": "35.1.0",
+      "sha256": "e56f3697d8b7d7bed3f7821aad52b512e82eaa328013ce252ef2e4dfd745ed07",
       "publisher": "CN=Moonchild Productions, O=Moonchild Productions, L=Bastuträsk, S=Västerbotten, C=SE",
       "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000921CFE9F7E2AF89B9E1030000000921CF",
-      "thumbprint": "8E899FAE71A630A58DDE4DDA82AB4803EBDD5003",
+      "serialNumber": "33000A98B65339E8626F2C040D0000000A98B6",
+      "thumbprint": "9E77B9C7F8EC597C394D42A301EA2642BD580940",
       "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
-      "lastUpdated": "2026-10-27T20:30:10Z"
+      "lastUpdated": "2026-12-09T01:06:13Z"
     },
     {
       "slug": "paletro/darwin",
@@ -11200,6 +11214,18 @@
       "lastUpdated": "2026-05-28T17:41:00Z"
     },
     {
+      "slug": "podman-cli/windows",
+      "name": "Podman CLI",
+      "version": "6.2.1",
+      "sha256": "88faef55794fd12013e5884b4d7af37e25f88a1c87a3a6246b504178397413e4",
+      "publisher": "CN=\"Red Hat, LLC\", OU=Podman, O=\"Red Hat, LLC\", L=Raleigh, S=North Carolina, C=US, SERIALNUMBER=2945436, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "094EA2E5FD0212D6D95EC0D72D8CD339",
+      "thumbprint": "9F2794A5AAD1DC9F977B640AEF10745C208E72EC",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-09T01:06:19Z"
+    },
+    {
       "slug": "podman-desktop/darwin",
       "name": "Podman Desktop",
       "version": "1.31.0",
@@ -11334,14 +11360,14 @@
     {
       "slug": "postgresql-17/windows",
       "name": "PostgreSQL 17",
-      "version": "17.12-2",
-      "sha256": "b783e094354ddabacad02b4dc9eb89ca7ef901a05c53e430ebef8ac8324a96e9",
+      "version": "17.12-3",
+      "sha256": "e738477a0391b4c1c65a15ab1fc192b500262dd12a8e8dbeb49676c5ff73544e",
       "publisher": "CN=EnterpriseDB Corporation, O=EnterpriseDB Corporation, L=Wilmington, S=Delaware, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0DE96C819D6A32A561DFCE5FBDD486AC",
       "thumbprint": "7BEDD1269FCCF7A5D95F18274750B79893C06C70",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-19T17:47:01Z"
+      "lastUpdated": "2026-12-09T01:06:26Z"
     },
     {
       "slug": "postgresql-18/windows",
@@ -11378,14 +11404,14 @@
     {
       "slug": "postman/windows",
       "name": "Postman",
-      "version": "12.40.0",
-      "sha256": "0e202c650af7cb0d047af1f968720dbf32f60eca778b9956e16a176075a21688",
+      "version": "12.40.1",
+      "sha256": "0f506d7f68166990c7e03cbabce45e1dead692a042782361347ae815e8d13387",
       "publisher": "CN=\"Postman, Inc.\", O=\"Postman, Inc.\", L=San Francisco, S=California, C=US, SERIALNUMBER=5814450, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "07114B576EC91D5C5E9065A4EB59B264",
       "thumbprint": "1FBE5308261CD8052D21B011E99DDF62BD189A86",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-07T19:26:45Z"
+      "lastUpdated": "2026-12-09T01:06:31Z"
     },
     {
       "slug": "power-automate/windows",
@@ -11884,6 +11910,18 @@
       "lastUpdated": "2026-11-12T22:27:26Z"
     },
     {
+      "slug": "putty-cac/windows",
+      "name": "PuTTY CAC",
+      "version": "0.85.2.0",
+      "sha256": "d73948469748c11abcc6f71eb7c4f837384c8020691e2305797a10250bfe6fd6",
+      "publisher": "CN=Open Source Developer Bryan Berns, O=Open Source Developer, L=Clifton Park, S=New York, C=US",
+      "issuer": "CN=Certum Code Signing 2021 CA, O=Asseco Data Systems S.A., C=PL",
+      "serialNumber": "59CB508D89BEA84C775370FD25C59942",
+      "thumbprint": "82802376D2DD840614CC00C6EC8AD763CEA6D33C",
+      "timestamp": "CN=Certum Timestamp 2026, O=Asseco Data Systems S.A., C=PL",
+      "lastUpdated": "2026-12-09T01:06:36Z"
+    },
+    {
       "slug": "putty/windows",
       "name": "PuTTY",
       "version": "0.85.0.0",
@@ -11930,14 +11968,14 @@
     {
       "slug": "pycharm/windows",
       "name": "PyCharm",
-      "version": "2026.3.0.2",
-      "sha256": "93dd11806267d223ba906d55c67000775b4bfea8c60caea1ba2b8ec04df4ce3d",
+      "version": "2026.3.1",
+      "sha256": "707310f987a8d6b48c7d6ad3967813c60da8fd93c621f21f87f9957f4db4684b",
       "publisher": "CN=JetBrains s.r.o., O=JetBrains s.r.o., L=Prague, C=CZ, SERIALNUMBER=26502275, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=CZ",
       "issuer": "CN=DigiCert Trusted G4 Code Signing Europe RSA4096 SHA384 2023 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "083EA13884BDFFCE8E5D9D5CAD2EFBDE",
       "thumbprint": "8C1B506D0BD10A911D09FB7EDBCAB383F1CDAF20",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-25T08:04:05Z"
+      "lastUpdated": "2026-12-09T01:06:55Z"
     },
     {
       "slug": "python-3.13-arm64/windows",
