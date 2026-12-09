@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T01:06:55Z",
+  "lastUpdated": "2026-12-09T01:10:50Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -12014,6 +12014,13 @@
       "lastUpdated": "2026-11-01T09:06:59Z"
     },
     {
+      "slug": "python-install-manager/windows",
+      "name": "Python Install Manager",
+      "version": "26.4.240.0",
+      "sha256": "734faa1a06444a60b189d78f206243da05314787b70c9be28e266e2b434d13d8",
+      "lastUpdated": "2026-12-09T01:07:00Z"
+    },
+    {
       "slug": "qalculate/windows",
       "name": "Qalculate!",
       "version": "5.13.2",
@@ -12442,6 +12449,18 @@
       "lastUpdated": "2026-11-25T00:10:10Z"
     },
     {
+      "slug": "remote-utilities-viewer/windows",
+      "name": "Remote Utilities Viewer",
+      "version": "7.9.0.0",
+      "sha256": "7483a4dcafe94545cedce7c35671690f304c9ea1f943d692f7278898a295b114",
+      "publisher": "E=info@remoteutilities.com, CN=REMOTE UTILITIES PTE. LTD., O=REMOTE UTILITIES PTE. LTD., L=Singapore, S=Singapore, C=SG, OID.1.3.6.1.4.1.311.60.2.1.3=SG, SERIALNUMBER=202431257D, OID.2.5.4.15=Private Organization",
+      "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "7D7F15264D835EDCD134EE14",
+      "thumbprint": "CE63F836EBE8C471119EA63BEF74365AB7922086",
+      "timestamp": "CN=Globalsign R45 TSA for CodeSign 202510, O=GlobalSign nv-sa, C=BE",
+      "lastUpdated": "2026-12-09T01:07:06Z"
+    },
+    {
       "slug": "renderdoc/windows",
       "name": "RenderDoc",
       "version": "1.47.0",
@@ -12791,6 +12810,13 @@
       "lastUpdated": "2026-07-08T17:16:56Z"
     },
     {
+      "slug": "rust-msvc/windows",
+      "name": "Rust (MSVC)",
+      "version": "1.100.1",
+      "sha256": "f2d830bc572d263808dc6539a52302ecc322f26de61f121c53c81b56547fb802",
+      "lastUpdated": "2026-12-09T01:09:05Z"
+    },
+    {
       "slug": "rustdesk/darwin",
       "name": "RustDesk",
       "version": "1.5.4",
@@ -12821,6 +12847,18 @@
       "thumbprint": "8C1B506D0BD10A911D09FB7EDBCAB383F1CDAF20",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
       "lastUpdated": "2026-11-25T19:06:31Z"
+    },
+    {
+      "slug": "rvtools/windows",
+      "name": "RVTools",
+      "version": "4.7.1",
+      "sha256": "e39e8eb0068b07b456648e625ea52fbf982858b0ea9bfcc152ca7f82b3af2eb2",
+      "publisher": "CN=Dell Inc., OU=Live Optics, O=Dell Inc., L=Round Rock, S=Texas, C=US",
+      "issuer": "CN=Entrust Code Signing CA - OVCS2, O=\"Entrust, Inc.\", C=US",
+      "serialNumber": "4AE1CA97C42B61B08DFB3A611B8F00F9",
+      "thumbprint": "A57B4F577348EAC7A7F9015605DDFD6E195C94E3",
+      "timestamp": "CN=Entrust Timestamp Authority - TSA1, O=\"Entrust, Inc.\", L=Ottawa, S=Ontario, C=CA",
+      "lastUpdated": "2026-12-09T01:10:09Z"
     },
     {
       "slug": "sabnzbd/darwin",
@@ -13278,14 +13316,14 @@
     {
       "slug": "slack-arm64/windows",
       "name": "Slack (ARM64)",
-      "version": "4.53.292",
-      "sha256": "bbbd094fbad150fb93a4132281f41d7674581bf7a03ab3ed25fbdfd1e217ef12",
+      "version": "4.53.304",
+      "sha256": "b4227e62d3d2359e99268de3163b2387db2655f2c1144ace569f135560b9bf56",
       "publisher": "CN=\"Slack Technologies, LLC\", O=\"Slack Technologies, LLC\", L=San Francisco, S=California, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "029676AE06F73E490D0F396EDB60EFA0",
       "thumbprint": "0F8E24482418F503354682F36FD6298BFFE6C677",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-17T08:09:46Z"
+      "lastUpdated": "2026-12-09T01:10:14Z"
     },
     {
       "slug": "slack/darwin",
@@ -13300,14 +13338,14 @@
     {
       "slug": "slack/windows",
       "name": "Slack",
-      "version": "4.53.292",
-      "sha256": "2117423cdc840d9e842aaa85e253366892d817332e7b4a7249df6af693d11ee6",
+      "version": "4.53.304",
+      "sha256": "e27c40ccf68fa779bd8acc76b59ee791a71ec20252725e24d3254343fda59446",
       "publisher": "CN=\"Slack Technologies, LLC\", O=\"Slack Technologies, LLC\", L=San Francisco, S=California, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "029676AE06F73E490D0F396EDB60EFA0",
       "thumbprint": "0F8E24482418F503354682F36FD6298BFFE6C677",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-17T08:09:50Z"
+      "lastUpdated": "2026-12-09T01:10:18Z"
     },
     {
       "slug": "slicer/darwin",
@@ -13432,6 +13470,13 @@
       "signingId": "JVTX6KC453:com.jeremyvizzini.snapmotion-paddle",
       "teamId": "JVTX6KC453",
       "lastUpdated": "2026-06-10T15:39:00Z"
+    },
+    {
+      "slug": "snoop/windows",
+      "name": "Snoop",
+      "version": "6.2.0",
+      "sha256": "460e5bbc06553ba1a789648c69b9757025e0e1b4010295eb2f5c6004e505bf10",
+      "lastUpdated": "2026-12-09T01:10:23Z"
     },
     {
       "slug": "snowflake-cli/windows",
@@ -13736,6 +13781,18 @@
       "lastUpdated": "2026-11-24T04:45:57Z"
     },
     {
+      "slug": "splunk-universal-forwarder/windows",
+      "name": "Splunk Universal Forwarder",
+      "version": "10.6.2.5",
+      "sha256": "7dbe652c607d6068ee3d85420378015348ff45afb93f7a52b2130ee30993366c",
+      "publisher": "CN=Splunk LLC, O=Splunk LLC, L=San Francisco, S=California, C=US, SERIALNUMBER=4109614, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "0CEF7FB91A2268658536E7857AB5510E",
+      "thumbprint": "3CF06E7C881C1391A88849D9D38CA3E290D4A55E",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-09T01:10:41Z"
+    },
+    {
       "slug": "spokenly/darwin",
       "name": "Spokenly",
       "version": "2.36.7",
@@ -13921,14 +13978,14 @@
     {
       "slug": "standard-notes/windows",
       "name": "Standard Notes",
-      "version": "3.202.0",
-      "sha256": "d69d93d098665c2b62a25ab45b72bdf983a4dae9432ee071981afcb61035761f",
+      "version": "3.202.11",
+      "sha256": "63167dadf3f370a1b2055303e8f7754eefac6a10a07c9896ad7b8f5c36d6af6d",
       "publisher": "CN=Proton AG, O=Proton AG, S=Genève, C=CH, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=CH, SERIALNUMBER=CHE-354.686.492",
       "issuer": "CN=Sectigo Public Code Signing CA EV R36, O=Sectigo Limited, C=GB",
       "serialNumber": "00868BC066D2D89F7DFF7582304D022823",
       "thumbprint": "D23BBAD34FBC0121CA646405A97BCCC81C925981",
       "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
-      "lastUpdated": "2026-09-09T18:26:15Z"
+      "lastUpdated": "2026-12-09T01:10:46Z"
     },
     {
       "slug": "staruml/darwin",
@@ -14028,6 +14085,13 @@
       "version": "1.22.1",
       "sha256": "1aae9d7e65df1e3d46df8ce05018544a43f41f996094a64c201a80d0be621d05",
       "lastUpdated": "2026-08-14T05:27:09Z"
+    },
+    {
+      "slug": "stylus-labs-write/windows",
+      "name": "Stylus Labs Write",
+      "version": "3.1.14",
+      "sha256": "fbff115efb7d607fd7ea2ed31c578349d4676eb6d92bf894bfeed7693ff6f517",
+      "lastUpdated": "2026-12-09T01:10:50Z"
     },
     {
       "slug": "sublime-merge/darwin",
