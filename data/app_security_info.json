@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T16:50:20Z",
+  "lastUpdated": "2026-12-10T16:52:36Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -1099,26 +1099,26 @@
     {
       "slug": "aptakube/windows",
       "name": "Aptakube",
-      "version": "1.23.1",
-      "sha256": "8bc97f31482df4e929314217b139d1176c7fbf11d651e0f64c44ad42aaebe2ac",
+      "version": "1.23.2",
+      "sha256": "42a96be0caf4c61fa6969cab69cd5232b7b897c1df81aea7380559fb6a24231b",
       "publisher": "CN=Zandar Labs SL, O=Zandar Labs SL, S=Alicante, C=ES, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=ES, SERIALNUMBER=B22969513",
       "issuer": "CN=Sectigo Public Code Signing CA EV R36, O=Sectigo Limited, C=GB",
       "serialNumber": "1DF4D4810494636285589CE5243A4A87",
       "thumbprint": "5A5C1C713A4AA79DDED47BE4C92087AEE2E43C46",
       "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
-      "lastUpdated": "2026-11-27T04:42:23Z"
+      "lastUpdated": "2026-12-10T16:50:26Z"
     },
     {
       "slug": "arc-arm64/windows",
       "name": "Arc (ARM64)",
-      "version": "1.134.0.312",
-      "sha256": "185bab211cb868f310e86326828b247d5c08506f8011552a4321fcfe365985bb",
+      "version": "1.135.0.285",
+      "sha256": "885a2a8d8a2a89ad384e93d9617dca4c0d67507b7a3d71fa9bca9dd53357db9a",
       "publisher": "E=hello@thebrowser.company, CN=THE BROWSER COMPANY OF NEW YORK INC., O=THE BROWSER COMPANY OF NEW YORK INC., STREET=295 LAFAYETTE STREET, L=New York, S=New York, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=7571542, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "7D7A54EE336F1627FB1D6A0F",
       "thumbprint": "946D32716C80C147BFC13566AADAF65D7CE80778",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-07T19:13:15Z"
+      "lastUpdated": "2026-12-10T16:50:33Z"
     },
     {
       "slug": "arc/darwin",
@@ -1133,14 +1133,14 @@
     {
       "slug": "arc/windows",
       "name": "Arc",
-      "version": "1.134.0.312",
-      "sha256": "94ef06ebb6cf6052e535661175ba75b9715b1905deca2f851e520d19ce20ce55",
+      "version": "1.135.0.285",
+      "sha256": "a60c723d1df16ad78707557d299d6e6abecb318f3a4ba9c439def9a08e415d1b",
       "publisher": "E=hello@thebrowser.company, CN=THE BROWSER COMPANY OF NEW YORK INC., O=THE BROWSER COMPANY OF NEW YORK INC., STREET=295 LAFAYETTE STREET, L=New York, S=New York, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=7571542, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "7D7A54EE336F1627FB1D6A0F",
       "thumbprint": "946D32716C80C147BFC13566AADAF65D7CE80778",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-02T21:26:12Z"
+      "lastUpdated": "2026-12-10T16:50:41Z"
     },
     {
       "slug": "archaeology/darwin",
@@ -1318,21 +1318,21 @@
     {
       "slug": "aws-cli/windows",
       "name": "AWS Command Line Interface v2",
-      "version": "2.43.4",
-      "sha256": "12c5ceb9e126dd3544b1bc4086147838c0be028f3d94bbe5ef120cdea1335ea2",
+      "version": "2.43.6",
+      "sha256": "601ff6a8e82c41664e29321256dec9aa1f3c7037d1f7e38fad12adedf465f617",
       "publisher": "CN=\"Amazon Web Services, Inc.\", OU=AWS, O=\"Amazon Web Services, Inc.\", L=Seattle, S=Washington, C=US, SERIALNUMBER=4152954, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0590C4CF0DB014199953A68CFCE9B0E7",
       "thumbprint": "81A9EFB93199F2C7441EE14050360EDAB7E8242A",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-09T00:59:00Z"
+      "lastUpdated": "2026-12-10T16:51:03Z"
     },
     {
       "slug": "aws-sam-cli/windows",
       "name": "AWS SAM Command Line Interface",
-      "version": "1.174.1",
-      "sha256": "e416cccf6eddeff0606575befc5e6d450e3209bda41aeaa0796f604f5f9e1873",
-      "lastUpdated": "2026-11-25T19:01:39Z"
+      "version": "1.175.0",
+      "sha256": "0bd0e5bb62bccfefe8483d26ed551634185d909ca7979b4ae75b2137e5fa4f39",
+      "lastUpdated": "2026-12-10T16:51:47Z"
     },
     {
       "slug": "aws-session-manager-plugin/windows",
@@ -1529,14 +1529,14 @@
     {
       "slug": "bandiview/windows",
       "name": "BandiView",
-      "version": "8.05",
-      "sha256": "54da34f75fe9f9e5ee3342458b6e6e49864c900aaf061f0816a080ce67d876a4",
+      "version": "8.06",
+      "sha256": "634f32aa1c1683bfc66500afdf44f1d9360be0fc446bbb4c69889293240c6b25",
       "publisher": "CN=Bandisoft International Inc., O=Bandisoft International Inc., S=Seoul, C=KR, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=KR, SERIALNUMBER=683-88-02252",
       "issuer": "CN=Sectigo Public Code Signing CA EV R36, O=Sectigo Limited, C=GB",
       "serialNumber": "2B6BEACAB9C955776C52C4BBE1619F3F",
       "thumbprint": "5913750EA6A5235CAB33D32662DBB0106E7F688F",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-03T21:53:02Z"
+      "lastUpdated": "2026-12-10T16:51:54Z"
     },
     {
       "slug": "bartender/darwin",
@@ -1581,9 +1581,9 @@
     {
       "slug": "bdash/windows",
       "name": "Bdash",
-      "version": "1.35.4",
-      "sha256": "026e5a43f63c8d70abb6daa8548af4ca92261300ddf1bc933546b9578df59cc7",
-      "lastUpdated": "2026-10-22T18:55:09Z"
+      "version": "1.36.0",
+      "sha256": "457fb47bf94135e893d191ab4e3d0bd671764f182d1cf5d4980c1a3bc23c81c9",
+      "lastUpdated": "2026-12-10T16:51:58Z"
     },
     {
       "slug": "beaver-notes/darwin",
@@ -2398,14 +2398,14 @@
     {
       "slug": "certify-the-web/windows",
       "name": "Certify The Web",
-      "version": "7.5.0",
-      "sha256": "2f26bba4421b27cf1b876c5db6a67dbc4ff2b965eda5c6fc09f9dca83c19b97c",
+      "version": "7.5.1",
+      "sha256": "0e26c85de164b32e973fa736d213ea3b04fc24b6c43a08c3043f89b4d775f9b2",
       "publisher": "CN=Webprofusion Pty Ltd, O=Webprofusion Pty Ltd, S=Western Australia, C=AU",
       "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
       "serialNumber": "00E880BC895ED938CF535BB4E88DD41C6C",
       "thumbprint": "D060FBB58AD364EAF77FF3B269DB35B03CACF6B5",
       "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
-      "lastUpdated": "2026-12-02T00:32:06Z"
+      "lastUpdated": "2026-12-10T16:52:02Z"
     },
     {
       "slug": "charles/darwin",
@@ -2650,14 +2650,14 @@
     {
       "slug": "claude-arm64/windows",
       "name": "Claude (ARM64)",
-      "version": "18.19841.1",
-      "sha256": "9304a7e29cc98c20a5d5afe2e87ee27b7a856a5f1ebce11cd01a2f35452b6c5c",
+      "version": "18.35363.2",
+      "sha256": "1c82aaa02cd933748b019aba6062c4df3e18d7f2cf16458fcb8940c059fb665a",
       "publisher": "CN=\"Anthropic, PBC\", O=\"Anthropic, PBC\", L=San Francisco, S=California, C=US, SERIALNUMBER=4860621, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "041E6EC51F56103427278E202EC875B8",
       "thumbprint": "60C2D9C51F09822FFF4F194DE9EEDB67451292D1",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-04T12:10:07Z"
+      "lastUpdated": "2026-12-10T16:52:36Z"
     },
     {
       "slug": "claude-devtools/darwin",
