@@ -1,132 +1,6 @@
 {
   "changes": [
     {
-      "date": "2026-11-24T23:28:12Z",
-      "appName": "Ollama",
-      "slug": "ollama/windows",
-      "platform": "windows",
-      "oldVersion": "0.40.16",
-      "newVersion": "0.40.18",
-      "installerUrl": "https://github.com/ollama/ollama/releases/download/v0.40.18/OllamaSetup.exe"
-    },
-    {
-      "date": "2026-11-24T23:28:12Z",
-      "appName": "Clop",
-      "slug": "clop/darwin",
-      "platform": "darwin",
-      "oldVersion": "3.7.6",
-      "newVersion": "3.7.7",
-      "installerUrl": "https://files.lowtechguys.com/releases/Clop-3.7.7.dmg"
-    },
-    {
-      "date": "2026-11-24T23:28:12Z",
-      "appName": "Mullvad Browser",
-      "slug": "mullvad-browser/windows",
-      "platform": "windows",
-      "oldVersion": "16.0.2",
-      "newVersion": "16.0.3",
-      "installerUrl": "https://github.com/mullvad/mullvad-browser/releases/download/16.0.3/mullvad-browser-windows-x86_64-16.0.3.exe"
-    },
-    {
-      "date": "2026-11-24T23:28:12Z",
-      "appName": "Microsoft Teams",
-      "slug": "microsoft-teams/windows",
-      "platform": "windows",
-      "oldVersion": "26288.2004.5269.3420",
-      "newVersion": "26304.1207.5384.858",
-      "installerUrl": "https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x64/26304.1207.5384.858/MSTeams-x64.msix"
-    },
-    {
-      "date": "2026-11-24T23:28:12Z",
-      "appName": "Google Chrome",
-      "slug": "google-chrome/windows",
-      "platform": "windows",
-      "oldVersion": "158.0.8127.37",
-      "newVersion": "158.0.8127.89",
-      "installerUrl": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi"
-    },
-    {
-      "date": "2026-11-25T07:27:17Z",
-      "appName": "Superhuman",
-      "slug": "superhuman/darwin",
-      "platform": "darwin",
-      "oldVersion": "1045.0.0",
-      "newVersion": "1045.0.4",
-      "installerUrl": "https://storage.googleapis.com/download.superhuman.com/supertron-update/Superhuman-1045.0.4-arm64-latest-mac.zip"
-    },
-    {
-      "date": "2026-11-25T07:27:17Z",
-      "appName": "Tuple",
-      "slug": "tuple/darwin",
-      "platform": "darwin",
-      "oldVersion": "3.4.2",
-      "newVersion": "3.4.3",
-      "installerUrl": "https://d32ifkf9k9ezcg.cloudfront.net/production/sparkle/tuple-3.4.3-2026-11-24-4faec63048.zip"
-    },
-    {
-      "date": "2026-11-25T07:27:17Z",
-      "appName": "ChatGPT Desktop",
-      "slug": "chatgpt/darwin",
-      "platform": "darwin",
-      "oldVersion": "26.1120.41243",
-      "newVersion": "26.1120.50957",
-      "installerUrl": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1120.50957.zip"
-    },
-    {
-      "date": "2026-11-25T07:27:17Z",
-      "appName": "Dia",
-      "slug": "dia/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.58.1",
-      "newVersion": "1.58.2",
-      "installerUrl": "https://releases.diabrowser.com/release/Dia-1.58.2-91529.zip"
-    },
-    {
-      "date": "2026-11-25T07:27:17Z",
-      "appName": "IntelliJ IDEA",
-      "slug": "intellij-idea/darwin",
-      "platform": "darwin",
-      "oldVersion": "2026.3",
-      "newVersion": "2026.3.0.1",
-      "installerUrl": "https://download.jetbrains.com/idea/ideaIU-2026.3.0.1-aarch64.dmg"
-    },
-    {
-      "date": "2026-11-25T07:27:17Z",
-      "appName": "Teleport Connect",
-      "slug": "teleport-connect/darwin",
-      "platform": "darwin",
-      "oldVersion": "19.0.0",
-      "newVersion": "19.0.1",
-      "installerUrl": "https://cdn.teleport.dev/Teleport%20Connect-19.0.1.dmg"
-    },
-    {
-      "date": "2026-11-25T07:27:17Z",
-      "appName": "JetBrains Toolbox",
-      "slug": "jetbrains-toolbox/darwin",
-      "platform": "darwin",
-      "oldVersion": "3.9.1",
-      "newVersion": "3.9.2",
-      "installerUrl": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.9.2.89815-arm64.dmg"
-    },
-    {
-      "date": "2026-11-25T07:27:17Z",
-      "appName": "Teleport Connect",
-      "slug": "teleport-connect/windows",
-      "platform": "windows",
-      "oldVersion": "19.0.0",
-      "newVersion": "19.0.1",
-      "installerUrl": "https://cdn.teleport.dev/Teleport%20Connect%20Setup-19.0.1.exe"
-    },
-    {
-      "date": "2026-11-25T07:27:17Z",
-      "appName": "Hoppscotch",
-      "slug": "hoppscotch/windows",
-      "platform": "windows",
-      "oldVersion": "",
-      "newVersion": "26.11.0",
-      "installerUrl": "https://github.com/hoppscotch/releases/releases/download/v26.11.0-0/Hoppscotch_win_x64.msi"
-    },
-    {
       "date": "2026-11-25T07:27:17Z",
       "appName": "Santa",
       "slug": "santa/darwin",
@@ -8999,6 +8873,132 @@
       "oldVersion": "10.0.15",
       "newVersion": "10.0.16",
       "installerUrl": "https://download.microsoft.com/download/44e1bccb-1601-465f-9c41-cc3aedfa682f/209d5b43-ff7b-42ad-8186-27ddb217966c/dotnet-runtime-10.0.16-win-x64.exe"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "Python Install Manager",
+      "slug": "python-install-manager/windows",
+      "platform": "windows",
+      "oldVersion": "26.4.240.0",
+      "newVersion": "26.5.240.0",
+      "installerUrl": "https://www.python.org/ftp/python/pymanager/python-manager-26.5.msi"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "Reqable",
+      "slug": "reqable/windows",
+      "platform": "windows",
+      "oldVersion": "3.3.18",
+      "newVersion": "3.3.19",
+      "installerUrl": "https://github.com/reqable/reqable-app/releases/download/3.3.19/reqable-app-windows-x86_64.exe"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "Paint.NET (ARM64)",
+      "slug": "paint-dot-net-arm64/windows",
+      "platform": "windows",
+      "oldVersion": "5.2",
+      "newVersion": "5.2.1",
+      "installerUrl": "https://github.com/paintdotnet/release/releases/download/v5.2.1/paint.net.5.2.1.winmsi.arm64.zip"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "Grok Bot",
+      "slug": "grok-bot/windows",
+      "platform": "windows",
+      "oldVersion": "1.9.0",
+      "newVersion": "1.10.0",
+      "installerUrl": "https://downloads.cursor.com/grokbot/stable/win32-x64/1.10.0/Grok_Bot_1.10.0_Setup.exe"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "Evernote",
+      "slug": "evernote/darwin",
+      "platform": "darwin",
+      "oldVersion": "11.45.7",
+      "newVersion": "11.46.5",
+      "installerUrl": "https://mac.desktop.evernote.com/builds/Evernote-latest.dmg"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "Adobe Acrobat Reader",
+      "slug": "adobe-acrobat-reader/windows",
+      "platform": "windows",
+      "oldVersion": "26.003.22182",
+      "newVersion": "26.003.22210",
+      "installerUrl": "https://ardownload2.adobe.com/pub/adobe/acrobat/win/AcrobatDC/2600322210/AcroRdrDCx642600322210_MUI.exe"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "Duo Desktop",
+      "slug": "duo-desktop/windows",
+      "platform": "windows",
+      "oldVersion": "7.23.0",
+      "newVersion": "7.24.0",
+      "installerUrl": "https://dl.duosecurity.com/DuoDesktop-7.24.0.msi"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "Etcher",
+      "slug": "balenaetcher/darwin",
+      "platform": "darwin",
+      "oldVersion": "2.1.9",
+      "newVersion": "2.1.12",
+      "installerUrl": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-arm64.dmg"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "ClipboardFusion",
+      "slug": "clipboardfusion/windows",
+      "platform": "windows",
+      "oldVersion": "6.3.0.0",
+      "newVersion": "6.4.0.0",
+      "installerUrl": "https://binaryfortressdownloads.com/Download/BFSFiles/104/ClipboardFusionSetup-6.4.exe"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "Microsoft .NET Desktop Runtime 10",
+      "slug": "microsoft-dotnet-desktop-runtime-10/windows",
+      "platform": "windows",
+      "oldVersion": "10.0.15",
+      "newVersion": "10.0.16",
+      "installerUrl": "https://download.microsoft.com/download/91e2a7be-db21-4df0-be3e-56aa8b96af02/5fe82fec-2fb4-4a85-871a-859550d33f4c/windowsdesktop-runtime-10.0.16-win-x64.exe"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "Paint.NET",
+      "slug": "paint-dot-net/windows",
+      "platform": "windows",
+      "oldVersion": "5.2",
+      "newVersion": "5.2.1",
+      "installerUrl": "https://github.com/paintdotnet/release/releases/download/v5.2.1/paint.net.5.2.1.winmsi.x64.zip"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "010 Editor",
+      "slug": "010-editor/windows",
+      "platform": "windows",
+      "oldVersion": "17.0.2",
+      "newVersion": "17.0.3",
+      "installerUrl": "https://download.sweetscape.com/010EditorWin64Installer17.0.3.exe"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "Box Drive",
+      "slug": "box-drive/windows",
+      "platform": "windows",
+      "oldVersion": "2.55.145",
+      "newVersion": "2.56.275",
+      "installerUrl": "https://e3.boxcdn.net/desktop/releases/win/BoxDrive.msi"
+    },
+    {
+      "date": "2026-12-10T01:22:37Z",
+      "appName": "RustRover",
+      "slug": "rustrover/windows",
+      "platform": "windows",
+      "oldVersion": "2026.3.1.1",
+      "newVersion": "2026.3.2",
+      "installerUrl": "https://download.jetbrains.com/rustrover/RustRover-2026.3.2.exe"
     }
   ]
 }
