@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T05:16:59Z",
+  "lastUpdated": "2026-12-11T05:17:57Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -11261,6 +11261,13 @@
       "lastUpdated": "2026-06-11T16:28:43Z"
     },
     {
+      "slug": "peazip/windows",
+      "name": "PeaZip",
+      "version": "11.5.0",
+      "sha256": "78aeff4d2c918a6762fb02df70ae3adfa1d26bee35c179b2c8092daa154a3ce3",
+      "lastUpdated": "2026-12-11T05:17:08Z"
+    },
+    {
       "slug": "pgadmin4/darwin",
       "name": "pgAdmin 4",
       "version": "9.19",
@@ -11273,14 +11280,14 @@
     {
       "slug": "pgadmin4/windows",
       "name": "pgAdmin 4",
-      "version": "9.19",
-      "sha256": "8b1a1df434c53244ac1ec691f11a48350bbd3de4781d6661e1e1368d7eaf31fe",
+      "version": "9.20",
+      "sha256": "071db711661425197c3068e946fa51527b02d0868517b2f4bb02d6ef94c32ffe",
       "publisher": "CN=\"Open Source Developer, David John Page\", O=Open Source Developer, L=Faringdon, S=Oxfordshire, C=GB",
       "issuer": "CN=Certum Code Signing 2021 CA, O=Asseco Data Systems S.A., C=PL",
       "serialNumber": "42D77F9AF2FB01322FA9E3C16AE1D8A8",
       "thumbprint": "B3F1E372C0C51897404A297EBC8EE7E6E5C3A052",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-10-30T09:15:48Z"
+      "lastUpdated": "2026-12-11T05:17:14Z"
     },
     {
       "slug": "phoenix-slides/darwin",
@@ -11511,6 +11518,18 @@
       "thumbprint": "9F2794A5AAD1DC9F977B640AEF10745C208E72EC",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
       "lastUpdated": "2026-11-24T04:58:14Z"
+    },
+    {
+      "slug": "poedit/windows",
+      "name": "Poedit",
+      "version": "3.10",
+      "sha256": "bc14cbb57eecaedd358fb61efc6464ab9f54b9e63a745c4b6cddce605e2b4e5a",
+      "publisher": "CN=Václav Slavík, O=Václav Slavík, L=Dobřejovice, C=CZ",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "0FB54655A9DFAEF379ACAF132094666C",
+      "thumbprint": "657AAC05B5477A892FD3C045BD63F58C63A5730F",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-11T05:17:16Z"
     },
     {
       "slug": "poly-studio/windows",
@@ -12004,6 +12023,18 @@
       "lastUpdated": "2026-11-17T00:28:33Z"
     },
     {
+      "slug": "proton-mail-bridge/windows",
+      "name": "Proton Mail Bridge",
+      "version": "3.27.2",
+      "sha256": "60be9e343840391629dd692c9b3339dee98ee6ff140e150dcb3866921c3e3268",
+      "publisher": "CN=Proton AG, O=Proton AG, S=Genève, C=CH, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=CH, SERIALNUMBER=CHE-354.686.492",
+      "issuer": "CN=Sectigo Public Code Signing CA EV R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "00D5C40262370C7020E69EA96FC8923BD2",
+      "thumbprint": "31C0FEA3571C95531AF43DC2BCB9D4F6F8EA7502",
+      "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
+      "lastUpdated": "2026-12-11T05:17:19Z"
+    },
+    {
       "slug": "proton-mail/darwin",
       "name": "Proton Mail",
       "version": "1.16.1",
@@ -12141,6 +12172,18 @@
       "thumbprint": "D6EF400F00828EAEDC04E224DDE8DC5DB6B5D196",
       "timestamp": "CN=SSL.com Timestamping Unit 2026 E1, O=SSL Corp, L=Houston, S=Texas, C=US",
       "lastUpdated": "2026-12-08T13:04:44Z"
+    },
+    {
+      "slug": "prusaslicer/windows",
+      "name": "PrusaSlicer",
+      "version": "2.9.7",
+      "sha256": "7862babe08627be87120356dc9f443c094652c1f151a78ff234b0e461c46805e",
+      "publisher": "CN=Prusa Research a.s., O=Prusa Research a.s., L=Praha, C=CZ, SERIALNUMBER=06649114, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=CZ",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "0103112EAAC6C649F5D4FF2F1DBF475F",
+      "thumbprint": "1BA835462EA7B9F9F7BD119786190564C3B0456A",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-11T05:17:23Z"
     },
     {
       "slug": "pulsar/darwin",
@@ -13291,6 +13334,13 @@
       "lastUpdated": "2026-11-03T00:58:03Z"
     },
     {
+      "slug": "scribus/windows",
+      "name": "Scribus",
+      "version": "1.6.6",
+      "sha256": "4c7313da22b8daa025dab0a2d57e82e8b1827c8a46a02db1d4e78b6037b40264",
+      "lastUpdated": "2026-12-11T05:17:30Z"
+    },
+    {
       "slug": "scrivener/darwin",
       "name": "Scrivener",
       "version": "3.5.2",
@@ -13433,6 +13483,18 @@
       "lastUpdated": "2026-10-01T16:31:02Z"
     },
     {
+      "slug": "sharex/windows",
+      "name": "ShareX",
+      "version": "22.5.0",
+      "sha256": "0ac699fde6d29c53ec135864509a7b802fa2e9004484f34165095e5a744d4c0f",
+      "publisher": "CN=Ember Swan, O=Ember Swan, L=Paris, S=Paris, C=FR",
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000B2536BE5FE8B2004EBEE00000000B2536",
+      "thumbprint": "809A120F80A264ABB533389501FA813EDCC9E809",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-11T05:17:35Z"
+    },
+    {
       "slug": "shift/darwin",
       "name": "Shift",
       "version": "9.6.9.1283",
@@ -13515,6 +13577,13 @@
       "signingId": "MLZTD8K9AU:com.apptorium.SideNotes-paddle",
       "teamId": "MLZTD8K9AU",
       "lastUpdated": "2026-09-21T16:40:04Z"
+    },
+    {
+      "slug": "sigil/windows",
+      "name": "Sigil",
+      "version": "2.8.6",
+      "sha256": "95cf12e2611f5cbf38ba079281f7806f696c6e7c81ba5c52112508be2a482d6b",
+      "lastUpdated": "2026-12-11T05:17:41Z"
     },
     {
       "slug": "sigmaos/darwin",
@@ -13746,14 +13815,14 @@
     {
       "slug": "snowflake-cli/windows",
       "name": "Snowflake CLI",
-      "version": "3.35.0.0",
-      "sha256": "12bc6740a020c5d528f940c5d3b3c1d3d679c6c02474f051d909130c4d5943ac",
+      "version": "3.36.0.0",
+      "sha256": "b7732c5cfeb647674f107f98acbcc8f9b59c98fe5ad90cd21f97299b653ed2e1",
       "publisher": "CN=Snowflake Inc., O=Snowflake Inc., L=Bozeman, S=Montana, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0A65623ADF8E3EBA5A50156CD823A498",
       "thumbprint": "3A9E68FA72D6ACF5D86EAF147CE1E192F313BD72",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-10T16:57:15Z"
+      "lastUpdated": "2026-12-11T05:17:47Z"
     },
     {
       "slug": "snowflake-snowsql/darwin",
@@ -14313,6 +14382,18 @@
       "signingId": "3WW8XR23DF:org.stellarium.Stellarium",
       "teamId": "3WW8XR23DF",
       "lastUpdated": "2026-09-29T08:27:53Z"
+    },
+    {
+      "slug": "stellarium/windows",
+      "name": "Stellarium",
+      "version": "26.3",
+      "sha256": "06d0444e02bca3ad9703e08a641270576c1df581088eb3e7549870887e039cd8",
+      "publisher": "CN=SignPath Foundation, O=SignPath Foundation, L=Lewes, S=Delaware, C=US",
+      "issuer": "CN=GlobalSign GCC R45 CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "17178EE6A8E9F644173E094B",
+      "thumbprint": "F2B8C48C5EEA7658FB2D68CBEE056C7809D283E2",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-11T05:17:57Z"
     },
     {
       "slug": "stillcolor/darwin",
