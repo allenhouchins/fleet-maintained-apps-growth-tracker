@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T05:06:49Z",
+  "lastUpdated": "2026-12-11T05:14:31Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -848,14 +848,14 @@
     {
       "slug": "amazon-dcv-server/windows",
       "name": "Amazon DCV Server",
-      "version": "26.0.25174.0",
-      "sha256": "b01d5a589fa22912b10426be1a22b7fa401d6ac9ba11ec9c9b0323c40b666fa7",
+      "version": "26.0.26285.0",
+      "sha256": "6be701ceb54d31c2ccc3dae5093e01d32c0340d566cb7820b7a5cf52fb04d637",
       "publisher": "CN=\"Amazon Web Services, Inc.\", OU=AWS HPC and Visualization - NICE, O=\"Amazon Web Services, Inc.\", L=Seattle, S=Washington, C=US, SERIALNUMBER=4152954, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0F43653A67DF65964A3F8A400B04D7D2",
       "thumbprint": "1F7DC29702F0ABBC3C34A50BD39D3929417D577B",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-10-29T10:03:17Z"
+      "lastUpdated": "2026-12-11T05:07:04Z"
     },
     {
       "slug": "amazon-redshift-odbc-driver/windows",
@@ -922,6 +922,13 @@
       "thumbprint": "607A3EDAA64933E94422FC8F0C80388E0590986C",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
       "lastUpdated": "2026-12-09T00:58:29Z"
+    },
+    {
+      "slug": "angry-ip-scanner/windows",
+      "name": "Angry IP Scanner",
+      "version": "3.12.2",
+      "sha256": "ed6daf48d8648f722900b9eee5d60a73f28715f7b4558050a09e0690aa324c04",
+      "lastUpdated": "2026-12-11T05:07:07Z"
     },
     {
       "slug": "anka-virtualization/darwin",
@@ -2063,14 +2070,14 @@
     {
       "slug": "brave-browser/windows",
       "name": "Brave",
-      "version": "158.1.100.62",
-      "sha256": "0714ed0c3d0476a9eb5ebc46acde5b31c0bcec997d59d5a941af850712adf705",
+      "version": "159.1.101.63",
+      "sha256": "0772f2e73e41dfee649652a9303233667be59c5b77bb4b4ab248cc8fba2bb503",
       "publisher": "CN=\"Brave Software, Inc.\", O=\"Brave Software, Inc.\", L=San Francisco, S=California, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0E982FDDF06E93E911065D037D4DD482",
       "thumbprint": "F8AC5F11DE7E26383B7A389FC19A2613835799D7",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-04T12:09:19Z"
+      "lastUpdated": "2026-12-11T05:07:12Z"
     },
     {
       "slug": "breaktimer/darwin",
@@ -2442,14 +2449,14 @@
     {
       "slug": "chatbox/windows",
       "name": "Chatbox",
-      "version": "1.24.8",
-      "sha256": "2103a9d0c216d3a7562b47d6aeb2580a6ed75c47cdc2b494e98891527819db2f",
+      "version": "1.25.0",
+      "sha256": "cfec9c89b8685c7cc601013f75c8cd59a33fb82ab23ea88792ebae1613400599",
       "publisher": "CN=\"Mediocre, LLC\", O=\"Mediocre, LLC\", L=NEWARK, S=DELAWARE, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=10053229, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "44700F2E934C58424E9B6606",
       "thumbprint": "5DEDBB1C58FED1BB8FDE1DD6A807C931394AEF7D",
       "timestamp": "CN=Globalsign R45 TSA for CodeSign 202610, O=GlobalSign nv-sa, C=BE",
-      "lastUpdated": "2026-12-07T19:13:59Z"
+      "lastUpdated": "2026-12-11T05:07:18Z"
     },
     {
       "slug": "chatgpt-arm64/windows",
@@ -2662,14 +2669,14 @@
     {
       "slug": "claude-arm64/windows",
       "name": "Claude (ARM64)",
-      "version": "18.35363.2",
-      "sha256": "1c82aaa02cd933748b019aba6062c4df3e18d7f2cf16458fcb8940c059fb665a",
+      "version": "18.57950.2",
+      "sha256": "640edb85a39daff59787e8f6254aedd543e47fd5e59da0c920d9670b77d919c1",
       "publisher": "CN=\"Anthropic, PBC\", O=\"Anthropic, PBC\", L=San Francisco, S=California, C=US, SERIALNUMBER=4860621, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "041E6EC51F56103427278E202EC875B8",
       "thumbprint": "60C2D9C51F09822FFF4F194DE9EEDB67451292D1",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-10T16:52:36Z"
+      "lastUpdated": "2026-12-11T05:13:45Z"
     },
     {
       "slug": "claude-devtools/darwin",
@@ -2694,14 +2701,14 @@
     {
       "slug": "claude/windows",
       "name": "Claude",
-      "version": "18.35363.2",
-      "sha256": "ba462ca52f1640a028cece1ee4fe4dc6f2dbcd8c9ca364a6aa421e77abb19766",
+      "version": "18.57950.2",
+      "sha256": "4b416b9f671ab52b3d065632550dc15b4f999f1a2898f8f2f2b4414221714e63",
       "publisher": "CN=\"Anthropic, PBC\", O=\"Anthropic, PBC\", L=San Francisco, S=California, C=US, SERIALNUMBER=4860621, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "041E6EC51F56103427278E202EC875B8",
       "thumbprint": "60C2D9C51F09822FFF4F194DE9EEDB67451292D1",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-10T16:52:42Z"
+      "lastUpdated": "2026-12-11T05:13:52Z"
     },
     {
       "slug": "cleanclip/darwin",
@@ -3165,6 +3172,13 @@
       "lastUpdated": "2026-12-05T02:24:47Z"
     },
     {
+      "slug": "copyq/windows",
+      "name": "CopyQ",
+      "version": "17.0.0",
+      "sha256": "33585174067273b391df13c0332adb60a3797ec47bfff9c26ff7c26e7dcd85d8",
+      "lastUpdated": "2026-12-11T05:13:59Z"
+    },
+    {
       "slug": "cork/darwin",
       "name": "Cork",
       "version": "2.1.2.2",
@@ -3316,6 +3330,18 @@
       "thumbprint": "B6EA7551219638742BF6FF9A40594B5DD228737F",
       "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "lastUpdated": "2026-11-19T00:04:42Z"
+    },
+    {
+      "slug": "crystaldiskinfo/windows",
+      "name": "CrystalDiskInfo",
+      "version": "9.9.5",
+      "sha256": "17cf38131d89003c666d499ccb62b5b9418b0127d7f362aeefeaa048481a8912",
+      "publisher": "CN=CrystalMark Inc., O=CrystalMark Inc., STREET=\"5-31-1, Minami 2-Jo Nishi\", L=\"Sapporo, Chuo-ku\", S=Hokkaido, C=JP, OID.1.3.6.1.4.1.311.60.2.1.3=JP, SERIALNUMBER=430001093727, OID.2.5.4.15=Private Organization",
+      "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "4D156E713122E2B084654635",
+      "thumbprint": "AEDECD29C5EEECB55F96D97650E7ECDF5B1C3BE5",
+      "timestamp": "CN=Globalsign R45 TSA for CodeSign 202510, O=GlobalSign nv-sa, C=BE",
+      "lastUpdated": "2026-12-11T05:14:02Z"
     },
     {
       "slug": "crystaldiskmark/windows",
@@ -4094,6 +4120,13 @@
       "signingId": "6QF6Z7X8UW:com.diffusionbee.diffusionbee",
       "teamId": "6QF6Z7X8UW",
       "lastUpdated": "2026-06-11T19:22:14Z"
+    },
+    {
+      "slug": "digikam/windows",
+      "name": "digiKam",
+      "version": "9.2.0",
+      "sha256": "fda83ba7720f07dd32e56710f8866f61daa2fa907d0cd62d224ab59020910c64",
+      "lastUpdated": "2026-12-11T05:14:31Z"
     },
     {
       "slug": "digiseal-reader/windows",
