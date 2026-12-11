@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T05:17:57Z",
+  "lastUpdated": "2026-12-11T05:20:48Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -14472,6 +14472,13 @@
       "lastUpdated": "2026-11-02T07:27:59Z"
     },
     {
+      "slug": "subtitle-edit/windows",
+      "name": "Subtitle Edit",
+      "version": "5.4.0.0",
+      "sha256": "d7f83a1b618bb881e2f3b5b5ab7e8638b9b98007b2b5e40099bfcb7bb607fa8f",
+      "lastUpdated": "2026-12-11T05:18:01Z"
+    },
+    {
       "slug": "super-productivity/darwin",
       "name": "Super Productivity",
       "version": "20.3.2",
@@ -14732,6 +14739,18 @@
       "lastUpdated": "2026-10-07T18:54:33Z"
     },
     {
+      "slug": "tabby/windows",
+      "name": "Tabby",
+      "version": "1.0.238",
+      "sha256": "55d15ddd2ed4307d13359a5f9f79ea0728cead4c5c723d4a5029715ccfb7886b",
+      "publisher": "CN=Eugen Pankov Softwareentwicklung, O=Eugen Pankov Softwareentwicklung, L=Düsseldorf, C=DE",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing Europe RSA4096 SHA384 2023 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "0ED3AA24026904504728E7BA34FA99CC",
+      "thumbprint": "A04699ED7E01AFBDB99AE9E93204956801BE6B3C",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-11T05:18:06Z"
+    },
+    {
       "slug": "tableau-desktop/windows",
       "name": "Tableau Desktop",
       "version": "26.3.3010",
@@ -14898,14 +14917,14 @@
     {
       "slug": "teamviewer-host/windows",
       "name": "TeamViewer Host",
-      "version": "15.84.7",
-      "sha256": "c23a56b654d55b498e6f3d368ab2886dd3cd4b3de84bd4c18adf896c1b4a2f64",
+      "version": "15.84.8",
+      "sha256": "73088a031a13a390c1e424c8f9fb4f4b672e77bef2fd310450f6958abb9414a8",
       "publisher": "CN=TeamViewer Germany GmbH, O=TeamViewer Germany GmbH, L=Göppingen, C=DE",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "047DF4694FCC5004B5CFF6BE10BFC8E8",
       "thumbprint": "DA9105E8E66F11E8030B05B20EE9E1164ADCF893",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-07T19:29:32Z"
+      "lastUpdated": "2026-12-11T05:18:09Z"
     },
     {
       "slug": "teamviewer/darwin",
@@ -15002,6 +15021,18 @@
       ]
     },
     {
+      "slug": "tera-term/windows",
+      "name": "Tera Term",
+      "version": "5.7.2",
+      "sha256": "a0ba83c3f953b83c50185b1ccc563b1ffa817d05bccff983731901b7473d8c89",
+      "publisher": "CN=SignPath Foundation, O=SignPath Foundation, L=Lewes, S=Delaware, C=US",
+      "issuer": "CN=GlobalSign GCC R45 CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "2F52E11743AA52473CFF7C42",
+      "thumbprint": "F0ABA6081BC5A78FDEFA51136213D3B5F6D67480",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-11T05:18:11Z"
+    },
+    {
       "slug": "termius/darwin",
       "name": "Termius",
       "version": "10.4.1",
@@ -15058,6 +15089,18 @@
       "lastUpdated": "2026-06-12T15:40:38Z"
     },
     {
+      "slug": "texstudio/windows",
+      "name": "TeXstudio",
+      "version": "4.9.10",
+      "sha256": "77aabe169b366b7eda73f98eafda9236d078a5f184c010f618a00ca5d3dd049e",
+      "publisher": "CN=SignPath Foundation, O=SignPath Foundation, L=Lewes, S=Delaware, C=US",
+      "issuer": "CN=GlobalSign GCC R45 CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "22C83A7ACD28401A0F2060AD",
+      "thumbprint": "B15B4CCA19CC15CBCA8013F69F39FA46FA444B4E",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-11T05:18:16Z"
+    },
+    {
       "slug": "textexpander/darwin",
       "name": "TextExpander",
       "version": "8.6",
@@ -15098,6 +15141,18 @@
       "signingId": "S8EX82NJP6:com.macpaw.site.theunarchiver",
       "teamId": "S8EX82NJP6",
       "lastUpdated": "2026-03-11T20:14:45Z"
+    },
+    {
+      "slug": "thonny/windows",
+      "name": "Thonny",
+      "version": "5.0.1",
+      "sha256": "a2b04784cd2ee7d4c22ed46865de5e8ba6eaf55950543ef9546374f53cf778a5",
+      "publisher": "CN=Open Source Developer Aivar Annamaa, O=Open Source Developer, L=Tartu, S=Tartumaa, C=EE",
+      "issuer": "CN=Certum Code Signing 2021 CA, O=Asseco Data Systems S.A., C=PL",
+      "serialNumber": "3466D690608C6B929AB3F6F1D3FA9B0C",
+      "thumbprint": "C6B30EA99439483373BE7974207BBF7524E5812D",
+      "timestamp": "CN=Certum Timestamp 2026, O=Asseco Data Systems S.A., C=PL",
+      "lastUpdated": "2026-12-11T05:18:18Z"
     },
     {
       "slug": "thorium/darwin",
@@ -15174,6 +15229,18 @@
       "lastUpdated": "2026-12-09T00:45:01Z"
     },
     {
+      "slug": "ticktick/windows",
+      "name": "TickTick",
+      "version": "8.2.6.0",
+      "sha256": "147be7b553e78a99379932e601f0499ddb452b3607dcf2ee31108e0cb58d8a18",
+      "publisher": "CN=Appest Inc, O=Appest Inc, S=Delaware, C=US",
+      "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "378A05024C5EB66F227162E06E6C969F",
+      "thumbprint": "9B7A465F9C9CE3D58FAAC428CE604DA7959950B9",
+      "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
+      "lastUpdated": "2026-12-11T05:18:21Z"
+    },
+    {
       "slug": "tidal/darwin",
       "name": "TIDAL",
       "version": "2.48.0",
@@ -15182,6 +15249,18 @@
       "signingId": "GK2243L7KB:com.tidal.desktop",
       "teamId": "GK2243L7KB",
       "lastUpdated": "2026-11-12T06:41:04Z"
+    },
+    {
+      "slug": "tigervnc/windows",
+      "name": "TigerVNC",
+      "version": "1.16.2",
+      "sha256": "96a0117c8d0d55ea2e2c20e3d9d9a798011da8c5a813a35cd0b9e006d58bb7f4",
+      "publisher": "CN=\"Open Source Developer, Brian Hinz\", O=Open Source Developer, L=Ellicott City, S=Maryland, C=US",
+      "issuer": "CN=Certum Code Signing 2021 CA, O=Asseco Data Systems S.A., C=PL",
+      "serialNumber": "3E68E62C8D675783FD4F08D9755DA88E",
+      "thumbprint": "772A7FED0A9250155B2D7D04DBE02F3A2C502BDD",
+      "timestamp": "CN=Certum Timestamp 2026, O=Asseco Data Systems S.A., C=PL",
+      "lastUpdated": "2026-12-11T05:18:23Z"
     },
     {
       "slug": "tightvnc/windows",
@@ -15449,6 +15528,18 @@
       "signingId": "VE8FC488U5:com.panic.Transmit",
       "teamId": "VE8FC488U5",
       "lastUpdated": "2026-10-02T01:41:08Z"
+    },
+    {
+      "slug": "treesize-free/windows",
+      "name": "TreeSize Free",
+      "version": "4.8.1.610",
+      "sha256": "d800f1765539194a088cd06b2b8a73c40c4a1001425f2a892f495a53db9da2de",
+      "publisher": "CN=JAM Software GmbH, O=JAM Software GmbH, STREET=Am Wissenschaftspark 26, L=Trier, S=Rheinland-Pfalz, C=DE, OID.1.3.6.1.4.1.311.60.2.1.1=Wittlich, OID.1.3.6.1.4.1.311.60.2.1.2=Rheinland-Pfalz, OID.1.3.6.1.4.1.311.60.2.1.3=DE, SERIALNUMBER=HRB 4920, OID.2.5.4.15=Private Organization",
+      "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "29E0933DC5FF421623CB6DC4",
+      "thumbprint": "CEA9DA931176CA5325DA7ABD5E049F0967C9284A",
+      "timestamp": "CN=Globalsign TSA for CodeSign1 - R6, O=GlobalSign nv-sa, C=BE",
+      "lastUpdated": "2026-12-11T05:18:33Z"
     },
     {
       "slug": "trex/darwin",
@@ -16539,6 +16630,18 @@
       "thumbprint": "B54BACBD648D094FD923F91C7738B2EDA75EBDCB",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
       "lastUpdated": "2026-12-07T19:34:32Z"
+    },
+    {
+      "slug": "winmerge/windows",
+      "name": "WinMerge",
+      "version": "2.16.60.2",
+      "sha256": "7b31e9fe35c8be9537237ba30a6b67941855ff0a47721432cc7dde1743f20b34",
+      "publisher": "CN=Takashi Sawanaka, O=Takashi Sawanaka, L=Chiba, S=Chiba, C=JP",
+      "issuer": "CN=Certum Code Signing 2021 CA, O=Asseco Data Systems S.A., C=PL",
+      "serialNumber": "3CC2AC32388AF47FD73002188BEAB7BE",
+      "thumbprint": "4F8C8F56C77DCC6C96FE293589E06E4411C230C9",
+      "timestamp": "CN=Certum Timestamp 2026, O=Asseco Data Systems S.A., C=PL",
+      "lastUpdated": "2026-12-11T05:20:48Z"
     },
     {
       "slug": "winrar/windows",
