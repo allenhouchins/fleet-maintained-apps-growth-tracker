@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T05:16:08Z",
+  "lastUpdated": "2026-12-11T05:16:59Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -8881,6 +8881,18 @@
       "lastUpdated": "2026-12-04T12:14:02Z"
     },
     {
+      "slug": "mediainfo/windows",
+      "name": "MediaInfo",
+      "version": "26.10",
+      "sha256": "e84193f2c068c677804924763e4cf9c7bc3d7138482ab174939a5b66cd896d6e",
+      "publisher": "CN=MEDIAAREA.NET, O=MEDIAAREA.NET, L=Curienne, S=Auvergne-Rhône-Alpes, C=FR",
+      "issuer": "CN=SSL.com Code Signing Intermediate CA ECC R2, O=SSL Corp, L=Houston, S=Texas, C=US",
+      "serialNumber": "0A9E11795AFC096D7548F8941A00C9E1",
+      "thumbprint": "2B4651E0FF6F2822809AB584ED68C9941151EE48",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-11T05:16:11Z"
+    },
+    {
       "slug": "meetingbar/darwin",
       "name": "MeetingBar",
       "version": "5.0.1",
@@ -8911,6 +8923,13 @@
       "thumbprint": "8F181A3567B55143D1CC403BADF686D9D5ECF61E",
       "timestamp": "CN=Globalsign R45 TSA for CodeSign 202510, O=GlobalSign nv-sa, C=BE",
       "lastUpdated": "2026-11-19T07:36:53Z"
+    },
+    {
+      "slug": "meld/windows",
+      "name": "Meld",
+      "version": "3.24.1",
+      "sha256": "96ada1d7a9e40b9ceca868d5d25d5fd5bda8a7abbfa5bb58c8c20d70654f10e0",
+      "lastUpdated": "2026-12-11T05:16:14Z"
     },
     {
       "slug": "mellel/darwin",
@@ -9055,6 +9074,18 @@
       "signingId": "UBF8T346G9:com.microsoft.StorageExplorer",
       "teamId": "UBF8T346G9",
       "lastUpdated": "2026-11-07T08:35:21Z"
+    },
+    {
+      "slug": "microsoft-azure-storage-explorer/windows",
+      "name": "Microsoft Azure Storage Explorer",
+      "version": "1.47.1",
+      "sha256": "6c248ed66b69ff8867ebd07bb0f86f741cd91ca4a9caeb01b755ed0656abebce",
+      "publisher": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "issuer": "CN=Microsoft Code Signing PCA 2024, O=Microsoft Corporation, C=US",
+      "serialNumber": "330000021D4D19C84ED70F574800000000021D",
+      "thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:8603-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-11T05:16:20Z"
     },
     {
       "slug": "microsoft-copilot/windows",
@@ -9433,6 +9464,13 @@
       "lastUpdated": "2026-06-07T13:46:21Z"
     },
     {
+      "slug": "minikube/windows",
+      "name": "Minikube",
+      "version": "1.39.0",
+      "sha256": "13334fb9aaf70a2b88a9dcd51bd888b265f2817dbc9e1fdf7f5410c797178674",
+      "lastUpdated": "2026-12-11T05:16:23Z"
+    },
+    {
       "slug": "minisim/darwin",
       "name": "MiniSim",
       "version": "0.10.0",
@@ -9670,6 +9708,13 @@
       "lastUpdated": "2026-12-09T01:05:16Z"
     },
     {
+      "slug": "mpc-hc/windows",
+      "name": "MPC-HC",
+      "version": "2.8.6",
+      "sha256": "12163aeec51d62f8a2fa24abea08ff4fa38b4030bcf558241953d944594f25a9",
+      "lastUpdated": "2026-12-11T05:16:26Z"
+    },
+    {
       "slug": "mqttx/darwin",
       "name": "MQTTX",
       "version": "1.13.3",
@@ -9786,6 +9831,18 @@
       "lastUpdated": "2026-12-04T11:29:00Z"
     },
     {
+      "slug": "musicbrainz-picard/windows",
+      "name": "MusicBrainz Picard",
+      "version": "3.0.6",
+      "sha256": "fda9c393df094fb65b8224ca668f5f437460985a9d23706ff85ba83116c285d6",
+      "publisher": "CN=MetaBrainz Foundation Inc., O=MetaBrainz Foundation Inc., L=Covina, S=California, C=US",
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000B92DFAB7625F6CC0AF3F50000000B92DF",
+      "thumbprint": "3E7F1495381ABCCC980401699C24DF74CD784F9C",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-11T05:16:32Z"
+    },
+    {
       "slug": "mx-power-gadget/darwin",
       "name": "Mx Power Gadget",
       "version": "1.6.5",
@@ -9878,6 +9935,18 @@
       "signingId": "W8U66ET244:com.newtek.Application-Mac-NDI-AccessManager",
       "teamId": "W8U66ET244",
       "lastUpdated": "2026-11-19T00:52:12Z"
+    },
+    {
+      "slug": "neo4j-desktop/windows",
+      "name": "Neo4j Desktop",
+      "version": "2.3.3",
+      "sha256": "034974090cfafc5612e491f8e2ff11d397619910305a2ac2d8b2347ee5384642",
+      "publisher": "CN=\"Neo4j, Inc.\", O=\"Neo4j, Inc.\", L=San Mateo, S=California, C=US, SERIALNUMBER=5007564, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "0C9F537733D5B334B756199C692703D5",
+      "thumbprint": "99417414A122F81E59682735169C88234DD5B3B1",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-11T05:16:45Z"
     },
     {
       "slug": "neofinder/darwin",
@@ -10255,6 +10324,18 @@
       "thumbprint": "1E8E0D13B608BA908572C1A129FAEC5D228DF8A2",
       "timestamp": "CN=Globalsign R45 TSA for CodeSign 202510, O=GlobalSign nv-sa, C=BE",
       "lastUpdated": "2026-11-12T16:06:35Z"
+    },
+    {
+      "slug": "notepad3/windows",
+      "name": "Notepad3",
+      "version": "7.26.602.1",
+      "sha256": "9cf68b38bcc1aa679050b9069174ab222383ba004c37bdd47056cafc71626be9",
+      "publisher": "CN=\"Open Source Developer, Derick Payne\", O=Open Source Developer, L=George, S=Western Cape, C=ZA",
+      "issuer": "CN=Certum Code Signing 2021 CA, O=Asseco Data Systems S.A., C=PL",
+      "serialNumber": "1E2DD0A3452A2F9EDB8D141246D9F488",
+      "thumbprint": "D997AC84CA9D78338FD6656646B4BC8216ABCCC4",
+      "timestamp": "CN=Certum Timestamp 2026, O=Asseco Data Systems S.A., C=PL",
+      "lastUpdated": "2026-12-11T05:16:47Z"
     },
     {
       "slug": "notepadexe/darwin",
@@ -10825,6 +10906,13 @@
       "lastUpdated": "2026-06-16T15:11:52Z"
     },
     {
+      "slug": "openshot/windows",
+      "name": "OpenShot Video Editor",
+      "version": "4.3.0",
+      "sha256": "c46c422db99de8332f05530746f9986e4776f5a08c979c1738cfa232e765c6e7",
+      "lastUpdated": "2026-12-11T05:16:53Z"
+    },
+    {
       "slug": "openssl-light/windows",
       "name": "OpenSSL Light",
       "version": "4.1.1",
@@ -10894,6 +10982,18 @@
       "signingId": "HUAQ24HBR6:dev.kdrag0n.MacVirt",
       "teamId": "HUAQ24HBR6",
       "lastUpdated": "2026-10-23T18:28:37Z"
+    },
+    {
+      "slug": "orcaslicer/windows",
+      "name": "OrcaSlicer",
+      "version": "2.5.3",
+      "sha256": "ea19b629da6b115e71ad2c0fc100dfe8ae3839207dadb596834cd9daa945be8b",
+      "publisher": "CN=ORCASLICER PTE. LTD., O=ORCASLICER PTE. LTD., S=Central Singapore, C=SG",
+      "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "00BB108C2CFF69CF97931A177844685C32",
+      "thumbprint": "53D1529F8A26FC1A84A2EE90AF1FA4582B80715A",
+      "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
+      "lastUpdated": "2026-12-11T05:16:59Z"
     },
     {
       "slug": "origami-studio/darwin",
