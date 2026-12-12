@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T02:36:01Z",
+  "lastUpdated": "2026-12-12T02:37:27Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -368,6 +368,18 @@
       "thumbprint": "D8D4CC908E1AE75E103726EA35A01945562C1A61",
       "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7B1A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "lastUpdated": "2026-12-12T02:36:01Z"
+    },
+    {
+      "slug": "aegisub/windows",
+      "name": "Aegisub",
+      "version": "3.5.1",
+      "sha256": "a1c6e03f9e3117af36641f70146495b713b9dc821bd77f1a1e3fbf0c7ef13053",
+      "publisher": "CN=Ryan Lucia, O=Ryan Lucia, L=Huddleston, S=va, C=US",
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
+      "serialNumber": "3300086C5C8EF7FFE0D5F650C2000000086C5C",
+      "thumbprint": "ECFF1AF2B06BCA35EC3E9325B7E664BF8E48781C",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-12T02:36:05Z"
     },
     {
       "slug": "affinity-arm64/windows",
@@ -848,14 +860,14 @@
     {
       "slug": "amazon-dcv-client/windows",
       "name": "Amazon DCV Client",
-      "version": "26.0.14158.0",
-      "sha256": "19538e0a38c19947e2b665d6d613377325f931016f2511cf38a2f7611b0fcf41",
+      "version": "26.0.15730.0",
+      "sha256": "0c9e6ac6d5166196bc5a8ab99671cd62d66f9763255b2fddf34105acee97298e",
       "publisher": "CN=\"Amazon Web Services, Inc.\", OU=AWS HPC and Visualization - NICE, O=\"Amazon Web Services, Inc.\", L=Seattle, S=Washington, C=US, SERIALNUMBER=4152954, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0F43653A67DF65964A3F8A400B04D7D2",
       "thumbprint": "1F7DC29702F0ABBC3C34A50BD39D3929417D577B",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-04T09:15:04Z"
+      "lastUpdated": "2026-12-12T02:36:22Z"
     },
     {
       "slug": "amazon-dcv-server/windows",
@@ -965,9 +977,9 @@
     {
       "slug": "another-redis-desktop-manager/windows",
       "name": "Another Redis Desktop Manager",
-      "version": "1.7.4",
-      "sha256": "a7f9788dda0bf9d6c52f9df1e2e6d43d9823540f2aacfe3632a4956db5091a41",
-      "lastUpdated": "2026-08-20T14:56:51Z"
+      "version": "1.7.6",
+      "sha256": "ab46765688ab7d844b143d68686667fa763eb2cd38fa74cd03ec80e74b157d0e",
+      "lastUpdated": "2026-12-12T02:36:27Z"
     },
     {
       "slug": "antigravity-ide/darwin",
@@ -1289,9 +1301,9 @@
     {
       "slug": "autohotkey/windows",
       "name": "AutoHotkey",
-      "version": "2.0.33",
-      "sha256": "1c732251b7fa979f243b49223c1fbde510ebce4c2ec54e0f85fb1625368095d8",
-      "lastUpdated": "2026-11-30T13:26:58Z"
+      "version": "2.0.34",
+      "sha256": "68f4de71e14841972faa9589fd1b9666eaf1d6922a80e9ee11e2c678728351a6",
+      "lastUpdated": "2026-12-12T02:36:29Z"
     },
     {
       "slug": "autopsy/windows",
@@ -1522,6 +1534,18 @@
       "signingId": "3DPKD72KQ7:com.balsamiq.wireframes",
       "teamId": "3DPKD72KQ7",
       "lastUpdated": "2026-06-10T21:39:03Z"
+    },
+    {
+      "slug": "balsamiq-wireframes/windows",
+      "name": "Balsamiq Wireframes",
+      "version": "4.8.6",
+      "sha256": "5e290c98792fdf7eaa9235b9757c4a9e16e5c5a660427f03e9d9f361a8fd53a3",
+      "publisher": "CN=BALSAMIQ SRL, O=BALSAMIQ SRL, L=BOLOGNA, S=BOLOGNA, C=IT",
+      "issuer": "CN=SSL.com Code Signing Intermediate CA RSA R1, O=SSL Corp, L=Houston, S=Texas, C=US",
+      "serialNumber": "40B4AE1F062A3E9977E055660E457C34",
+      "thumbprint": "047B6E24438EB9139BBF227D336BAA563BEEB1CD",
+      "timestamp": "CN=SSL.com Timestamping Unit 2024 E1, O=SSL Corp, L=Houston, S=Texas, C=US",
+      "lastUpdated": "2026-12-12T02:36:36Z"
     },
     {
       "slug": "bambu-studio/darwin",
@@ -2153,6 +2177,18 @@
       "lastUpdated": "2026-09-22T00:06:36Z"
     },
     {
+      "slug": "bulk-rename-utility/windows",
+      "name": "Bulk Rename Utility",
+      "version": "4.1.0.1",
+      "sha256": "85c2802b285930aaac73ae76d39c6d4bf8a39f3d6e82d4eb0639c40da49911b8",
+      "publisher": "CN=TGRMN  Software (ACEBROOK PTY LTD), O=TGRMN  Software (ACEBROOK PTY LTD), S=South Australia, C=AU, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=AU, SERIALNUMBER=69 108 950 367",
+      "issuer": "CN=Sectigo Public Code Signing CA EV R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "00FA23EDF9E5B8D79353F017A6FCEFC07A",
+      "thumbprint": "6E848876ED55DC2D12CB489F3F4FE1616EE7EC88",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2025 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-12T02:36:38Z"
+    },
+    {
       "slug": "bunch/darwin",
       "name": "Bunch",
       "version": "1.4.34",
@@ -2681,14 +2717,14 @@
     {
       "slug": "claude-arm64/windows",
       "name": "Claude (ARM64)",
-      "version": "18.57950.2",
-      "sha256": "640edb85a39daff59787e8f6254aedd543e47fd5e59da0c920d9670b77d919c1",
+      "version": "19.9903.1",
+      "sha256": "86b89cff1a30346e7925573acdacd1571ea729f682913084513412860bc427bb",
       "publisher": "CN=\"Anthropic, PBC\", O=\"Anthropic, PBC\", L=San Francisco, S=California, C=US, SERIALNUMBER=4860621, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "041E6EC51F56103427278E202EC875B8",
       "thumbprint": "60C2D9C51F09822FFF4F194DE9EEDB67451292D1",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-11T05:13:45Z"
+      "lastUpdated": "2026-12-12T02:37:07Z"
     },
     {
       "slug": "claude-devtools/darwin",
@@ -2713,14 +2749,14 @@
     {
       "slug": "claude/windows",
       "name": "Claude",
-      "version": "18.57950.2",
-      "sha256": "4b416b9f671ab52b3d065632550dc15b4f999f1a2898f8f2f2b4414221714e63",
+      "version": "19.9903.1",
+      "sha256": "1c26aae7be4d923febf435c3cac2a4840eb3f76b621c547444b3496b945de6f1",
       "publisher": "CN=\"Anthropic, PBC\", O=\"Anthropic, PBC\", L=San Francisco, S=California, C=US, SERIALNUMBER=4860621, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "041E6EC51F56103427278E202EC875B8",
       "thumbprint": "60C2D9C51F09822FFF4F194DE9EEDB67451292D1",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-11T05:13:52Z"
+      "lastUpdated": "2026-12-12T02:37:14Z"
     },
     {
       "slug": "cleanclip/darwin",
@@ -4205,6 +4241,18 @@
       "signingId": "73YQY62QM3:com.displaylink.DisplayLinkUserAgent",
       "teamId": "73YQY62QM3",
       "lastUpdated": "2026-11-05T19:55:42Z"
+    },
+    {
+      "slug": "ditto/windows",
+      "name": "Ditto",
+      "version": "3.25.113.0",
+      "sha256": "fc354f1e9b9d2984099d4da93b4c569866dfe9bf1f590c1313e85e07f41224d3",
+      "publisher": "CN=SignPath Foundation, O=SignPath Foundation, L=Lewes, S=Delaware, C=US",
+      "issuer": "CN=GlobalSign GCC R45 CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
+      "serialNumber": "04443A31EDBC6AFF292BFCA0",
+      "thumbprint": "26BB7356CA8CB80459DD2D79265EE53BD46BE6B6",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2025 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-12T02:37:27Z"
     },
     {
       "slug": "dngrep-arm64/windows",
