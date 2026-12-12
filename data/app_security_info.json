@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T02:41:23Z",
+  "lastUpdated": "2026-12-12T02:42:28Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -12622,6 +12622,18 @@
       "lastUpdated": "2026-12-02T21:15:49Z"
     },
     {
+      "slug": "rambox/windows",
+      "name": "Rambox",
+      "version": "3.2.0",
+      "sha256": "d1e704dc6430615fb0b24c137795066edcb96314b7a1924337b62055776d9695",
+      "publisher": "CN=Rambox LLC, O=Rambox LLC, S=Wyoming, C=US",
+      "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "5D7FA77382E9164CE6C5B121C6AD50BF",
+      "thumbprint": "3BF67FC91C480CBB0A6886844C9F07D7263FB4F0",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-12T02:41:30Z"
+    },
+    {
       "slug": "rancher/darwin",
       "name": "Rancher Desktop",
       "version": "1.25.0",
@@ -12913,6 +12925,13 @@
       "thumbprint": "CE63F836EBE8C471119EA63BEF74365AB7922086",
       "timestamp": "CN=Globalsign R45 TSA for CodeSign 202510, O=GlobalSign nv-sa, C=BE",
       "lastUpdated": "2026-12-09T01:07:06Z"
+    },
+    {
+      "slug": "renamer/windows",
+      "name": "ReNamer",
+      "version": "7.10",
+      "sha256": "b13dc2062f29d6b1e064818686474ae1cb7abce8fb684ca773769b1a9ccca77c",
+      "lastUpdated": "2026-12-12T02:41:35Z"
     },
     {
       "slug": "renderdoc/windows",
@@ -13772,6 +13791,18 @@
       "signingId": "3D9SMH4RWM:com.ToWatchList.SimpleComic",
       "teamId": "3D9SMH4RWM",
       "lastUpdated": "2026-12-11T04:50:21Z"
+    },
+    {
+      "slug": "simplenote/windows",
+      "name": "Simplenote",
+      "version": "2.27.2",
+      "sha256": "df8a62b921d87ba502fb7b2206a83272a8aeb76236ba9b8964f118253efb25b0",
+      "publisher": "CN=Automattic Inc., O=Automattic Inc., L=San Francisco, S=California, C=US",
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000B6784475B9DB0840193EB0000000B6784",
+      "thumbprint": "94769F35BE62C7A4CB2D7C0C1EB5949B49693122",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-12T02:41:43Z"
     },
     {
       "slug": "sketch/darwin",
@@ -15107,14 +15138,14 @@
     {
       "slug": "telegram/windows",
       "name": "Telegram",
-      "version": "7.5.2",
-      "sha256": "9e8a7906fcdc01a058595f3dcf1733f428750a7f56f49173d6270640e6c61009",
+      "version": "7.5.3",
+      "sha256": "3df4528ec476a548120be47b2162107e28ad15401f7d0b758252b640a5973c6c",
       "publisher": "E=info@telegram.org, CN=Telegram FZ-LLC, O=Telegram FZ-LLC, L=Dubai, S=Dubai, C=AE, OID.1.3.6.1.4.1.311.60.2.1.2=Dubai, OID.1.3.6.1.4.1.311.60.2.1.3=AE, SERIALNUMBER=94349, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "5D1F24A60AE1A27511D88625",
       "thumbprint": "C8CB11E5352916312801039AEDC5F9E8C78E48D8",
       "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
-      "lastUpdated": "2026-12-10T16:57:39Z"
+      "lastUpdated": "2026-12-12T02:41:50Z"
     },
     {
       "slug": "teleport-connect/darwin",
@@ -15165,6 +15196,13 @@
           "lastUpdated": "2026-12-11T04:56:55Z"
         }
       ]
+    },
+    {
+      "slug": "tenacity/windows",
+      "name": "Tenacity",
+      "version": "1.3.5",
+      "sha256": "e8c5d9090ca2ffb64789e3df9991cf7e05989c63482d811b9b7d8e1277643c5d",
+      "lastUpdated": "2026-12-12T02:41:54Z"
     },
     {
       "slug": "tera-term/windows",
@@ -15377,14 +15415,14 @@
     {
       "slug": "ticktick/windows",
       "name": "TickTick",
-      "version": "8.2.7.0",
-      "sha256": "2dd3fe0080b645bfed4f4862ed687e611b994fae096e632e78eacd68e8399df4",
+      "version": "8.2.7.1",
+      "sha256": "6be42582d1707f4cb5bb72aab2c63b25ae4b1dddec42a7b9999a42ad6ac6116f",
       "publisher": "CN=Appest Inc, O=Appest Inc, S=Delaware, C=US",
       "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
       "serialNumber": "378A05024C5EB66F227162E06E6C969F",
       "thumbprint": "9B7A465F9C9CE3D58FAAC428CE604DA7959950B9",
       "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
-      "lastUpdated": "2026-12-11T09:07:34Z"
+      "lastUpdated": "2026-12-12T02:41:57Z"
     },
     {
       "slug": "tidal/darwin",
@@ -15678,14 +15716,14 @@
     {
       "slug": "treesize-free/windows",
       "name": "TreeSize Free",
-      "version": "4.8.1.610",
+      "version": "4.8.1",
       "sha256": "d800f1765539194a088cd06b2b8a73c40c4a1001425f2a892f495a53db9da2de",
       "publisher": "CN=JAM Software GmbH, O=JAM Software GmbH, STREET=Am Wissenschaftspark 26, L=Trier, S=Rheinland-Pfalz, C=DE, OID.1.3.6.1.4.1.311.60.2.1.1=Wittlich, OID.1.3.6.1.4.1.311.60.2.1.2=Rheinland-Pfalz, OID.1.3.6.1.4.1.311.60.2.1.3=DE, SERIALNUMBER=HRB 4920, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "29E0933DC5FF421623CB6DC4",
       "thumbprint": "CEA9DA931176CA5325DA7ABD5E049F0967C9284A",
       "timestamp": "CN=Globalsign TSA for CodeSign1 - R6, O=GlobalSign nv-sa, C=BE",
-      "lastUpdated": "2026-12-11T05:18:33Z"
+      "lastUpdated": "2026-12-12T02:42:07Z"
     },
     {
       "slug": "trex/darwin",
@@ -15941,6 +15979,13 @@
       "signingId": "W2T4W74X87:org.upscayl.Upscayl",
       "teamId": "W2T4W74X87",
       "lastUpdated": "2026-06-09T22:05:54Z"
+    },
+    {
+      "slug": "upscayl/windows",
+      "name": "Upscayl",
+      "version": "2.15.0",
+      "sha256": "5dd7f58abafae2907fede489324a074cb6959a93c5714f3d0609650ab942ff3c",
+      "lastUpdated": "2026-12-12T02:42:15Z"
     },
     {
       "slug": "urbackup-client/windows",
@@ -16916,6 +16961,18 @@
       "lastUpdated": "2026-12-11T09:07:58Z"
     },
     {
+      "slug": "wizfile/windows",
+      "name": "WizFile",
+      "version": "3.15",
+      "sha256": "d65d392bae45a2e95a3950fe09c5822e552db498067300450dc4729c4dca7917",
+      "publisher": "CN=Antibody Software Limited, O=Antibody Software Limited, S=Bay of Plenty, C=NZ, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=NZ, SERIALNUMBER=1988665",
+      "issuer": "CN=Sectigo Public Code Signing CA EV R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "0081232FE4832F5AEAC9C6DE08BCF78E69",
+      "thumbprint": "C7892266DA60F6DB7C4886EA377AFD37E6E274D0",
+      "timestamp": "CN=Sectigo Public Time Stamping Signer R36, O=Sectigo Limited, S=West Yorkshire, C=GB",
+      "lastUpdated": "2026-12-12T02:42:24Z"
+    },
+    {
       "slug": "wiztree/windows",
       "name": "WizTree",
       "version": "4.34",
@@ -16956,6 +17013,18 @@
       "signingId": "SYB6NBR48V:com.workflowy.desktop",
       "teamId": "SYB6NBR48V",
       "lastUpdated": "2026-12-02T21:22:05Z"
+    },
+    {
+      "slug": "workrave/windows",
+      "name": "Workrave",
+      "version": "1.11.6",
+      "sha256": "39335226739b7e55368e0c4a82f43895f8d01a490507420b43fc71b383f5ce0f",
+      "publisher": "CN=Rob Caelers, O=Rob Caelers, L=Eindhoven, C=NL",
+      "issuer": "CN=Certum Code Signing 2021 CA, O=Asseco Data Systems S.A., C=PL",
+      "serialNumber": "430B2970114DFD7C016D61E68B2460FA",
+      "thumbprint": "8A6C00EA53544734E2F460B6F5C020EA114784C1",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-12T02:42:28Z"
     },
     {
       "slug": "worksheet-crafter/darwin",
