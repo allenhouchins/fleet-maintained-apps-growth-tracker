@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T02:37:27Z",
+  "lastUpdated": "2026-12-12T02:39:56Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -4434,6 +4434,13 @@
       "lastUpdated": "2026-12-02T21:01:13Z"
     },
     {
+      "slug": "doxygen/windows",
+      "name": "Doxygen",
+      "version": "1.18.0",
+      "sha256": "d322c96ec74547bf6e77e9c538537540ccfd4ada06f1b05df06e713f668cf3c7",
+      "lastUpdated": "2026-12-12T02:37:32Z"
+    },
+    {
       "slug": "draftable-desktop/windows",
       "name": "Draftable Desktop",
       "version": "26.12.0",
@@ -5179,13 +5186,13 @@
     {
       "slug": "evernote/windows",
       "name": "Evernote",
-      "version": "11.45.7",
-      "sha256": "15850903ccfda4a287d388b442670872b745e9b20e2f9be035da2471b9da4e89",
+      "version": "11.46.6",
+      "sha256": "a581955b20abe5ddde287c697c622d0778a1084573eeea122cbddb00bba44ad0",
       "publisher": "CN=Evernote Corporation, SERIALNUMBER=3882795, OID.2.5.4.15=Private Organization, O=Evernote Corporation, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, L=San Diego, S=California, C=US",
       "issuer": "CN=Entrust Extended Validation Code Signing CA - EVCS2, O=\"Entrust, Inc.\", C=US",
       "serialNumber": "2AEC553C8491731254AE3E619246B2AF",
       "thumbprint": "980E273B2DBC256396E334532EB8416E1F9B3151",
-      "lastUpdated": "2026-12-04T12:11:40Z"
+      "lastUpdated": "2026-12-12T02:37:47Z"
     },
     {
       "slug": "everything/windows",
@@ -5310,6 +5317,13 @@
       "signingId": "55E9FPJ93P:org.ferdium.ferdium-app",
       "teamId": "55E9FPJ93P",
       "lastUpdated": "2026-09-08T18:46:41Z"
+    },
+    {
+      "slug": "ferdium/windows",
+      "name": "Ferdium",
+      "version": "7.2.3",
+      "sha256": "ab15d3efcfc7703ac13d159c8a784ff73b22d0c83cd96fbcc33b5527719a9be3",
+      "lastUpdated": "2026-12-12T02:37:56Z"
     },
     {
       "slug": "fetch-app/darwin",
@@ -6704,6 +6718,18 @@
       "lastUpdated": "2026-12-07T19:19:19Z"
     },
     {
+      "slug": "greenshot/windows",
+      "name": "Greenshot",
+      "version": "1.3.328",
+      "sha256": "5d6ec298fb30c010351c100d85dec0fa6f2188833f2bc8edf594d785d9aa478a",
+      "publisher": "CN=Thomas Braun, O=Thomas Braun, STREET=Hirschenrangen 31, PostalCode=90607, L=Rückersdorf, S=Bavaria, C=DE, SERIALNUMBER=01.09.2021, OID.1.3.6.1.4.1.311.60.2.1.1=Rückersdorf, OID.1.3.6.1.4.1.311.60.2.1.2=Bavaria, OID.1.3.6.1.4.1.311.60.2.1.3=DE, OID.2.5.4.15=Business Entity",
+      "issuer": "CN=Certum Extended Validation Code Signing 2021 CA, O=Asseco Data Systems S.A., C=PL",
+      "serialNumber": "5B03926975413BEFCCDA9C0E90CC8515",
+      "thumbprint": "0279EDB6AED5A2E5CA5857044601DB730389B321",
+      "timestamp": "CN=Certum Timestamp 2026, O=Asseco Data Systems S.A., C=PL",
+      "lastUpdated": "2026-12-12T02:37:58Z"
+    },
+    {
       "slug": "grepwin/windows",
       "name": "grepWin",
       "version": "2.1.1434",
@@ -6738,14 +6764,14 @@
     {
       "slug": "grok-bot/windows",
       "name": "Grok Bot",
-      "version": "1.11.0",
-      "sha256": "1403116b37f1b6b4d253f3f1ff893fad91cb4058e018455262e0de46ca44aa6f",
+      "version": "1.11.1",
+      "sha256": "f828e9046dfb9bc29e52d33644f4fd6925d104567a8373722fe3046e3dc4675e",
       "publisher": "CN=\"Anysphere, Inc.\", O=\"Anysphere, Inc.\", L=San Francisco, S=California, C=US",
       "issuer": "CN=Microsoft ID Verified CS AOC CA 03, O=Microsoft Corporation, C=US",
       "serialNumber": "33000EE36660CD3680146845130000000EE366",
       "thumbprint": "F328063816744E2B96261A80849AAFE7943BC427",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7800-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-11T09:06:01Z"
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-12T02:38:03Z"
     },
     {
       "slug": "groove-omnidialer/darwin",
@@ -7935,14 +7961,14 @@
     {
       "slug": "kensington-konnect/windows",
       "name": "Kensington Konnect",
-      "version": "1.3.21.0",
-      "sha256": "4df44a83937e695a8efed2aa798ed8d5ca96cc94a900934f7098b7b6279b18d8",
+      "version": "1.3.22.0",
+      "sha256": "bf086c597a5933092196126d6ec743d89b06e41c8614644009fdbebf55d93109",
       "publisher": "CN=ACCO Brands USA LLC, O=ACCO Brands USA LLC, L=Burlingame, S=California, C=US, SERIALNUMBER=746624, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0E42475BD6200A9F10860F3575B8640C",
       "thumbprint": "FF073A7D415BA45B42AC3ACED658E5C36F7608C8",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-09T01:04:48Z"
+      "lastUpdated": "2026-12-12T02:38:24Z"
     },
     {
       "slug": "keyboard-cowboy/darwin",
@@ -8037,6 +8063,13 @@
       "thumbprint": "4FF2AE9EC27A37207CBEB533EFCEE1F689C9AAAC",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
       "lastUpdated": "2026-12-11T05:15:38Z"
+    },
+    {
+      "slug": "kinovea/windows",
+      "name": "Kinovea",
+      "version": "2025.2.0",
+      "sha256": "e13fe517bcf016c7730dfb3e13976e305114cff910bc0b015c79ddca4319ffc2",
+      "lastUpdated": "2026-12-12T02:39:43Z"
     },
     {
       "slug": "kiro-cli/darwin",
@@ -8386,6 +8419,18 @@
       "lastUpdated": "2026-12-02T21:06:03Z"
     },
     {
+      "slug": "lightshot/windows",
+      "name": "Lightshot",
+      "version": "5.5.0.7",
+      "sha256": "928c2808421dfd487ffa697379548cbe682c0e13aeb595eb89973ba9c515b8a1",
+      "publisher": "CN=Kilonova LLC, O=Kilonova LLC, L=Seattle, S=Washington, C=US",
+      "issuer": "CN=Go Daddy Secure Certificate Authority - G2, OU=http://certs.godaddy.com/repository/, O=\"GoDaddy.com, Inc.\", L=Scottsdale, S=Arizona, C=US",
+      "serialNumber": "00C93423CE0C606667",
+      "thumbprint": "65F3B3CC35EFDEC600A6E68FF7A5C1DEF5054EC9",
+      "timestamp": "CN=Symantec Time Stamping Services Signer - G4, O=Symantec Corporation, C=US",
+      "lastUpdated": "2026-12-12T02:39:45Z"
+    },
+    {
       "slug": "linear/darwin",
       "name": "Linear",
       "version": "1.32.9",
@@ -8672,6 +8717,18 @@
       "lastUpdated": "2026-11-29T11:43:20Z"
     },
     {
+      "slug": "lunacy/windows",
+      "name": "Lunacy",
+      "version": "15.0.0.0",
+      "sha256": "e1cdb3ddcb2180b624f53f100d84148b0a16bc6f72527beb3b81880c0a731b86",
+      "publisher": "CN=Icons8 LLC, O=Icons8 LLC, S=Delaware, C=US, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=5893810",
+      "issuer": "CN=Sectigo Public Code Signing CA EV R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "00A0CEB5D144D94707F12C7757D24DF02D",
+      "thumbprint": "4624EF55E6E8C76A686541C749289A2F1E72FC0E",
+      "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
+      "lastUpdated": "2026-12-12T02:39:49Z"
+    },
+    {
       "slug": "lunar/darwin",
       "name": "Lunar",
       "version": "6.11.3",
@@ -8887,6 +8944,13 @@
       "signingId": "TCKG8FBVG6:app.cyan.markedit",
       "teamId": "TCKG8FBVG6",
       "lastUpdated": "2026-12-11T04:37:44Z"
+    },
+    {
+      "slug": "marktext/windows",
+      "name": "MarkText",
+      "version": "0.24.0",
+      "sha256": "5570fb9158e05c81ac7903ce5e8a8e9eac11b33ea0e834c9f10ba1fdfe3d8fec",
+      "lastUpdated": "2026-12-12T02:39:56Z"
     },
     {
       "slug": "marsedit/darwin",
