@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T02:39:56Z",
+  "lastUpdated": "2026-12-12T02:41:23Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -9049,14 +9049,14 @@
     {
       "slug": "megasync/windows",
       "name": "MEGAsync",
-      "version": "6.7.1",
-      "sha256": "405c2ab1f06d15090421f95d065ccd7c2d1bacbb526b88a5392f5768add8313a",
+      "version": "7.0.0",
+      "sha256": "06d223da11139724a3db839b580f4ea07ca3c801c3e1365000a76df259df4326",
       "publisher": "CN=MEGA Privacy LLC, OU=IT, O=MEGA Privacy LLC, STREET=Templom utca 17, L=Csomád, S=Pest, C=HU, OID.1.3.6.1.4.1.311.60.2.1.3=HU, SERIALNUMBER=13-09-239012, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "5F9E887108AD3C78B4EBB793",
       "thumbprint": "8F181A3567B55143D1CC403BADF686D9D5ECF61E",
-      "timestamp": "CN=Globalsign R45 TSA for CodeSign 202510, O=GlobalSign nv-sa, C=BE",
-      "lastUpdated": "2026-11-19T07:36:53Z"
+      "timestamp": "CN=Globalsign R45 TSA for CodeSign 202610, O=GlobalSign nv-sa, C=BE",
+      "lastUpdated": "2026-12-12T02:40:02Z"
     },
     {
       "slug": "meld/windows",
@@ -10195,14 +10195,14 @@
     {
       "slug": "new-relic-infrastructure-agent/windows",
       "name": "New Relic Infrastructure Agent",
-      "version": "2.2.1",
-      "sha256": "811ffbe7b4a612ed24bdd9c1dc3f1f836d7c72cf85f74c2298180406a3ce2457",
+      "version": "2.2.2",
+      "sha256": "4d0b24b6661eadfe06036cf25bd88a3afab21fa7a0a21383d5a342943594d8c7",
       "publisher": "CN=\"New Relic, Inc.\", O=\"New Relic, Inc.\", L=San Francisco, S=California, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "01C331132C221038E2DEBD4E825F51CD",
       "thumbprint": "99C80227B0FD6238225C5E27227115F511EC0C1A",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-09T01:05:40Z"
+      "lastUpdated": "2026-12-12T02:40:09Z"
     },
     {
       "slug": "nextcloud-talk/darwin",
@@ -11013,6 +11013,18 @@
       "lastUpdated": "2026-06-10T03:29:04Z"
     },
     {
+      "slug": "openlens/windows",
+      "name": "OpenLens",
+      "version": "6.5.2-366",
+      "sha256": "9138293633cb9447041d7319619b1d59999508a42e65f024780540f7ed27cee8",
+      "publisher": "CN=Ebby Peter, O=Ebby Peter, S=Wellington, C=NZ",
+      "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
+      "serialNumber": "008ADE03E727E4AF980C4C2066EF081E0C",
+      "thumbprint": "7D827F8412F48E8C6460A847B4E53DE9F43FC255",
+      "timestamp": "CN=DigiCert Timestamp 2022 - 2, O=DigiCert, C=US",
+      "lastUpdated": "2026-12-12T02:40:14Z"
+    },
+    {
       "slug": "openmtp/darwin",
       "name": "OpenMTP",
       "version": "3.3.0",
@@ -11754,38 +11766,38 @@
     {
       "slug": "postgresql-15/windows",
       "name": "PostgreSQL 15",
-      "version": "15.20-3",
-      "sha256": "a6c823e824605abdea41f27995aa35525beeb918261b50022cbb81c18a49c7c5",
+      "version": "15.20-4",
+      "sha256": "5fd5148d68b9def4c7dbf3b26da326a20cbec3fdbd25aba7ebfe4c26ded258f4",
       "publisher": "CN=EnterpriseDB Corporation, O=EnterpriseDB Corporation, L=Wilmington, S=Delaware, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0DE96C819D6A32A561DFCE5FBDD486AC",
       "thumbprint": "7BEDD1269FCCF7A5D95F18274750B79893C06C70",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-04T19:59:49Z"
+      "lastUpdated": "2026-12-12T02:40:32Z"
     },
     {
       "slug": "postgresql-16/windows",
       "name": "PostgreSQL 16",
-      "version": "16.16-3",
-      "sha256": "48863133d9b7d0c12889126e0066bc24da69fb30a0ade6ace7258ca9b9777798",
+      "version": "16.16-4",
+      "sha256": "499b2596036fdd5303114f46a76b14bdc8c24f6f6aae1474038ddbe02d200f43",
       "publisher": "CN=EnterpriseDB Corporation, O=EnterpriseDB Corporation, L=Wilmington, S=Delaware, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0DE96C819D6A32A561DFCE5FBDD486AC",
       "thumbprint": "7BEDD1269FCCF7A5D95F18274750B79893C06C70",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-04T19:59:59Z"
+      "lastUpdated": "2026-12-12T02:40:41Z"
     },
     {
       "slug": "postgresql-17/windows",
       "name": "PostgreSQL 17",
-      "version": "17.12-3",
-      "sha256": "e738477a0391b4c1c65a15ab1fc192b500262dd12a8e8dbeb49676c5ff73544e",
+      "version": "17.12-4",
+      "sha256": "26f260324a9e78330f8d7b2d5cac2e2aab32c6662cf38a9f11bb78f1e20315e2",
       "publisher": "CN=EnterpriseDB Corporation, O=EnterpriseDB Corporation, L=Wilmington, S=Delaware, C=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0DE96C819D6A32A561DFCE5FBDD486AC",
       "thumbprint": "7BEDD1269FCCF7A5D95F18274750B79893C06C70",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-09T01:06:26Z"
+      "lastUpdated": "2026-12-12T02:40:50Z"
     },
     {
       "slug": "postgresql-18/windows",
@@ -11822,14 +11834,14 @@
     {
       "slug": "postman/windows",
       "name": "Postman",
-      "version": "12.40.3",
-      "sha256": "cb7dd2ed4a771d5b32ff8511d46bdafbcbdb2c71043397e99da613e1bdf76c5d",
+      "version": "12.40.4",
+      "sha256": "2ff51d1fc0ccef342c58ade9afe13c519878815eec8abaac3b727b419aca05f0",
       "publisher": "CN=\"Postman, Inc.\", O=\"Postman, Inc.\", L=San Francisco, S=California, C=US, SERIALNUMBER=5814450, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "07114B576EC91D5C5E9065A4EB59B264",
       "thumbprint": "1FBE5308261CD8052D21B011E99DDF62BD189A86",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-10T16:56:23Z"
+      "lastUpdated": "2026-12-12T02:40:55Z"
     },
     {
       "slug": "power-automate/windows",
@@ -11914,26 +11926,26 @@
     {
       "slug": "powertoys-arm64/windows",
       "name": "PowerToys (ARM64)",
-      "version": "0.102.3101",
-      "sha256": "65663afb8fa77b4db257bc9494f66ac91a2b063ae0bfe2cd85e9de958c92ee8b",
+      "version": "0.102.3290",
+      "sha256": "540dacddc4c3ca21244798f3b8efb3d12b00f52520fc6f178eafced48d92e3ce",
       "publisher": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "issuer": "CN=Microsoft Code Signing PCA 2024, O=Microsoft Corporation, C=US",
       "serialNumber": "330000021D4D19C84ED70F574800000000021D",
       "thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
-      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:F002-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-11-13T03:24:20Z"
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:A935-03E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-12T02:41:06Z"
     },
     {
       "slug": "powertoys/windows",
       "name": "PowerToys",
-      "version": "0.102.3101",
-      "sha256": "f1d24a49346167322eb64a2458bd82810519920d1da4c0aeb1788e54c345d142",
+      "version": "0.102.3290",
+      "sha256": "7ec1e8a10b32f663cb665eee0ecacebefad06e45ec332ad77846e67dd298ac28",
       "publisher": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "issuer": "CN=Microsoft Code Signing PCA 2024, O=Microsoft Corporation, C=US",
-      "serialNumber": "330000021CFACDC59BE82F7EC400000000021C",
-      "thumbprint": "1D77A9B9E8FE2075D9AD15123257FB90DB0DA4A1",
-      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:321A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-11-06T21:51:02Z"
+      "serialNumber": "330000021D4D19C84ED70F574800000000021D",
+      "thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:8900-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-12T02:41:13Z"
     },
     {
       "slug": "pppc-utility/darwin",
@@ -11958,14 +11970,14 @@
     {
       "slug": "preform/windows",
       "name": "PreForm",
-      "version": "3.65.2.676",
-      "sha256": "f5b3b44263a5fe981ca1b23678cb14a5f2ff074ecee83d3ab2fda9985c285eb3",
+      "version": "3.66.0.679",
+      "sha256": "399a1a87ad618ecc697d265591a407b1ecb7324b7170070932c18cb35c39c8c4",
       "publisher": "CN=Formlabs Inc., O=Formlabs Inc., L=Somerville, S=Massachusetts, C=US",
-      "issuer": "CN=Microsoft ID Verified CS EOC CA 03, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000BE59DFC80C1CD8F88E5C90000000BE59D",
-      "thumbprint": "03EAE5AF995C37ABBDA90442958793E99C42C5EB",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-05T12:08:54Z"
+      "issuer": "CN=Microsoft ID Verified CS AOC CA 04, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000EA47B7A54DB0C3C2947BB0000000EA47B",
+      "thumbprint": "2A4B46605ABDAEB1C867C54B594149AB570252C9",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-12T02:41:22Z"
     },
     {
       "slug": "principle/darwin",
