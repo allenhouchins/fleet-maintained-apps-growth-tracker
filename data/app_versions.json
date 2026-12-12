@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T08:25:26Z",
+  "lastUpdated": "2026-12-12T02:14:55Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -245,6 +245,20 @@
       "platform": "darwin",
       "version": "4.30",
       "installerUrl": "https://www.advancedrenamer.com/down/macos/arm/AdvancedRenamer_4_30.dmg"
+    },
+    {
+      "slug": "advanced-renamer/windows",
+      "name": "Advanced Renamer",
+      "platform": "windows",
+      "version": "4.30",
+      "installerUrl": "https://www.advancedrenamer.com/down/win/advanced_renamer_setup_4_30.exe"
+    },
+    {
+      "slug": "aegisub/windows",
+      "name": "Aegisub",
+      "platform": "windows",
+      "version": "3.5.1",
+      "installerUrl": "https://github.com/TypesettingTools/Aegisub/releases/download/v3.5.1/Aegisub-3.5.1-x64.exe"
     },
     {
       "slug": "affinity-arm64/windows",
@@ -565,8 +579,8 @@
       "slug": "amazon-dcv-client/windows",
       "name": "Amazon DCV Client",
       "platform": "windows",
-      "version": "26.0.14158.0",
-      "installerUrl": "https://d1uj6qtbmh3dt5.cloudfront.net/2026.0/Clients/nice-dcv-client-Release-2026.0-14158.msi"
+      "version": "26.0.15730.0",
+      "installerUrl": "https://d1uj6qtbmh3dt5.cloudfront.net/2026.0/Clients/nice-dcv-client-Release-2026.0-15730.msi"
     },
     {
       "slug": "amazon-dcv-server/windows",
@@ -642,15 +656,15 @@
       "slug": "another-redis-desktop-manager/darwin",
       "name": "Another Redis Desktop Manager",
       "platform": "darwin",
-      "version": "1.7.4",
-      "installerUrl": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.4/Another-Redis-Desktop-Manager-mac-1.7.4-arm64.dmg"
+      "version": "1.7.6",
+      "installerUrl": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.6/Another-Redis-Desktop-Manager-mac-1.7.6-arm64.dmg"
     },
     {
       "slug": "another-redis-desktop-manager/windows",
       "name": "Another Redis Desktop Manager",
       "platform": "windows",
-      "version": "1.7.4",
-      "installerUrl": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.4/Another-Redis-Desktop-Manager-win-1.7.4-x64.exe"
+      "version": "1.7.6",
+      "installerUrl": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.6/Another-Redis-Desktop-Manager-win-1.7.6-x64.exe"
     },
     {
       "slug": "antigravity-ide/darwin",
@@ -866,8 +880,8 @@
       "slug": "autohotkey/windows",
       "name": "AutoHotkey",
       "platform": "windows",
-      "version": "2.0.33",
-      "installerUrl": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.33/AutoHotkey_2.0.33_setup.exe"
+      "version": "2.0.34",
+      "installerUrl": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.34/AutoHotkey_2.0.34_setup.exe"
     },
     {
       "slug": "autopsy/windows",
@@ -1022,6 +1036,13 @@
       "platform": "darwin",
       "version": "4.8.6",
       "installerUrl": "https://builds.balsamiq.com/bwd/Balsamiq%20Wireframes%204.8.6.dmg"
+    },
+    {
+      "slug": "balsamiq-wireframes/windows",
+      "name": "Balsamiq Wireframes",
+      "platform": "windows",
+      "version": "4.8.6",
+      "installerUrl": "https://build_archives.s3.amazonaws.com/Wireframes-Windows/Balsamiq_Wireframes_4.8.6_x64_Setup.exe"
     },
     {
       "slug": "bambu-studio/darwin",
@@ -1216,8 +1237,8 @@
       "slug": "bitwarden/darwin",
       "name": "Bitwarden",
       "platform": "darwin",
-      "version": "2026.11.0",
-      "installerUrl": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg"
+      "version": "2026.11.1",
+      "installerUrl": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.dmg"
     },
     {
       "slug": "bitwarden/windows",
@@ -1444,6 +1465,13 @@
       "installerUrl": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/download/v6.3/BCUninstaller_6.3.0_setup.exe"
     },
     {
+      "slug": "bulk-rename-utility/windows",
+      "name": "Bulk Rename Utility",
+      "platform": "windows",
+      "version": "4.1.0.1",
+      "installerUrl": "https://www.s3.tgrmn.com/bru4/BRU_setup_4.1.0.1.exe"
+    },
+    {
       "slug": "bunch/darwin",
       "name": "Bunch",
       "platform": "darwin",
@@ -1531,8 +1559,8 @@
       "slug": "camo-studio/darwin",
       "name": "Camo Studio",
       "platform": "darwin",
-      "version": "2.9.1",
-      "installerUrl": "https://releases.reincubate.com/camo/camo-macos-2.9.1.30073.zip"
+      "version": "2.9.2",
+      "installerUrl": "https://releases.reincubate.com/camo/camo-macos-30090.zip"
     },
     {
       "slug": "camtasia/darwin",
@@ -1671,8 +1699,8 @@
       "slug": "chatgpt/darwin",
       "name": "ChatGPT Desktop",
       "platform": "darwin",
-      "version": "26.1204.51411",
-      "installerUrl": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1204.51411.zip"
+      "version": "26.1209.21633",
+      "installerUrl": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1209.21633.zip"
     },
     {
       "slug": "chatgpt/windows",
@@ -1734,7 +1762,7 @@
       "slug": "chrome-remote-desktop-host/darwin",
       "name": "Chrome Remote Desktop",
       "platform": "darwin",
-      "version": "157.0.8103",
+      "version": "159.0.8154",
       "installerUrl": "https://dl.google.com/chrome-remote-desktop/chromeremotedesktop.dmg"
     },
     {
@@ -1797,8 +1825,8 @@
       "slug": "claude-arm64/windows",
       "name": "Claude (ARM64)",
       "platform": "windows",
-      "version": "18.57950.2",
-      "installerUrl": "https://downloads.claude.ai/releases/win32/arm64/18.57950.2/Claude-a2c398029e0bbd446dd069781ec3fae5d4c37b59.msix"
+      "version": "19.9903.1",
+      "installerUrl": "https://downloads.claude.ai/releases/win32/arm64/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.msix"
     },
     {
       "slug": "claude-devtools/darwin",
@@ -1811,15 +1839,15 @@
       "slug": "claude/darwin",
       "name": "Claude",
       "platform": "darwin",
-      "version": "19.9903.0",
-      "installerUrl": "https://downloads.claude.ai/releases/darwin/universal/19.9903.0/Claude-12b14dcbe79700be693fe7914cb6e58b278f80f9.zip"
+      "version": "19.9903.1",
+      "installerUrl": "https://downloads.claude.ai/releases/darwin/universal/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.zip"
     },
     {
       "slug": "claude/windows",
       "name": "Claude",
       "platform": "windows",
-      "version": "18.57950.2",
-      "installerUrl": "https://downloads.claude.ai/releases/win32/x64/18.57950.2/Claude-a2c398029e0bbd446dd069781ec3fae5d4c37b59.msix"
+      "version": "19.9903.1",
+      "installerUrl": "https://downloads.claude.ai/releases/win32/x64/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.msix"
     },
     {
       "slug": "cleanclip/darwin",
@@ -2581,8 +2609,8 @@
       "slug": "default-folder-x/darwin",
       "name": "Default Folder X",
       "platform": "darwin",
-      "version": "6.3.3",
-      "installerUrl": "https://www.stclairsoft.com/download/DefaultFolderX-6.3.3.dmg"
+      "version": "6.3.4",
+      "installerUrl": "https://www.stclairsoft.com/download/DefaultFolderX-6.3.4.dmg"
     },
     {
       "slug": "delinea-connection-manager/windows",
@@ -2816,6 +2844,13 @@
       "installerUrl": "https://www.synaptics.com/sites/default/files/msi_files/2026-09/DisplayLink%20USB%20Graphics%20Software%20for%20Windows12.3-MSI.zip"
     },
     {
+      "slug": "ditto/windows",
+      "name": "Ditto",
+      "platform": "windows",
+      "version": "3.25.113.0",
+      "installerUrl": "https://github.com/sabrogden/Ditto/releases/download/3.25.113.0/DittoSetup_3_25_113_0.exe"
+    },
+    {
       "slug": "dngrep-arm64/windows",
       "name": "dnGrep (ARM64)",
       "platform": "windows",
@@ -2926,6 +2961,13 @@
       "platform": "darwin",
       "version": "4.13.6",
       "installerUrl": "https://software.charliemonroe.net/trial/downie/v4/Downie_4_5312.dmg"
+    },
+    {
+      "slug": "doxygen/windows",
+      "name": "Doxygen",
+      "platform": "windows",
+      "version": "1.18.0",
+      "installerUrl": "https://www.doxygen.nl/files/doxygen-1.18.0-setup.exe"
     },
     {
       "slug": "draftable-desktop/windows",
@@ -3400,8 +3442,8 @@
       "slug": "evernote/windows",
       "name": "Evernote",
       "platform": "windows",
-      "version": "11.45.7",
-      "installerUrl": "https://win.desktop.evernote.com/builds/Evernote-11.45.7-win-ddl-stage-20261130133509-92086d330b5b2ad49f7f6f20e622febceee87633-setup.exe"
+      "version": "11.46.6",
+      "installerUrl": "https://win.desktop.evernote.com/builds/Evernote-11.46.6-win-ddl-stage-20261209171045-5a6802601306becbc245d979f834b57ae8c37d12-setup.exe"
     },
     {
       "slug": "everything/windows",
@@ -3463,8 +3505,8 @@
       "slug": "fathom/darwin",
       "name": "Fathom",
       "platform": "darwin",
-      "version": "3.15.1",
-      "installerUrl": "https://electron-update.fathom.video/download/file/Fathom-darwin-arm64-3.15.1.dmg"
+      "version": "3.16.0",
+      "installerUrl": "https://electron-update.fathom.video/download/file/Fathom-darwin-arm64-3.16.0.dmg"
     },
     {
       "slug": "fellow/darwin",
@@ -3486,6 +3528,13 @@
       "platform": "darwin",
       "version": "7.2.3",
       "installerUrl": "https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-mac-7.2.3-arm64.dmg"
+    },
+    {
+      "slug": "ferdium/windows",
+      "name": "Ferdium",
+      "platform": "windows",
+      "version": "7.2.3",
+      "installerUrl": "https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-win-AutoSetup-7.2.3-x64.exe"
     },
     {
       "slug": "fetch-app/darwin",
@@ -3554,7 +3603,7 @@
       "slug": "firealpaca/darwin",
       "name": "Fire Alpaca",
       "platform": "darwin",
-      "version": "2.16.4",
+      "version": "2.16.5",
       "installerUrl": "https://firealpaca.com/download/mac"
     },
     {
@@ -3646,7 +3695,7 @@
       "name": "Mozilla Firefox Nightly",
       "platform": "darwin",
       "version": "164.0a1",
-      "installerUrl": "https://ftp.mozilla.org/pub/firefox/nightly/2026/12/2026-12-10-10-12-07-mozilla-central/firefox-164.0a1.en-US.mac.dmg"
+      "installerUrl": "https://ftp.mozilla.org/pub/firefox/nightly/2026/12/2026-12-10-21-33-31-mozilla-central/firefox-164.0a1.en-US.mac.dmg"
     },
     {
       "slug": "firefox@nightly/windows",
@@ -4405,6 +4454,13 @@
       "installerUrl": "https://www.greenfoot.org/download/files/Greenfoot-windows-390.msi"
     },
     {
+      "slug": "greenshot/windows",
+      "name": "Greenshot",
+      "platform": "windows",
+      "version": "1.3.328",
+      "installerUrl": "https://github.com/greenshot/greenshot/releases/download/v1.3.328/Greenshot-INSTALLER-1.3.328-RELEASE.exe"
+    },
+    {
       "slug": "grepwin/windows",
       "name": "grepWin",
       "platform": "windows",
@@ -4422,15 +4478,15 @@
       "slug": "grok-bot/darwin",
       "name": "Grok Bot",
       "platform": "darwin",
-      "version": "1.10.2",
-      "installerUrl": "https://downloads.cursor.com/sand/stable/darwin-arm64/1.10.2/Grok_Bot_1.10.2.dmg"
+      "version": "1.11.1",
+      "installerUrl": "https://downloads.cursor.com/sand/stable/darwin-arm64/1.11.1/Grok_Bot_1.11.1.dmg"
     },
     {
       "slug": "grok-bot/windows",
       "name": "Grok Bot",
       "platform": "windows",
-      "version": "1.11.0",
-      "installerUrl": "https://downloads.cursor.com/grokbot/stable/win32-x64/1.11.0/Grok_Bot_1.11.0_Setup.exe"
+      "version": "1.11.1",
+      "installerUrl": "https://downloads.cursor.com/grokbot/stable/win32-x64/1.11.1/Grok_Bot_1.11.1_Setup.exe"
     },
     {
       "slug": "groove-omnidialer/darwin",
@@ -5213,7 +5269,7 @@
       "slug": "kensington-konnect/windows",
       "name": "Kensington Konnect",
       "platform": "windows",
-      "version": "1.3.21.0",
+      "version": "1.3.22.0",
       "installerUrl": "https://accoblobstorageus.blob.core.windows.net/software/version/keyboardkonnect/kkbsetup.msi"
     },
     {
@@ -5278,6 +5334,13 @@
       "platform": "windows",
       "version": "10.0.8",
       "installerUrl": "https://github.com/KiCad/kicad-source-mirror/releases/download/10.0.8/kicad-10.0.8-x86_64.exe"
+    },
+    {
+      "slug": "kinovea/windows",
+      "name": "Kinovea",
+      "platform": "windows",
+      "version": "2025.2.0",
+      "installerUrl": "https://www.kinovea.org/setup/kinovea.2025.2/2025.2.0/Kinovea-2025.2.0.exe"
     },
     {
       "slug": "kiro-cli/darwin",
@@ -5511,6 +5574,13 @@
       "installerUrl": "https://release.lightburnsoftware.com/LightBurn/Release/LightBurn-v2.2.02/LightBurn.V2.2.02.dmg"
     },
     {
+      "slug": "lightshot/windows",
+      "name": "Lightshot",
+      "platform": "windows",
+      "version": "5.5.0.7",
+      "installerUrl": "https://updater.prntscr.com/builds/setup-lightshot-5.5.0.7.exe"
+    },
+    {
       "slug": "linear/darwin",
       "name": "Linear",
       "platform": "darwin",
@@ -5542,8 +5612,8 @@
       "slug": "lm-studio/darwin",
       "name": "LM Studio",
       "platform": "darwin",
-      "version": "0.4.30+2",
-      "installerUrl": "https://installers.lmstudio.ai/darwin/arm64/0.4.30-2/LM-Studio-0.4.30-2-arm64.dmg"
+      "version": "0.4.31+1",
+      "installerUrl": "https://installers.lmstudio.ai/darwin/arm64/0.4.31-1/LM-Studio-0.4.31-1-arm64.dmg"
     },
     {
       "slug": "lm-studio/windows",
@@ -5700,6 +5770,13 @@
       "installerUrl": "https://lcdn.icons8.com/setup/Lunacy_15.0.dmg"
     },
     {
+      "slug": "lunacy/windows",
+      "name": "Lunacy",
+      "platform": "windows",
+      "version": "15.0.0.0",
+      "installerUrl": "https://lcdn.icons8.com/setup/LunacySetup.exe"
+    },
+    {
       "slug": "lunar/darwin",
       "name": "Lunar",
       "platform": "darwin",
@@ -5766,7 +5843,7 @@
       "slug": "macpilot/darwin",
       "name": "MacPilot",
       "platform": "darwin",
-      "version": "18.1.3",
+      "version": "18.2",
       "installerUrl": "https://www.koingosw.com/products/macpilot/download/macpilot.dmg"
     },
     {
@@ -5854,6 +5931,13 @@
       "installerUrl": "https://github.com/MarkEdit-app/MarkEdit/releases/download/v1.38.0/MarkEdit-1.38.0.dmg"
     },
     {
+      "slug": "marktext/windows",
+      "name": "MarkText",
+      "platform": "windows",
+      "version": "0.24.0",
+      "installerUrl": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-x64-0.24.0-setup.exe"
+    },
+    {
       "slug": "marsedit/darwin",
       "name": "MarsEdit",
       "platform": "darwin",
@@ -5920,7 +6004,7 @@
       "slug": "megasync/windows",
       "name": "MEGAsync",
       "platform": "windows",
-      "version": "6.7.1",
+      "version": "7.0.0",
       "installerUrl": "https://mega.nz/MEGAsyncSetup64.exe"
     },
     {
@@ -6683,8 +6767,8 @@
       "slug": "new-relic-infrastructure-agent/windows",
       "name": "New Relic Infrastructure Agent",
       "platform": "windows",
-      "version": "2.2.1",
-      "installerUrl": "https://download.newrelic.com/infrastructure_agent/windows/newrelic-infra.2.2.1.msi"
+      "version": "2.2.2",
+      "installerUrl": "https://download.newrelic.com/infrastructure_agent/windows/newrelic-infra.2.2.2.msi"
     },
     {
       "slug": "nextcloud-talk/darwin",
@@ -6949,8 +7033,8 @@
       "slug": "nucleo/darwin",
       "name": "Nucleo",
       "platform": "darwin",
-      "version": "4.2.1",
-      "installerUrl": "https://downloads.nucleoapp.com/mac-silicon/Nucleo_4.2.1.zip"
+      "version": "4.3.0",
+      "installerUrl": "https://downloads.nucleoapp.com/mac-silicon/Nucleo_4.3.0.zip"
     },
     {
       "slug": "nudge/darwin",
@@ -7217,6 +7301,13 @@
       "platform": "darwin",
       "version": "6.5.2-366",
       "installerUrl": "https://github.com/MuhammedKalkan/OpenLens/releases/download/v6.5.2-366/OpenLens-6.5.2-366-arm64.dmg"
+    },
+    {
+      "slug": "openlens/windows",
+      "name": "OpenLens",
+      "platform": "windows",
+      "version": "6.5.2-366",
+      "installerUrl": "https://github.com/MuhammedKalkan/OpenLens/releases/download/v6.5.2-366/OpenLens.Setup.6.5.2-366.exe"
     },
     {
       "slug": "openmtp/darwin",
@@ -7733,22 +7824,22 @@
       "slug": "postgresql-15/windows",
       "name": "PostgreSQL 15",
       "platform": "windows",
-      "version": "15.20-3",
-      "installerUrl": "https://get.enterprisedb.com/postgresql/postgresql-15.20-3-windows-x64.exe"
+      "version": "15.20-4",
+      "installerUrl": "https://get.enterprisedb.com/postgresql/postgresql-15.20-4-windows-x64.exe"
     },
     {
       "slug": "postgresql-16/windows",
       "name": "PostgreSQL 16",
       "platform": "windows",
-      "version": "16.16-3",
-      "installerUrl": "https://get.enterprisedb.com/postgresql/postgresql-16.16-3-windows-x64.exe"
+      "version": "16.16-4",
+      "installerUrl": "https://get.enterprisedb.com/postgresql/postgresql-16.16-4-windows-x64.exe"
     },
     {
       "slug": "postgresql-17/windows",
       "name": "PostgreSQL 17",
       "platform": "windows",
-      "version": "17.12-3",
-      "installerUrl": "https://get.enterprisedb.com/postgresql/postgresql-17.12-3-windows-x64.exe"
+      "version": "17.12-4",
+      "installerUrl": "https://get.enterprisedb.com/postgresql/postgresql-17.12-4-windows-x64.exe"
     },
     {
       "slug": "postgresql-18/windows",
@@ -7768,15 +7859,15 @@
       "slug": "postman/darwin",
       "name": "Postman",
       "platform": "darwin",
-      "version": "12.40.3",
-      "installerUrl": "https://dl.pstmn.io/download/version/12.40.3/osx_arm64"
+      "version": "12.40.4",
+      "installerUrl": "https://dl.pstmn.io/download/version/12.40.4/osx_arm64"
     },
     {
       "slug": "postman/windows",
       "name": "Postman",
       "platform": "windows",
-      "version": "12.40.3",
-      "installerUrl": "https://dl.pstmn.io/download/version/12.40.3/windows_64"
+      "version": "12.40.4",
+      "installerUrl": "https://dl.pstmn.io/download/version/12.40.4/windows_64"
     },
     {
       "slug": "power-automate/windows",
@@ -7831,15 +7922,15 @@
       "slug": "powertoys-arm64/windows",
       "name": "PowerToys (ARM64)",
       "platform": "windows",
-      "version": "0.102.3101",
-      "installerUrl": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysSetup-0.102.3101.0-arm64.exe"
+      "version": "0.102.3290",
+      "installerUrl": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-arm64.exe"
     },
     {
       "slug": "powertoys/windows",
       "name": "PowerToys",
       "platform": "windows",
-      "version": "0.102.3101",
-      "installerUrl": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysSetup-0.102.3101.0-x64.exe"
+      "version": "0.102.3290",
+      "installerUrl": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe"
     },
     {
       "slug": "pppc-utility/darwin",
@@ -7859,8 +7950,8 @@
       "slug": "preform/windows",
       "name": "PreForm",
       "platform": "windows",
-      "version": "3.65.2.676",
-      "installerUrl": "https://downloads.formlabs.com/PreForm/Release/3.65.2/PreForm_win_3.65.2_release_releaser_676_142401.exe"
+      "version": "3.66.0.679",
+      "installerUrl": "https://downloads.formlabs.com/PreForm/Release/3.66.0/PreForm_win_3.66.0_release_releaser_679_143247.exe"
     },
     {
       "slug": "principle/darwin",
@@ -7971,8 +8062,8 @@
       "slug": "proton-drive/darwin",
       "name": "Proton Drive",
       "platform": "darwin",
-      "version": "3.1.1",
-      "installerUrl": "https://proton.me/download/drive/macos/3.1.1/ProtonDrive-3.1.1.dmg"
+      "version": "3.2.0",
+      "installerUrl": "https://proton.me/download/drive/macos/3.2.0/ProtonDrive-3.2.0.dmg"
     },
     {
       "slug": "proton-drive/windows",
@@ -8290,6 +8381,13 @@
       "installerUrl": "https://github.com/raindropio/desktop/releases/download/v5.8.7/Raindrop-arm64.dmg"
     },
     {
+      "slug": "rambox/windows",
+      "name": "Rambox",
+      "platform": "windows",
+      "version": "3.2.0",
+      "installerUrl": "https://github.com/ramboxapp/download/releases/download/v3.2.0/Rambox-3.2.0-win-x64.exe"
+    },
+    {
       "slug": "rancher/darwin",
       "name": "Rancher Desktop",
       "platform": "darwin",
@@ -8342,8 +8440,8 @@
       "slug": "read-ai/darwin",
       "name": "Read AI",
       "platform": "darwin",
-      "version": "1.50.0",
-      "installerUrl": "https://desktop.read.ai/installers/darwin/aarch64/1.50.0/Read+AI_1.50.0_aarch64.dmg"
+      "version": "1.50.1",
+      "installerUrl": "https://desktop.read.ai/installers/darwin/aarch64/1.50.1/Read+AI_1.50.1_aarch64.dmg"
     },
     {
       "slug": "read-ai/windows",
@@ -8484,6 +8582,13 @@
       "platform": "windows",
       "version": "7.9.0.0",
       "installerUrl": "https://update.remoteutilities.net/viewer-7.9.0.0.msi"
+    },
+    {
+      "slug": "renamer/windows",
+      "name": "ReNamer",
+      "platform": "windows",
+      "version": "7.10",
+      "installerUrl": "https://www.den4b.com/download/renamer/installer/7.10?token=winget"
     },
     {
       "slug": "renderdoc/windows",
@@ -8937,8 +9042,8 @@
       "slug": "setapp/darwin",
       "name": "Setapp",
       "platform": "darwin",
-      "version": "4.0.3",
-      "installerUrl": "https://dl.devmate.com/com.setapp.DesktopClient/168/1796033335/Setapp-168.zip"
+      "version": "4.0.4",
+      "installerUrl": "https://dl.devmate.com/com.setapp.DesktopClient/169/1796933560/Setapp-169.zip"
     },
     {
       "slug": "sf-symbols/darwin",
@@ -9049,8 +9154,8 @@
       "slug": "signal/darwin",
       "name": "Signal",
       "platform": "darwin",
-      "version": "8.37.0",
-      "installerUrl": "https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.37.0.zip"
+      "version": "8.38.0",
+      "installerUrl": "https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.38.0.zip"
     },
     {
       "slug": "signal/windows",
@@ -9065,6 +9170,13 @@
       "platform": "darwin",
       "version": "1.12.1",
       "installerUrl": "https://github.com/MaddTheSane/Simple-Comic/releases/download/App-Store-1.12.1/Simple.Comic.1.12.1.zip"
+    },
+    {
+      "slug": "simplenote/windows",
+      "name": "Simplenote",
+      "platform": "windows",
+      "version": "2.27.2",
+      "installerUrl": "https://github.com/Automattic/simplenote-electron/releases/download/v2.27.2/Simplenote-win-2.27.2-x64.exe"
     },
     {
       "slug": "sketch/darwin",
@@ -9959,8 +10071,8 @@
       "slug": "telegram/windows",
       "name": "Telegram",
       "platform": "windows",
-      "version": "7.5.2",
-      "installerUrl": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.2/td-setup-win-x64-7.5.2.exe"
+      "version": "7.5.3",
+      "installerUrl": "https://td.telegram.org/win-x64/td-setup-win-x64-7.5.3.exe"
     },
     {
       "slug": "teleport-connect/darwin",
@@ -9982,6 +10094,13 @@
       "platform": "darwin",
       "version": "19.0.3",
       "installerUrl": "https://cdn.teleport.dev/teleport-19.0.3.pkg"
+    },
+    {
+      "slug": "tenacity/windows",
+      "name": "Tenacity",
+      "platform": "windows",
+      "version": "1.3.5",
+      "installerUrl": "https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-win-1.3.5-x86_64.exe"
     },
     {
       "slug": "tera-term/windows",
@@ -10029,8 +10148,8 @@
       "slug": "texshop/darwin",
       "name": "TeXShop",
       "platform": "darwin",
-      "version": "5.57",
-      "installerUrl": "https://pages.uoregon.edu/koch/texshop/texshop-64/texshop557.zip"
+      "version": "6.00",
+      "installerUrl": "https://github.com/TeXShopProject/TeXShop/releases/download/v.6.00/TeXShop-6.00.zip"
     },
     {
       "slug": "texstudio/windows",
@@ -10127,8 +10246,8 @@
       "slug": "ticktick/windows",
       "name": "TickTick",
       "platform": "windows",
-      "version": "8.2.7.0",
-      "installerUrl": "https://download.ticktick.app/download/win64/tick_win_setup_release_x64_8270.exe"
+      "version": "8.2.7.1",
+      "installerUrl": "https://download.ticktick.app/download/win64/tick_win_setup_release_x64_8271.exe"
     },
     {
       "slug": "tidal/darwin",
@@ -10323,7 +10442,7 @@
       "slug": "treesize-free/windows",
       "name": "TreeSize Free",
       "platform": "windows",
-      "version": "4.8.1.610",
+      "version": "4.8.1",
       "installerUrl": "https://downloads.jam-software.de/treesize_free/archive/v4.8.1.610/TreeSizeFreeSetup.exe"
     },
     {
@@ -10500,6 +10619,13 @@
       "platform": "darwin",
       "version": "2.15.0",
       "installerUrl": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.dmg"
+    },
+    {
+      "slug": "upscayl/windows",
+      "name": "Upscayl",
+      "platform": "windows",
+      "version": "2.15.0",
+      "installerUrl": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-win.exe"
     },
     {
       "slug": "urbackup-client/windows",
@@ -10848,8 +10974,8 @@
       "slug": "warp/darwin",
       "name": "Warp",
       "platform": "darwin",
-      "version": "0.2026.12.02.08.21.02",
-      "installerUrl": "https://releases.warp.dev/stable/v0.2026.12.02.08.21.stable_02/Warp.dmg"
+      "version": "0.2026.12.09.08.19.01",
+      "installerUrl": "https://releases.warp.dev/stable/v0.2026.12.09.08.19.stable_01/Warp.dmg"
     },
     {
       "slug": "wave/darwin",
@@ -11135,8 +11261,8 @@
       "slug": "wispr-flow/darwin",
       "name": "Wispr Flow",
       "platform": "darwin",
-      "version": "1.6.1772",
-      "installerUrl": "https://dl.wisprflow.com/wispr-flow/darwin/arm64/dmgs/Flow-v1.6.1772.dmg"
+      "version": "1.6.1785",
+      "installerUrl": "https://dl.wisprflow.com/wispr-flow/darwin/arm64/dmgs/Flow-v1.6.1785.dmg"
     },
     {
       "slug": "wispr-flow/windows",
@@ -11144,6 +11270,13 @@
       "platform": "windows",
       "version": "1.6.1785",
       "installerUrl": "https://dl.wisprflow.com/wispr-flow/win32/x64/Wispr%20Flow%20Setup-v1.6.1785.exe"
+    },
+    {
+      "slug": "wizfile/windows",
+      "name": "WizFile",
+      "platform": "windows",
+      "version": "3.15",
+      "installerUrl": "https://antibody-software.com/files/wizfile_3_15_setup.exe"
     },
     {
       "slug": "wiztree/windows",
@@ -11177,8 +11310,15 @@
       "slug": "workflowy/darwin",
       "name": "WorkFlowy",
       "platform": "darwin",
-      "version": "4.3.2612011046",
-      "installerUrl": "https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy.zip"
+      "version": "4.3.2612110552",
+      "installerUrl": "https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy.zip"
+    },
+    {
+      "slug": "workrave/windows",
+      "name": "Workrave",
+      "platform": "windows",
+      "version": "1.11.6",
+      "installerUrl": "https://github.com/rcaelers/workrave/releases/download/v1_11_6/workrave-windows-1.11.6.exe"
     },
     {
       "slug": "worksheet-crafter/darwin",
@@ -11226,8 +11366,8 @@
       "slug": "xcreds/darwin",
       "name": "XCreds",
       "platform": "darwin",
-      "version": "5.9",
-      "installerUrl": "https://github.com/twocanoes/xcreds/releases/download/tag-5.9(9148)/XCreds_Build-9148_Version-5.9.pkg"
+      "version": "5.10",
+      "installerUrl": "https://github.com/twocanoes/xcreds/releases/download/tag-5.10(9263)/XCreds_Build-9263_Version-5.10.pkg"
     },
     {
       "slug": "xld/darwin",
@@ -11254,8 +11394,8 @@
       "slug": "xnapper/darwin",
       "name": "Xnapper",
       "platform": "darwin",
-      "version": "1.18.1",
-      "installerUrl": "https://xnapper.com/dmg/Xnapper-1.18.1-71.dmg"
+      "version": "1.18.2",
+      "installerUrl": "https://xnapper.com/dmg/Xnapper-1.18.2-73.dmg"
     },
     {
       "slug": "xnconvert/darwin",

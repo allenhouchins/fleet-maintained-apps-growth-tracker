@@ -1,582 +1,6 @@
 {
   "changes": [
     {
-      "date": "2026-11-30T13:05:29Z",
-      "appName": "Hive",
-      "slug": "hive-app/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.3.5",
-      "newVersion": "1.3.7",
-      "installerUrl": "https://github.com/morapelker/hive/releases/download/v1.3.7/Hive-1.3.7-arm64.dmg"
-    },
-    {
-      "date": "2026-11-30T13:05:29Z",
-      "appName": "Datadog Agent",
-      "slug": "datadog-agent/windows",
-      "platform": "windows",
-      "oldVersion": "7.85.4.0",
-      "newVersion": "7.86.0.0",
-      "installerUrl": "https://s3.amazonaws.com/ddagent-windows-stable/ddagent-cli-7.86.0.msi"
-    },
-    {
-      "date": "2026-11-30T13:05:29Z",
-      "appName": "Android Studio",
-      "slug": "android-studio/windows",
-      "platform": "windows",
-      "oldVersion": "2026.2.2.10",
-      "newVersion": "2026.2.2.11",
-      "installerUrl": "https://edgedl.me.gvt1.com/android/studio/install/2026.2.2.11/android-studio-rabbit2-patch3-windows.exe"
-    },
-    {
-      "date": "2026-11-30T13:05:29Z",
-      "appName": "Cork",
-      "slug": "cork/darwin",
-      "platform": "darwin",
-      "oldVersion": "2.1.2",
-      "newVersion": "2.1.2.1",
-      "installerUrl": "https://corkmac.app/RLS/2.1.2.1/Cork.zip"
-    },
-    {
-      "date": "2026-11-30T13:05:29Z",
-      "appName": "Eclipse Temurin JDK 8",
-      "slug": "eclipse-temurin-jdk-8/windows",
-      "platform": "windows",
-      "oldVersion": "8.0.512.9",
-      "newVersion": "8.0.514.1",
-      "installerUrl": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_x64_windows_hotspot_8u514b01.msi"
-    },
-    {
-      "date": "2026-11-30T13:05:29Z",
-      "appName": "SQLPro for Postgres",
-      "slug": "sqlpro-for-postgres/darwin",
-      "platform": "darwin",
-      "oldVersion": "2026.301",
-      "newVersion": "2026.331",
-      "installerUrl": "https://d3fwkemdw8spx3.cloudfront.net/postgres/SQLProPostgres.2026.331.dmg"
-    },
-    {
-      "date": "2026-11-30T13:05:29Z",
-      "appName": "QGIS LTR",
-      "slug": "qgis@ltr/darwin",
-      "platform": "darwin",
-      "oldVersion": "3.44.15",
-      "newVersion": "3.44.16",
-      "installerUrl": "https://download.qgis.org/downloads/macos/ltr/qgis_ltr_final-3_44_16.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Notion",
-      "slug": "notion/windows",
-      "platform": "windows",
-      "oldVersion": "7.44.1",
-      "newVersion": "7.46.0",
-      "installerUrl": "https://desktop-release.notion-static.com/Notion%20Setup%207.46.0.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Setapp",
-      "slug": "setapp/darwin",
-      "platform": "darwin",
-      "oldVersion": "4.0.2",
-      "newVersion": "4.0.3",
-      "installerUrl": "https://dl.devmate.com/com.setapp.DesktopClient/168/1796033335/Setapp-168.zip"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Dia",
-      "slug": "dia/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.58.2",
-      "newVersion": "1.59.0",
-      "installerUrl": "https://releases.diabrowser.com/release/Dia-1.59.0-91664.zip"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Grammarly Desktop",
-      "slug": "grammarly-desktop/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.213.0",
-      "newVersion": "1.214.0",
-      "installerUrl": "https://download-mac.grammarly.com/versions/1.214.0.0/Grammarly.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Todoist",
-      "slug": "todoist-app/windows",
-      "platform": "windows",
-      "oldVersion": "9.36.4",
-      "newVersion": "9.37.0",
-      "installerUrl": "https://electron-dl.todoist.net/windows/Todoist-win32-9.37.0-x64-latest.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Nextcloud",
-      "slug": "nextcloud/windows",
-      "platform": "windows",
-      "oldVersion": "35.0.3",
-      "newVersion": "35.0.5",
-      "installerUrl": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5-x64.msi"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Okta Advanced Server Access",
-      "slug": "okta-advanced-server-access/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.117.2",
-      "newVersion": "1.118.0",
-      "installerUrl": "https://dist.scaleft.com/repos/macos/stable/all/macos-client/v1.118.0/ScaleFT-1.118.0.pkg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "JetBrains Toolbox",
-      "slug": "jetbrains-toolbox/darwin",
-      "platform": "darwin",
-      "oldVersion": "3.9.2",
-      "newVersion": "3.10",
-      "installerUrl": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.0.90010-arm64.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "BoltAI 2",
-      "slug": "boltai/darwin",
-      "platform": "darwin",
-      "oldVersion": "3.1.1",
-      "newVersion": "3.1.2",
-      "installerUrl": "https://updates.boltai.com/dmg/BoltAI-3.1.2.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "GitFinder",
-      "slug": "gitfinder/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.7.11",
-      "newVersion": "1.7.12",
-      "installerUrl": "https://gitfinder.com/updates/GitFinder1_7_12.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Cloudflare One",
-      "slug": "cloudflare-warp/windows",
-      "platform": "windows",
-      "oldVersion": "26.8.2115.0",
-      "newVersion": "26.9.3927.0",
-      "installerUrl": "https://downloads.cloudflareclient.com/v1/download/windows/version/2026.9.3927.0"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Microsoft Office",
-      "slug": "microsoft-office/windows",
-      "platform": "windows",
-      "oldVersion": "16.0.20228.20124",
-      "newVersion": "16.0.20527.20150",
-      "installerUrl": "https://officecdn.microsoft.com/pr/wsus/setup.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Foxit PDF Reader",
-      "slug": "foxit-pdf-reader/windows",
-      "platform": "windows",
-      "oldVersion": "2026.2.1.39815",
-      "newVersion": "2026.2.2.39862",
-      "installerUrl": "https://cdn01.foxitsoftware.com/product/reader/desktop/win/2026.2.2/FoxitPDFReader202622_L10N_Setup_x64.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "BetterTouchTool",
-      "slug": "bettertouchtool/darwin",
-      "platform": "darwin",
-      "oldVersion": "6.1169",
-      "newVersion": "6.1183",
-      "installerUrl": "https://folivora.ai/releases/btt6.1183-2026112906.zip"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Zoom Rooms",
-      "slug": "zoom-rooms/windows",
-      "platform": "windows",
-      "oldVersion": "7.2.5",
-      "newVersion": "7.2.6",
-      "installerUrl": "https://cdn.zoom.us/prod/7.2.6.8765/x64/zoomrooms-7.2.6.8765-x64.msi"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Postman",
-      "slug": "postman/darwin",
-      "platform": "darwin",
-      "oldVersion": "12.38.6",
-      "newVersion": "12.39.2",
-      "installerUrl": "https://dl.pstmn.io/download/version/12.39.2/osx_arm64"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "3Dconnexion 3DxWare 10",
-      "slug": "3dxware-10/windows",
-      "platform": "windows",
-      "oldVersion": "10.9.15.753",
-      "newVersion": "10.9.16.13",
-      "installerUrl": "https://download.3dconnexion.com/drivers/win/10-9-16_A701EA31/3DxWare64_v10-9-16_b13.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Miro",
-      "slug": "miro/darwin",
-      "platform": "darwin",
-      "oldVersion": "0.11.196",
-      "newVersion": "0.11.207",
-      "installerUrl": "https://desktop.miro.com/platforms/darwin-arm64/Install-Miro.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "PicView",
-      "slug": "picview/darwin",
-      "platform": "darwin",
-      "oldVersion": "5.2.2",
-      "newVersion": "5.3.0",
-      "installerUrl": "https://github.com/Ruben2776/PicView/releases/download/5.3.0/PicView-5.3.0-macOS-arm64.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Arc",
-      "slug": "arc/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.174.3",
-      "newVersion": "1.175.0",
-      "installerUrl": "https://releases.arc.net/release/Arc-1.175.0-91669.zip"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Zen Browser",
-      "slug": "zen-browser/windows",
-      "platform": "windows",
-      "oldVersion": "1.24b",
-      "newVersion": "1.25b",
-      "installerUrl": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.installer.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Druva inSync",
-      "slug": "druva-insync/windows",
-      "platform": "windows",
-      "oldVersion": "8.1.9",
-      "newVersion": "8.2.1",
-      "installerUrl": "https://downloads.druva.com/downloads/inSync/Windows/8.2.1/inSync8.2.1r111045.msi"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "GeoGebra Classic",
-      "slug": "geogebra-classic/windows",
-      "platform": "windows",
-      "oldVersion": "6.0.937",
-      "newVersion": "6.0.938",
-      "installerUrl": "https://download.geogebra.org/installers/6.0/GeoGebra-Windows-Installer-6-0-938-0.msi"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "DuckDuckGo",
-      "slug": "duckduckgo/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.217.0",
-      "newVersion": "1.218.0",
-      "installerUrl": "https://staticcdn.duckduckgo.com/macos-desktop-browser/duckduckgo-1.218.0.888.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Bome Network",
-      "slug": "bome-network/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.7.0",
-      "newVersion": "1.8.0",
-      "installerUrl": "https://download.bome.com/BomeNet1.8.0_macOS.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Claude",
-      "slug": "claude/windows",
-      "platform": "windows",
-      "oldVersion": "4.4212.0",
-      "newVersion": "6.28899.6",
-      "installerUrl": "https://downloads.claude.ai/releases/win32/x64/6.28899.6/Claude-2f5fc59b2d1c672dd9dced86720c50f48cca0cf9.msix"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Cork",
-      "slug": "cork/darwin",
-      "platform": "darwin",
-      "oldVersion": "2.1.2.1",
-      "newVersion": "2.1.2.2",
-      "installerUrl": "https://corkmac.app/RLS/2.1.2.2/Cork.zip"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "DbGate",
-      "slug": "dbgate/darwin",
-      "platform": "darwin",
-      "oldVersion": "7.3.6",
-      "newVersion": "7.3.7",
-      "installerUrl": "https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_universal.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Zoom VDI Universal Plugin",
-      "slug": "zoom-vdi-universal-plugin/windows",
-      "platform": "windows",
-      "oldVersion": "7.0.27210",
-      "newVersion": "7.2.27220",
-      "installerUrl": "https://zoom.us/download/vdi/7.2.10.27220/ZoomVDIUniversalPluginx64.msi?archType=x64"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "SecureSafe",
-      "slug": "securesafe/darwin",
-      "platform": "darwin",
-      "oldVersion": "2.25.0",
-      "newVersion": "2.25.4",
-      "installerUrl": "https://app.securesafe.com/app/download/securesafe-2.25.4.pkg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Docker Desktop",
-      "slug": "docker-desktop/darwin",
-      "platform": "darwin",
-      "oldVersion": "4.100.1",
-      "newVersion": "4.101.0",
-      "installerUrl": "https://desktop.docker.com/mac/main/arm64/247714/Docker.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Discord",
-      "slug": "discord/windows",
-      "platform": "windows",
-      "oldVersion": "1.0.9270",
-      "newVersion": "1.0.9271",
-      "installerUrl": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9271/DiscordSetup.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Grok Build (ARM64)",
-      "slug": "cursor-arm64/windows",
-      "platform": "windows",
-      "oldVersion": "3.32.10",
-      "newVersion": "3.32.24",
-      "installerUrl": "https://downloads.cursor.com/production/35373c21b6adbc9abeeaff77fdc78e2c008ba8a2/win32/arm64/system-setup/CursorSetup-arm64-3.32.24.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "3DF Zephyr Free",
-      "slug": "3df-zephyr-free/windows",
-      "platform": "windows",
-      "oldVersion": "9.500",
-      "newVersion": "9.503",
-      "installerUrl": "https://3df-eu.fra1.digitaloceanspaces.com/9.503/3DF%20Zephyr%20Free%20v9.503%20(x64).exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Superset",
-      "slug": "superset/darwin",
-      "platform": "darwin",
-      "oldVersion": "2.0.12",
-      "newVersion": "2.0.13",
-      "installerUrl": "https://github.com/ParadevAI/Paradev/releases/download/desktop-v2.0.13/Paradev-arm64.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Docker Desktop",
-      "slug": "docker/windows",
-      "platform": "windows",
-      "oldVersion": "4.100.1",
-      "newVersion": "4.101.0",
-      "installerUrl": "https://desktop.docker.com/win/main/amd64/247714/Docker%20Desktop%20Installer.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Clop",
-      "slug": "clop/darwin",
-      "platform": "darwin",
-      "oldVersion": "3.8.0",
-      "newVersion": "3.8.1",
-      "installerUrl": "https://files.lowtechguys.com/releases/Clop-3.8.1.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Grok Bot",
-      "slug": "grok-bot/windows",
-      "platform": "windows",
-      "oldVersion": "1.3.0",
-      "newVersion": "1.4.0",
-      "installerUrl": "https://downloads.cursor.com/grokbot/stable/win32-x64/1.4.0/Grok_Bot_1.4.0_Setup.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Zoom Rooms",
-      "slug": "zoom-rooms/darwin",
-      "platform": "darwin",
-      "oldVersion": "7.2.5.14499",
-      "newVersion": "7.2.6.14749",
-      "installerUrl": "https://cdn.zoom.us/prod/7.2.6.14749/ZoomRooms.pkg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Fantastical",
-      "slug": "fantastical/darwin",
-      "platform": "darwin",
-      "oldVersion": "4.2.4",
-      "newVersion": "4.2.5",
-      "installerUrl": "https://cdn.flexibits.com/Fantastical_4.2.5.zip"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Pika",
-      "slug": "pika/darwin",
-      "platform": "darwin",
-      "oldVersion": "2.1.0",
-      "newVersion": "2.1.1",
-      "installerUrl": "https://github.com/superhighfives/pika/releases/download/2.1.1/Pika-2.1.1.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Teleport Connect",
-      "slug": "teleport-connect/windows",
-      "platform": "windows",
-      "oldVersion": "19.0.1",
-      "newVersion": "19.0.2",
-      "installerUrl": "https://cdn.teleport.dev/Teleport%20Connect%20Setup-19.0.2.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Granola",
-      "slug": "granola/darwin",
-      "platform": "darwin",
-      "oldVersion": "7.853.5",
-      "newVersion": "7.891.0",
-      "installerUrl": "https://dr2v7l5emb758.cloudfront.net/7.891.0/Granola-7.891.0-mac-universal.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Beekeeper Studio",
-      "slug": "beekeeper-studio/windows",
-      "platform": "windows",
-      "oldVersion": "6.3.3",
-      "newVersion": "6.3.4",
-      "installerUrl": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-Setup-6.3.4.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "squash",
-      "slug": "squash/darwin",
-      "platform": "darwin",
-      "oldVersion": "4.0.2",
-      "newVersion": "4.0.3",
-      "installerUrl": "https://dl.devant-cdn.io/v1/app/4ad73d1f-7ab7-4f7f-b9df-8d2d906ef718/Squash-1126.zip/Squash.zip"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "WhatsApp",
-      "slug": "whatsapp/darwin",
-      "platform": "darwin",
-      "oldVersion": "26.48.12",
-      "newVersion": "26.48.14",
-      "installerUrl": "https://web.whatsapp.com/desktop/mac_native/release/?configuration=Release\u0026src=whatsapp_downloads_page"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Grok Bot",
-      "slug": "grok-bot/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.3.0",
-      "newVersion": "1.4.0",
-      "installerUrl": "https://downloads.cursor.com/sand/stable/darwin-arm64/1.4.0/Grok_Bot_1.4.0.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Granola",
-      "slug": "granola/windows",
-      "platform": "windows",
-      "oldVersion": "7.853.5",
-      "newVersion": "7.891.0",
-      "installerUrl": "https://dr2v7l5emb758.cloudfront.net/7.891.0/Granola-7.891.0-win-x64.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Foxit PDF Editor",
-      "slug": "foxit-pdf-editor/windows",
-      "platform": "windows",
-      "oldVersion": "14.0.8.33807",
-      "newVersion": "14.0.9.33828",
-      "installerUrl": "https://cdn01.foxitsoftware.com/product/Editor/desktop/win/14.0.9/FoxitPDFEditor1409_L10N_Setup_x64.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Tableau Prep",
-      "slug": "tableau-prep/windows",
-      "platform": "windows",
-      "oldVersion": "24.3.41107",
-      "newVersion": "26.3.46814",
-      "installerUrl": "https://downloads.tableau.com/tssoftware/TableauPrep-2026-3-0.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Tableau Desktop",
-      "slug": "tableau-desktop/windows",
-      "platform": "windows",
-      "oldVersion": "24.3.965",
-      "newVersion": "26.3.2162",
-      "installerUrl": "https://downloads.tableau.com/tssoftware/TableauDesktop-64bit-2026-3-0.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Nextcloud",
-      "slug": "nextcloud/darwin",
-      "platform": "darwin",
-      "oldVersion": "35.0.3",
-      "newVersion": "35.0.5",
-      "installerUrl": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5.pkg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Docker Desktop (ARM64)",
-      "slug": "docker-arm64/windows",
-      "platform": "windows",
-      "oldVersion": "4.100.1",
-      "newVersion": "4.101.0",
-      "installerUrl": "https://desktop.docker.com/win/main/arm64/247714/Docker%20Desktop%20Installer.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "DbVisualizer",
-      "slug": "dbvisualizer/darwin",
-      "platform": "darwin",
-      "oldVersion": "26.3",
-      "newVersion": "26.3.1",
-      "installerUrl": "https://www.dbvis.com/product_download/dbvis-26.3.1/media/dbvis_macos-aarch64_26_3_1.dmg"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Kiro",
-      "slug": "kiro/windows",
-      "platform": "windows",
-      "oldVersion": "1.5.49",
-      "newVersion": "1.6.8",
-      "installerUrl": "https://prod.download.desktop.kiro.dev/releases/stable/win32-x64/signed/1.6.8/kiro-ide-1.6.8-stable-win32-x64.exe"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Creative Force Kelvin",
-      "slug": "creative-force-kelvin/windows",
-      "platform": "windows",
-      "oldVersion": "6.15.2",
-      "newVersion": "6.16.0",
-      "installerUrl": "https://download.creativeforce.io/released-files.042024/prod/kelvin/win/Kelvin-6.16.0-win.msi"
-    },
-    {
-      "date": "2026-12-01T23:32:33Z",
-      "appName": "Postman",
-      "slug": "postman/windows",
-      "platform": "windows",
-      "oldVersion": "12.38.6",
-      "newVersion": "12.39.2",
-      "installerUrl": "https://dl.pstmn.io/download/version/12.39.2/windows_64"
-    },
-    {
       "date": "2026-12-01T23:32:33Z",
       "appName": "Discord",
       "slug": "discord/darwin",
@@ -8999,6 +8423,582 @@
       "oldVersion": "16.2",
       "newVersion": "16.3",
       "installerUrl": "https://cdn.macwhisper.com/macwhisper/MacWhisper-1630.zip"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Camo Studio",
+      "slug": "camo-studio/darwin",
+      "platform": "darwin",
+      "oldVersion": "2.9.1",
+      "newVersion": "2.9.2",
+      "installerUrl": "https://releases.reincubate.com/camo/camo-macos-30090.zip"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Fathom",
+      "slug": "fathom/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.15.1",
+      "newVersion": "3.16.0",
+      "installerUrl": "https://electron-update.fathom.video/download/file/Fathom-darwin-arm64-3.16.0.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Postman",
+      "slug": "postman/darwin",
+      "platform": "darwin",
+      "oldVersion": "12.40.3",
+      "newVersion": "12.40.4",
+      "installerUrl": "https://dl.pstmn.io/download/version/12.40.4/osx_arm64"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Warp",
+      "slug": "warp/darwin",
+      "platform": "darwin",
+      "oldVersion": "0.2026.12.02.08.21.02",
+      "newVersion": "0.2026.12.09.08.19.01",
+      "installerUrl": "https://releases.warp.dev/stable/v0.2026.12.09.08.19.stable_01/Warp.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Kinovea",
+      "slug": "kinovea/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "2025.2.0",
+      "installerUrl": "https://www.kinovea.org/setup/kinovea.2025.2/2025.2.0/Kinovea-2025.2.0.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "WizFile",
+      "slug": "wizfile/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "3.15",
+      "installerUrl": "https://antibody-software.com/files/wizfile_3_15_setup.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Xnapper",
+      "slug": "xnapper/darwin",
+      "platform": "darwin",
+      "oldVersion": "1.18.1",
+      "newVersion": "1.18.2",
+      "installerUrl": "https://xnapper.com/dmg/Xnapper-1.18.2-73.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Grok Bot",
+      "slug": "grok-bot/darwin",
+      "platform": "darwin",
+      "oldVersion": "1.10.2",
+      "newVersion": "1.11.1",
+      "installerUrl": "https://downloads.cursor.com/sand/stable/darwin-arm64/1.11.1/Grok_Bot_1.11.1.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "New Relic Infrastructure Agent",
+      "slug": "new-relic-infrastructure-agent/windows",
+      "platform": "windows",
+      "oldVersion": "2.2.1",
+      "newVersion": "2.2.2",
+      "installerUrl": "https://download.newrelic.com/infrastructure_agent/windows/newrelic-infra.2.2.2.msi"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Kensington Konnect",
+      "slug": "kensington-konnect/windows",
+      "platform": "windows",
+      "oldVersion": "1.3.21.0",
+      "newVersion": "1.3.22.0",
+      "installerUrl": "https://accoblobstorageus.blob.core.windows.net/software/version/keyboardkonnect/kkbsetup.msi"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "TreeSize Free",
+      "slug": "treesize-free/windows",
+      "platform": "windows",
+      "oldVersion": "4.8.1.610",
+      "newVersion": "4.8.1",
+      "installerUrl": "https://downloads.jam-software.de/treesize_free/archive/v4.8.1.610/TreeSizeFreeSetup.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Another Redis Desktop Manager",
+      "slug": "another-redis-desktop-manager/windows",
+      "platform": "windows",
+      "oldVersion": "1.7.4",
+      "newVersion": "1.7.6",
+      "installerUrl": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.6/Another-Redis-Desktop-Manager-win-1.7.6-x64.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Wispr Flow",
+      "slug": "wispr-flow/darwin",
+      "platform": "darwin",
+      "oldVersion": "1.6.1772",
+      "newVersion": "1.6.1785",
+      "installerUrl": "https://dl.wisprflow.com/wispr-flow/darwin/arm64/dmgs/Flow-v1.6.1785.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Grok Bot",
+      "slug": "grok-bot/windows",
+      "platform": "windows",
+      "oldVersion": "1.11.0",
+      "newVersion": "1.11.1",
+      "installerUrl": "https://downloads.cursor.com/grokbot/stable/win32-x64/1.11.1/Grok_Bot_1.11.1_Setup.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Tenacity",
+      "slug": "tenacity/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "1.3.5",
+      "installerUrl": "https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-win-1.3.5-x86_64.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Claude",
+      "slug": "claude/windows",
+      "platform": "windows",
+      "oldVersion": "18.57950.2",
+      "newVersion": "19.9903.1",
+      "installerUrl": "https://downloads.claude.ai/releases/win32/x64/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.msix"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Rambox",
+      "slug": "rambox/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "3.2.0",
+      "installerUrl": "https://github.com/ramboxapp/download/releases/download/v3.2.0/Rambox-3.2.0-win-x64.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Claude",
+      "slug": "claude/darwin",
+      "platform": "darwin",
+      "oldVersion": "19.9903.0",
+      "newVersion": "19.9903.1",
+      "installerUrl": "https://downloads.claude.ai/releases/darwin/universal/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.zip"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "MarkText",
+      "slug": "marktext/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "0.24.0",
+      "installerUrl": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-x64-0.24.0-setup.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Simplenote",
+      "slug": "simplenote/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "2.27.2",
+      "installerUrl": "https://github.com/Automattic/simplenote-electron/releases/download/v2.27.2/Simplenote-win-2.27.2-x64.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "MEGAsync",
+      "slug": "megasync/windows",
+      "platform": "windows",
+      "oldVersion": "6.7.1",
+      "newVersion": "7.0.0",
+      "installerUrl": "https://mega.nz/MEGAsyncSetup64.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Advanced Renamer",
+      "slug": "advanced-renamer/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "4.30",
+      "installerUrl": "https://www.advancedrenamer.com/down/win/advanced_renamer_setup_4_30.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Default Folder X",
+      "slug": "default-folder-x/darwin",
+      "platform": "darwin",
+      "oldVersion": "6.3.3",
+      "newVersion": "6.3.4",
+      "installerUrl": "https://www.stclairsoft.com/download/DefaultFolderX-6.3.4.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "PreForm",
+      "slug": "preform/windows",
+      "platform": "windows",
+      "oldVersion": "3.65.2.676",
+      "newVersion": "3.66.0.679",
+      "installerUrl": "https://downloads.formlabs.com/PreForm/Release/3.66.0/PreForm_win_3.66.0_release_releaser_679_143247.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Upscayl",
+      "slug": "upscayl/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "2.15.0",
+      "installerUrl": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-win.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "ReNamer",
+      "slug": "renamer/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "7.10",
+      "installerUrl": "https://www.den4b.com/download/renamer/installer/7.10?token=winget"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Chrome Remote Desktop",
+      "slug": "chrome-remote-desktop-host/darwin",
+      "platform": "darwin",
+      "oldVersion": "157.0.8103",
+      "newVersion": "159.0.8154",
+      "installerUrl": "https://dl.google.com/chrome-remote-desktop/chromeremotedesktop.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "PowerToys (ARM64)",
+      "slug": "powertoys-arm64/windows",
+      "platform": "windows",
+      "oldVersion": "0.102.3101",
+      "newVersion": "0.102.3290",
+      "installerUrl": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-arm64.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Workrave",
+      "slug": "workrave/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "1.11.6",
+      "installerUrl": "https://github.com/rcaelers/workrave/releases/download/v1_11_6/workrave-windows-1.11.6.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Read AI",
+      "slug": "read-ai/darwin",
+      "platform": "darwin",
+      "oldVersion": "1.50.0",
+      "newVersion": "1.50.1",
+      "installerUrl": "https://desktop.read.ai/installers/darwin/aarch64/1.50.1/Read+AI_1.50.1_aarch64.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Fire Alpaca",
+      "slug": "firealpaca/darwin",
+      "platform": "darwin",
+      "oldVersion": "2.16.4",
+      "newVersion": "2.16.5",
+      "installerUrl": "https://firealpaca.com/download/mac"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Lunacy",
+      "slug": "lunacy/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "15.0.0.0",
+      "installerUrl": "https://lcdn.icons8.com/setup/LunacySetup.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Lightshot",
+      "slug": "lightshot/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "5.5.0.7",
+      "installerUrl": "https://updater.prntscr.com/builds/setup-lightshot-5.5.0.7.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Ditto",
+      "slug": "ditto/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "3.25.113.0",
+      "installerUrl": "https://github.com/sabrogden/Ditto/releases/download/3.25.113.0/DittoSetup_3_25_113_0.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Claude (ARM64)",
+      "slug": "claude-arm64/windows",
+      "platform": "windows",
+      "oldVersion": "18.57950.2",
+      "newVersion": "19.9903.1",
+      "installerUrl": "https://downloads.claude.ai/releases/win32/arm64/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.msix"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Amazon DCV Client",
+      "slug": "amazon-dcv-client/windows",
+      "platform": "windows",
+      "oldVersion": "26.0.14158.0",
+      "newVersion": "26.0.15730.0",
+      "installerUrl": "https://d1uj6qtbmh3dt5.cloudfront.net/2026.0/Clients/nice-dcv-client-Release-2026.0-15730.msi"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Proton Drive",
+      "slug": "proton-drive/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.1.1",
+      "newVersion": "3.2.0",
+      "installerUrl": "https://proton.me/download/drive/macos/3.2.0/ProtonDrive-3.2.0.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "TickTick",
+      "slug": "ticktick/windows",
+      "platform": "windows",
+      "oldVersion": "8.2.7.0",
+      "newVersion": "8.2.7.1",
+      "installerUrl": "https://download.ticktick.app/download/win64/tick_win_setup_release_x64_8271.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Bulk Rename Utility",
+      "slug": "bulk-rename-utility/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "4.1.0.1",
+      "installerUrl": "https://www.s3.tgrmn.com/bru4/BRU_setup_4.1.0.1.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Nucleo",
+      "slug": "nucleo/darwin",
+      "platform": "darwin",
+      "oldVersion": "4.2.1",
+      "newVersion": "4.3.0",
+      "installerUrl": "https://downloads.nucleoapp.com/mac-silicon/Nucleo_4.3.0.zip"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Postman",
+      "slug": "postman/windows",
+      "platform": "windows",
+      "oldVersion": "12.40.3",
+      "newVersion": "12.40.4",
+      "installerUrl": "https://dl.pstmn.io/download/version/12.40.4/windows_64"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "AutoHotkey",
+      "slug": "autohotkey/windows",
+      "platform": "windows",
+      "oldVersion": "2.0.33",
+      "newVersion": "2.0.34",
+      "installerUrl": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.34/AutoHotkey_2.0.34_setup.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Greenshot",
+      "slug": "greenshot/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "1.3.328",
+      "installerUrl": "https://github.com/greenshot/greenshot/releases/download/v1.3.328/Greenshot-INSTALLER-1.3.328-RELEASE.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "PowerToys",
+      "slug": "powertoys/windows",
+      "platform": "windows",
+      "oldVersion": "0.102.3101",
+      "newVersion": "0.102.3290",
+      "installerUrl": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Aegisub",
+      "slug": "aegisub/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "3.5.1",
+      "installerUrl": "https://github.com/TypesettingTools/Aegisub/releases/download/v3.5.1/Aegisub-3.5.1-x64.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Balsamiq Wireframes",
+      "slug": "balsamiq-wireframes/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "4.8.6",
+      "installerUrl": "https://build_archives.s3.amazonaws.com/Wireframes-Windows/Balsamiq_Wireframes_4.8.6_x64_Setup.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Setapp",
+      "slug": "setapp/darwin",
+      "platform": "darwin",
+      "oldVersion": "4.0.3",
+      "newVersion": "4.0.4",
+      "installerUrl": "https://dl.devmate.com/com.setapp.DesktopClient/169/1796933560/Setapp-169.zip"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "LM Studio",
+      "slug": "lm-studio/darwin",
+      "platform": "darwin",
+      "oldVersion": "0.4.30+2",
+      "newVersion": "0.4.31+1",
+      "installerUrl": "https://installers.lmstudio.ai/darwin/arm64/0.4.31-1/LM-Studio-0.4.31-1-arm64.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "XCreds",
+      "slug": "xcreds/darwin",
+      "platform": "darwin",
+      "oldVersion": "5.9",
+      "newVersion": "5.10",
+      "installerUrl": "https://github.com/twocanoes/xcreds/releases/download/tag-5.10(9263)/XCreds_Build-9263_Version-5.10.pkg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "MacPilot",
+      "slug": "macpilot/darwin",
+      "platform": "darwin",
+      "oldVersion": "18.1.3",
+      "newVersion": "18.2",
+      "installerUrl": "https://www.koingosw.com/products/macpilot/download/macpilot.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Ferdium",
+      "slug": "ferdium/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "7.2.3",
+      "installerUrl": "https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-win-AutoSetup-7.2.3-x64.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "PostgreSQL 15",
+      "slug": "postgresql-15/windows",
+      "platform": "windows",
+      "oldVersion": "15.20-3",
+      "newVersion": "15.20-4",
+      "installerUrl": "https://get.enterprisedb.com/postgresql/postgresql-15.20-4-windows-x64.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "WorkFlowy",
+      "slug": "workflowy/darwin",
+      "platform": "darwin",
+      "oldVersion": "4.3.2612011046",
+      "newVersion": "4.3.2612110552",
+      "installerUrl": "https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy.zip"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "OpenLens",
+      "slug": "openlens/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "6.5.2-366",
+      "installerUrl": "https://github.com/MuhammedKalkan/OpenLens/releases/download/v6.5.2-366/OpenLens.Setup.6.5.2-366.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Bitwarden",
+      "slug": "bitwarden/darwin",
+      "platform": "darwin",
+      "oldVersion": "2026.11.0",
+      "newVersion": "2026.11.1",
+      "installerUrl": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Signal",
+      "slug": "signal/darwin",
+      "platform": "darwin",
+      "oldVersion": "8.37.0",
+      "newVersion": "8.38.0",
+      "installerUrl": "https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.38.0.zip"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Telegram",
+      "slug": "telegram/windows",
+      "platform": "windows",
+      "oldVersion": "7.5.2",
+      "newVersion": "7.5.3",
+      "installerUrl": "https://td.telegram.org/win-x64/td-setup-win-x64-7.5.3.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "TeXShop",
+      "slug": "texshop/darwin",
+      "platform": "darwin",
+      "oldVersion": "5.57",
+      "newVersion": "6.00",
+      "installerUrl": "https://github.com/TeXShopProject/TeXShop/releases/download/v.6.00/TeXShop-6.00.zip"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "PostgreSQL 16",
+      "slug": "postgresql-16/windows",
+      "platform": "windows",
+      "oldVersion": "16.16-3",
+      "newVersion": "16.16-4",
+      "installerUrl": "https://get.enterprisedb.com/postgresql/postgresql-16.16-4-windows-x64.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Another Redis Desktop Manager",
+      "slug": "another-redis-desktop-manager/darwin",
+      "platform": "darwin",
+      "oldVersion": "1.7.4",
+      "newVersion": "1.7.6",
+      "installerUrl": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.6/Another-Redis-Desktop-Manager-mac-1.7.6-arm64.dmg"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "ChatGPT Desktop",
+      "slug": "chatgpt/darwin",
+      "platform": "darwin",
+      "oldVersion": "26.1204.51411",
+      "newVersion": "26.1209.21633",
+      "installerUrl": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1209.21633.zip"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "PostgreSQL 17",
+      "slug": "postgresql-17/windows",
+      "platform": "windows",
+      "oldVersion": "17.12-3",
+      "newVersion": "17.12-4",
+      "installerUrl": "https://get.enterprisedb.com/postgresql/postgresql-17.12-4-windows-x64.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Doxygen",
+      "slug": "doxygen/windows",
+      "platform": "windows",
+      "oldVersion": "",
+      "newVersion": "1.18.0",
+      "installerUrl": "https://www.doxygen.nl/files/doxygen-1.18.0-setup.exe"
+    },
+    {
+      "date": "2026-12-12T02:14:55Z",
+      "appName": "Evernote",
+      "slug": "evernote/windows",
+      "platform": "windows",
+      "oldVersion": "11.45.7",
+      "newVersion": "11.46.6",
+      "installerUrl": "https://win.desktop.evernote.com/builds/Evernote-11.46.6-win-ddl-stage-20261209171045-5a6802601306becbc245d979f834b57ae8c37d12-setup.exe"
     }
   ]
 }
