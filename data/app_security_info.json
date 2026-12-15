@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T11:30:26Z",
+  "lastUpdated": "2026-12-15T11:33:10Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -6353,16 +6353,16 @@
     {
       "slug": "go-arm64/windows",
       "name": "Go (ARM64)",
-      "version": "1.27.4",
-      "sha256": "304e57e24eaa3560004540ac1d597763690789473d73bf21e98c93ba7462cee4",
-      "lastUpdated": "2026-12-07T19:18:16Z"
+      "version": "1.27.5",
+      "sha256": "0b5256ee91987a8eed2daa7bd93e4664fb66c0bdae140a68396a0d54b5e8058d",
+      "lastUpdated": "2026-12-15T11:31:08Z"
     },
     {
       "slug": "go/windows",
       "name": "Go",
-      "version": "1.27.4",
-      "sha256": "8328d44e29aafb5779e4424c639fa18cbd0a437cf71faa0b0f1ccc7b2c6fb98c",
-      "lastUpdated": "2026-11-11T17:55:51Z"
+      "version": "1.27.5",
+      "sha256": "cd2b16395b939317e74e2237612ebd7a95cca6d423427f71905fb26341cdb109",
+      "lastUpdated": "2026-12-15T11:31:56Z"
     },
     {
       "slug": "go2shell/darwin",
@@ -6482,14 +6482,14 @@
     {
       "slug": "google-chrome-arm64/windows",
       "name": "Google Chrome (ARM64)",
-      "version": "157.0.8103.79",
+      "version": "159.0.8154.59",
       "sha256": "6bda3b2918a912d4b87ba92c38d331cbdee946ba9402f4598f09fef854d9a5fe",
       "publisher": "CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0B50CF246B263EFD85A729315158F3FF",
       "thumbprint": "607A3EDAA64933E94422FC8F0C80388E0590986C",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-14T13:12:41Z"
+      "lastUpdated": "2026-12-15T11:32:15Z"
     },
     {
       "slug": "google-chrome/darwin",
@@ -6504,14 +6504,14 @@
     {
       "slug": "google-chrome/windows",
       "name": "Google Chrome",
-      "version": "157.0.8103.79",
+      "version": "159.0.8154.59",
       "sha256": "c91b7ae1978271471c109e5e6b7ca76780b2e61d2e2da1620f4bb45b5a1aad1a",
       "publisher": "CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0B50CF246B263EFD85A729315158F3FF",
       "thumbprint": "607A3EDAA64933E94422FC8F0C80388E0590986C",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-14T13:12:50Z"
+      "lastUpdated": "2026-12-15T11:32:24Z"
     },
     {
       "slug": "google-credential-provider-for-windows/windows",
@@ -7096,6 +7096,18 @@
       "thumbprint": "9DA0EBE4E1D32CBD4FA1C7AA90270C626AA2C0E0",
       "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
       "lastUpdated": "2026-09-09T23:31:39Z"
+    },
+    {
+      "slug": "http-toolkit/windows",
+      "name": "HTTP Toolkit",
+      "version": "1.27.4",
+      "sha256": "52b6e853216781c3b85c8b0e97a2f56762e0f862d2f43eb57b30c8e2e250c0f6",
+      "publisher": "CN=Toolshed Labs S.L., O=Toolshed Labs S.L., L=Barcelona, S=Barcelona, C=ES",
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000988D90C22D6C5E128E3B20000000988D9",
+      "thumbprint": "105F34F7436DB6179E3A8DD8D07828CDA3A6F60B",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-15T11:32:30Z"
     },
     {
       "slug": "hubstaff/darwin",
@@ -7718,14 +7730,14 @@
     {
       "slug": "jetbrains-toolbox/windows",
       "name": "JetBrains Toolbox",
-      "version": "3.10.0.0",
-      "sha256": "493859992247f91d1bc6ac54a51ed1f971d1c60d5ec93601146e41e7fbd011cd",
+      "version": "3.10.1.0",
+      "sha256": "2170c2a4568ade483521db4cb89f5f2b0d0c53e01e3317a407b17e4935aa2c94",
       "publisher": "CN=JetBrains s.r.o., O=JetBrains s.r.o., L=Prague, C=CZ, SERIALNUMBER=26502275, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=CZ",
       "issuer": "CN=DigiCert Trusted G4 Code Signing Europe RSA4096 SHA384 2023 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "083EA13884BDFFCE8E5D9D5CAD2EFBDE",
       "thumbprint": "8C1B506D0BD10A911D09FB7EDBCAB383F1CDAF20",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-02T00:36:26Z"
+      "lastUpdated": "2026-12-15T11:32:34Z"
     },
     {
       "slug": "jiggler/darwin",
@@ -8485,14 +8497,14 @@
     {
       "slug": "lm-studio/windows",
       "name": "LM Studio",
-      "version": "0.4.30+2",
-      "sha256": "efecb2fdda3caf1d54176af498181b4b84331c2e1e7a01201d2d3712cab4191c",
+      "version": "0.4.31+1",
+      "sha256": "89b684c3b09154598345b79af3460b91f298a7d3dcb29c149c7e65500df087e4",
       "publisher": "CN=Element Labs Inc., O=Element Labs Inc., L=Brooklyn, S=New York, C=US, SERIALNUMBER=6659187, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0B4BF7954C5FCA9F26D866099D760A5C",
       "thumbprint": "F0B7DA62DCEE8446AF5BC07F6F5076C8CBD49AAE",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-11T05:16:03Z"
+      "lastUpdated": "2026-12-15T11:32:48Z"
     },
     {
       "slug": "local/darwin",
@@ -8719,14 +8731,14 @@
     {
       "slug": "lunacy/windows",
       "name": "Lunacy",
-      "version": "15.0.0.0",
-      "sha256": "e1cdb3ddcb2180b624f53f100d84148b0a16bc6f72527beb3b81880c0a731b86",
+      "version": "16.0.0.0",
+      "sha256": "808bb71012bc07437b33ae0d2d3cc36b8a6ae33107e2e20df2078f8d26b7c0e9",
       "publisher": "CN=Icons8 LLC, O=Icons8 LLC, S=Delaware, C=US, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=5893810",
       "issuer": "CN=Sectigo Public Code Signing CA EV R36, O=Sectigo Limited, C=GB",
       "serialNumber": "00A0CEB5D144D94707F12C7757D24DF02D",
       "thumbprint": "4624EF55E6E8C76A686541C749289A2F1E72FC0E",
       "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
-      "lastUpdated": "2026-12-12T02:39:49Z"
+      "lastUpdated": "2026-12-15T11:32:52Z"
     },
     {
       "slug": "lunar/darwin",
@@ -9005,14 +9017,14 @@
     {
       "slug": "mattermost/windows",
       "name": "Mattermost",
-      "version": "6.4.1",
-      "sha256": "f07315a66c925ee9b27cbdbcea0b563fbb00407897aa65586255c4326daa581b",
+      "version": "6.4.2",
+      "sha256": "b112d78b3d88afd26b9e44a42dc4880339a663fd4791e642c2a083eb4b879305",
       "publisher": "CN=\"Mattermost, Inc.\", O=\"Mattermost, Inc.\", L=Palo Alto, S=California, C=US",
-      "issuer": "CN=Microsoft ID Verified CS AOC CA 04, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000E0F34E64B5E8003A203B80000000E0F34",
-      "thumbprint": "93EAAECC3D40F70E85C135B303CB97CEC011197F",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7800-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-04T12:14:02Z"
+      "issuer": "CN=Microsoft ID Verified CS AOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000F51A2E45814A97A51B7380000000F51A2",
+      "thumbprint": "B916E5DC526E45F0BB50FF398B41F84A152C9825",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-15T11:33:05Z"
     },
     {
       "slug": "mediainfo/windows",
@@ -11132,14 +11144,14 @@
     {
       "slug": "orcaslicer/windows",
       "name": "OrcaSlicer",
-      "version": "2.5.3",
-      "sha256": "ea19b629da6b115e71ad2c0fc100dfe8ae3839207dadb596834cd9daa945be8b",
+      "version": "2.5.4",
+      "sha256": "c2e259bbc4500e050a91f567492d3c7b0f02091be73811d111ff55a3670519d4",
       "publisher": "CN=ORCASLICER PTE. LTD., O=ORCASLICER PTE. LTD., S=Central Singapore, C=SG",
       "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
       "serialNumber": "00BB108C2CFF69CF97931A177844685C32",
       "thumbprint": "53D1529F8A26FC1A84A2EE90AF1FA4582B80715A",
       "timestamp": "CN=Sectigo Public Time Stamping Signer R37, O=Sectigo Limited, S=Greater London, C=GB",
-      "lastUpdated": "2026-12-11T05:16:59Z"
+      "lastUpdated": "2026-12-15T11:33:10Z"
     },
     {
       "slug": "origami-studio/darwin",
