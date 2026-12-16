@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T05:58:07Z",
+  "lastUpdated": "2026-12-16T05:59:08Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -11367,6 +11367,13 @@
       "lastUpdated": "2026-12-16T05:58:07Z"
     },
     {
+      "slug": "paseo/windows",
+      "name": "Paseo",
+      "version": "0.21.1",
+      "sha256": "148c775ccbf69f35aa4f299e2dfde26e69878045b0de5be88e7c6d53143fb779",
+      "lastUpdated": "2026-12-16T05:58:13Z"
+    },
+    {
       "slug": "password-safe/windows",
       "name": "Password Safe",
       "version": "3.73.0",
@@ -11909,14 +11916,14 @@
     {
       "slug": "postman/windows",
       "name": "Postman",
-      "version": "12.41.0",
-      "sha256": "693fd461a576c0ead8c6bc6bf6eeb6b118a20d467ccbd89bbd7efdf3a76e5b9e",
+      "version": "12.41.1",
+      "sha256": "2393243f04bbb31d1e9572aabd73b0f7d823967846364e8e1b4c5ad93d28bc7b",
       "publisher": "CN=\"Postman, Inc.\", O=\"Postman, Inc.\", L=San Francisco, S=California, C=US, SERIALNUMBER=5814450, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "07114B576EC91D5C5E9065A4EB59B264",
       "thumbprint": "1FBE5308261CD8052D21B011E99DDF62BD189A86",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-15T11:33:24Z"
+      "lastUpdated": "2026-12-16T05:58:19Z"
     },
     {
       "slug": "power-automate/windows",
@@ -11945,14 +11952,14 @@
     {
       "slug": "power-bi/windows",
       "name": "Power BI",
-      "version": "2.160.1233.0",
-      "sha256": "4d1086913bf1ba515d0208b4694f643e86bb2dbbe2765ecf4b5a189fc4ad1871",
+      "version": "2.161.732.0",
+      "sha256": "bead7c4e7a3228b919be43c30100dd9d6c58c20ad3518a268d4cfacb4cc2a09c",
       "publisher": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "issuer": "CN=Microsoft Code Signing PCA 2024, O=Microsoft Corporation, C=US",
       "serialNumber": "330000021D4D19C84ED70F574800000000021D",
       "thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
-      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:9600-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-10T16:56:43Z"
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:DC00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-16T05:58:33Z"
     },
     {
       "slug": "power-monitor/darwin",
@@ -15179,14 +15186,14 @@
     {
       "slug": "teamviewer-host/windows",
       "name": "TeamViewer Host",
-      "version": "15.84.8",
-      "sha256": "73088a031a13a390c1e424c8f9fb4f4b672e77bef2fd310450f6958abb9414a8",
+      "version": "15.85.3",
+      "sha256": "480d8b022a0279519f97f1543a975b165c4828a266485ff1719476ac4abdf63c",
       "publisher": "CN=TeamViewer Germany GmbH, O=TeamViewer Germany GmbH, L=Göppingen, C=DE",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "047DF4694FCC5004B5CFF6BE10BFC8E8",
       "thumbprint": "DA9105E8E66F11E8030B05B20EE9E1164ADCF893",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-11T05:18:09Z"
+      "lastUpdated": "2026-12-16T05:58:36Z"
     },
     {
       "slug": "teamviewer/darwin",
@@ -16302,38 +16309,38 @@
     {
       "slug": "visual-studio-2022-community/windows",
       "name": "Visual Studio Community 2022",
-      "version": "17.14.46",
-      "sha256": "178c4a77f97dd82fde373e6a97e986b43528a6cda579d9983c9162145b0c847b",
+      "version": "17.14.47",
+      "sha256": "7f6253726f1dd2fd1210cf749ac679d34aaef34d1fd6e2abd3b1e1177e858b44",
       "publisher": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "issuer": "CN=Microsoft Code Signing PCA 2024, O=Microsoft Corporation, C=US",
       "serialNumber": "330000021CFACDC59BE82F7EC400000000021C",
       "thumbprint": "1D77A9B9E8FE2075D9AD15123257FB90DB0DA4A1",
-      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:4C1A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-10T16:57:46Z"
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:6B05-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-16T05:58:38Z"
     },
     {
       "slug": "visual-studio-2022-enterprise/windows",
       "name": "Visual Studio Enterprise 2022",
-      "version": "17.14.46",
-      "sha256": "a40172b4a094e8f404d473c645038b9fb156a2bd2215b4cfcc5191df9e1bbc91",
+      "version": "17.14.47",
+      "sha256": "1539a156c49c6f8eea65eb95fd86b09d3d3a97082a0cf191ef9241ad3d1e6c0f",
       "publisher": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "issuer": "CN=Microsoft Code Signing PCA 2024, O=Microsoft Corporation, C=US",
       "serialNumber": "330000021CFACDC59BE82F7EC400000000021C",
       "thumbprint": "1D77A9B9E8FE2075D9AD15123257FB90DB0DA4A1",
-      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:4C1A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-10T16:57:47Z"
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:591A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-16T05:58:40Z"
     },
     {
       "slug": "visual-studio-2022-professional/windows",
       "name": "Visual Studio Professional 2022",
-      "version": "17.14.46",
-      "sha256": "2fe91ca2546be25f2df8718b964abdbbc14004850b151c14414fa85eafdedcab",
+      "version": "17.14.47",
+      "sha256": "be40efe393aa6b9c632cebddaf10e97cf7b4aea7af59a475a80b00905ffa84c8",
       "publisher": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
       "issuer": "CN=Microsoft Code Signing PCA 2024, O=Microsoft Corporation, C=US",
-      "serialNumber": "330000021CFACDC59BE82F7EC400000000021C",
-      "thumbprint": "1D77A9B9E8FE2075D9AD15123257FB90DB0DA4A1",
-      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:521A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-10T16:57:48Z"
+      "serialNumber": "330000021D4D19C84ED70F574800000000021D",
+      "thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:DC00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-16T05:58:42Z"
     },
     {
       "slug": "visual-studio-code-arm64/windows",
@@ -16488,6 +16495,18 @@
       "signingId": "ZNCQ8JEH7X:com.realvnc.vncserver_service",
       "teamId": "ZNCQ8JEH7X",
       "lastUpdated": "2026-12-11T08:55:05Z"
+    },
+    {
+      "slug": "vnc-server/windows",
+      "name": "VNC Server",
+      "version": "7.20.0.14",
+      "sha256": "70f6c978dfde47ab23a207127daf76c72106c154444c629fb155043fa76ab879",
+      "publisher": "CN=REALVNC LIMITED, O=REALVNC LIMITED, L=Cambridge, C=GB",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "01882AB5FA279013795AAC100FFFA613",
+      "thumbprint": "DA5BBE3916A5B866FFFF1FF9E97007873A68E72F",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-16T05:58:44Z"
     },
     {
       "slug": "vnc-viewer/darwin",
@@ -16968,14 +16987,14 @@
     {
       "slug": "winrar/windows",
       "name": "WinRAR",
-      "version": "7.23.0",
-      "sha256": "8ff0daf3ed564cc743c0e23ff2e253997ffc74460f9673f0b6dd037b2db4ce7b",
-      "publisher": "CN=win.rar GmbH, O=win.rar GmbH, L=Berlin, S=Berlin, C=DE, SERIALNUMBER=HRB 109885, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.1=Charlottenburg, OID.1.3.6.1.4.1.311.60.2.1.2=Berlin, OID.1.3.6.1.4.1.311.60.2.1.3=DE",
-      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
-      "serialNumber": "048B08399EC703623C72CD2077AD65D9",
-      "thumbprint": "729AE1F8B489DE176CC099FF49937F85F9E412F7",
-      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2025 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-06-30T16:15:07Z"
+      "version": "7.30.0",
+      "sha256": "fd96b506f92e06f5875734f7804ac8352058b892e547f6809f5c9946b83730b5",
+      "publisher": "CN=win.rar GmbH, O=win.rar GmbH, STREET=Marienstr. 12, PostalCode=10117, L=Berlin, S=Berlin, C=DE, SERIALNUMBER=HRB 109885 B, OID.1.3.6.1.4.1.311.60.2.1.1=Berlin, OID.1.3.6.1.4.1.311.60.2.1.2=Berlin, OID.1.3.6.1.4.1.311.60.2.1.3=DE, OID.2.5.4.15=Private Organization",
+      "issuer": "CN=Certum Extended Validation Code Signing 2021 CA, O=Asseco Data Systems S.A., C=PL",
+      "serialNumber": "0FD23CC85A1167078DE145BE6F351C26",
+      "thumbprint": "1DBC8759199C940062EF7AA402072F6EF6C0A6D8",
+      "timestamp": "CN=Certum Timestamp 2026, O=Asseco Data Systems S.A., C=PL",
+      "lastUpdated": "2026-12-16T05:58:51Z"
     },
     {
       "slug": "wins/darwin",
@@ -17070,14 +17089,14 @@
     {
       "slug": "wispr-flow/windows",
       "name": "Wispr Flow",
-      "version": "1.6.1818",
-      "sha256": "d295521b74f89edb96128ac07b9915b499c8befd7cd51819268ea2b302f2a123",
+      "version": "1.6.1843",
+      "sha256": "8eaed6c9e58fb38a3057241bd763dd52d7683a501e2fa24119e3c6ab8b99c7d8",
       "publisher": "CN=\"Wispr AI, Inc.\", O=\"Wispr AI, Inc.\", STREET=444 Townsend St, L=San Francisco, S=California, C=US, PostalCode=94107",
-      "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000CF45EB35D0940CD5BF11F0000000CF45E",
-      "thumbprint": "152CDBD191881B4F1F8D356EE60C9D5DF2E0DFE2",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-14T13:13:32Z"
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000D33969767228615C3AF350000000D3396",
+      "thumbprint": "80F5C4D3D2F2EE0BDF701C66455473E9BB4C55CD",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7800-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-16T05:59:08Z"
     },
     {
       "slug": "wizfile/windows",
