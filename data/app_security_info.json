@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T05:56:55Z",
+  "lastUpdated": "2026-12-16T05:58:07Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -6788,14 +6788,14 @@
     {
       "slug": "grok-bot/windows",
       "name": "Grok Bot",
-      "version": "1.11.2",
-      "sha256": "958e87d38946bcc7788c0c4f7fe1d15db5944441df604dda618c52551c9ef361",
+      "version": "1.11.3",
+      "sha256": "94f37971bf3b934e865a00649ad37b2bd45ddd79ef6b95004d2a8149e87148e7",
       "publisher": "CN=\"Anysphere, Inc.\", O=\"Anysphere, Inc.\", L=San Francisco, S=California, C=US",
       "issuer": "CN=Microsoft ID Verified CS AOC CA 04, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000F024C14BAD76C8B8069600000000F024C",
-      "thumbprint": "E82DF5BDDF9A2E20DC3EF698178D058C91777E22",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-13T07:37:36Z"
+      "serialNumber": "33000F44A1953D1E6EAA8728700000000F44A1",
+      "thumbprint": "B068B837A435669BBA2B922AEF30B23B57CB441B",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7800-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-16T05:57:00Z"
     },
     {
       "slug": "groove-omnidialer/darwin",
@@ -7695,9 +7695,9 @@
     {
       "slug": "jabref/windows",
       "name": "JabRef",
-      "version": "5.15.60000",
-      "sha256": "315f6b9151a59be67e2d4652d84d0f37393299ee045ad5c7ff13c8b4c4f3841d",
-      "lastUpdated": "2026-12-07T19:20:06Z"
+      "version": "6.0.60000",
+      "sha256": "8273b34e4d46defd2e05960a17e7cb7bbab63fa6835db38bd19aba6368d24bc7",
+      "lastUpdated": "2026-12-16T05:57:09Z"
     },
     {
       "slug": "jami/darwin",
@@ -7750,6 +7750,18 @@
       "signingId": "6YC6EAV7ES:Jellyfin.Server",
       "teamId": "6YC6EAV7ES",
       "lastUpdated": "2026-10-27T20:07:59Z"
+    },
+    {
+      "slug": "jetbrains-gateway/windows",
+      "name": "JetBrains Gateway",
+      "version": "2026.3.1",
+      "sha256": "0ef336b3b90bcffcb413f853d9056edc42f3d16ace29a43fb8849bd8b0393be4",
+      "publisher": "CN=JetBrains s.r.o., O=JetBrains s.r.o., L=Prague, C=CZ, SERIALNUMBER=26502275, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=CZ",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing Europe RSA4096 SHA384 2023 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "083EA13884BDFFCE8E5D9D5CAD2EFBDE",
+      "thumbprint": "8C1B506D0BD10A911D09FB7EDBCAB383F1CDAF20",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-16T05:57:16Z"
     },
     {
       "slug": "jetbrains-toolbox/darwin",
@@ -8499,14 +8511,14 @@
     {
       "slug": "linear/windows",
       "name": "Linear",
-      "version": "1.32.9",
-      "sha256": "0c8c39984285644e2c33e1ca3faafd1aa3cc5da31ed807ee7969c764fd56c65b",
+      "version": "1.32.10",
+      "sha256": "63ea087cc32e8006c069af2d9c68614afc6d439d77c59b41499305d92dc98664",
       "publisher": "CN=\"Linear Orbit, Inc.\", O=\"Linear Orbit, Inc.\", L=San Francisco, S=California, C=US, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, SERIALNUMBER=7241468, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "4A89DD54872F3E835FD75D25",
       "thumbprint": "D60C54A4EAD7E9717958B27593706CAEBB71BEB2",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-04T19:58:06Z"
+      "lastUpdated": "2026-12-16T05:57:22Z"
     },
     {
       "slug": "linearmouse/darwin",
@@ -9693,14 +9705,14 @@
     {
       "slug": "miro/windows",
       "name": "Miro",
-      "version": "0.11.208",
-      "sha256": "32497c8479f3e07122bb4ad9892549215ea199a8b508a0c09fce026ca4cd48cf",
+      "version": "0.11.213",
+      "sha256": "c5027d0bb6f3358ad02bee6b95ebe89c737c5c4a44cb2817a0265405fc919a72",
       "publisher": "CN=\"RealtimeBoard, Inc. dba Miro\", O=\"RealtimeBoard, Inc. dba Miro\", L=San Francisco, S=California, C=US",
       "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000B9D57B03BE93CF6ADE4E20000000B9D57",
-      "thumbprint": "F8F202E66992E18884DEAF1ECE00439794A1EBCA",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A1A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-04T12:14:28Z"
+      "serialNumber": "33000D389CA54E13D10E7CC3120000000D389C",
+      "thumbprint": "DFCD83315CEBFFDF639DB4EB1A0896BDAD3C8E67",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:491A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-16T05:57:29Z"
     },
     {
       "slug": "missive/darwin",
@@ -9846,14 +9858,14 @@
     {
       "slug": "morgen/windows",
       "name": "Morgen",
-      "version": "4.6.0",
-      "sha256": "82118c64e5e0a645bc54dc2cf83c9f7c52f232f24b4c1d89ad1f3cf486be3c62",
+      "version": "4.6.1",
+      "sha256": "5ac9764079f8972d7b037f6895ca54081c07c8ac28a105c1a871534f11ec1f73",
       "publisher": "E=team@todesktop.com, CN=Todesktop Limited, O=Todesktop Limited, STREET=56 Carrigcourt, L=Carrigaline, S=Cork, C=IE, OID.1.3.6.1.4.1.311.60.2.1.3=IE, SERIALNUMBER=671862, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "3D79DB69038879D52B638595",
       "thumbprint": "516D3A3858D0322D8AA6A65CD45ADAE6899C5916",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-07T19:22:23Z"
+      "lastUpdated": "2026-12-16T05:57:34Z"
     },
     {
       "slug": "mos/darwin",
@@ -10295,14 +10307,14 @@
     {
       "slug": "nextcloud/windows",
       "name": "Nextcloud",
-      "version": "35.0.5",
-      "sha256": "c7973af0516e75b06aad292ce83111cfc2ead934d95c5808f9ae0128679dc211",
+      "version": "35.0.6",
+      "sha256": "e491a55d1c0086f4a335987b1340859ae3c2c4106e9e9b92a70207556c080c3b",
       "publisher": "CN=Nextcloud GmbH, O=Nextcloud GmbH, S=Baden-Wuerttemberg, C=DE",
       "issuer": "CN=Sectigo Public Code Signing CA R36, O=Sectigo Limited, C=GB",
       "serialNumber": "5BB214461BEA5F6C8C2AFCC728A5510F",
       "thumbprint": "2932517EB259A454D963A39C7D003E096D968404",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-02T00:36:54Z"
+      "lastUpdated": "2026-12-16T05:57:44Z"
     },
     {
       "slug": "nightfall/darwin",
@@ -10438,14 +10450,14 @@
     {
       "slug": "nordpass/windows",
       "name": "NordPass",
-      "version": "7.13.7",
-      "sha256": "42efc20a07a9a0846f1e85889ab4e686095190ef2bc87f6b7b578dcc5f047f34",
+      "version": "7.14.7",
+      "sha256": "72c6bdf49702181473db1caa964eb4df80a2e58081c9ff91d64e236028d5e754",
       "publisher": "E=admin@nordvpn.com, CN=nordvpn s.a., O=nordvpn s.a., L=Panama City, S=Panama, C=PA, OID.1.3.6.1.4.1.311.60.2.1.3=PA, SERIALNUMBER=155694934, OID.2.5.4.15=Private Organization",
       "issuer": "CN=GlobalSign GCC R45 EV CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "62CDF8188D36A4CF37A334FD",
       "thumbprint": "6C8460C71705A019F5F78AF957A57E55D564FB3A",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-25T00:08:57Z"
+      "lastUpdated": "2026-12-16T05:57:49Z"
     },
     {
       "slug": "nordvpn/darwin",
@@ -10604,14 +10616,14 @@
     {
       "slug": "notion/windows",
       "name": "Notion",
-      "version": "7.46.1",
-      "sha256": "5003368508168b3c27d38407550e2a796a2126d126c3fb982e897a574e015e5b",
+      "version": "7.48.0",
+      "sha256": "f5ee25051b61a75e51d129333b3ea075e674b5f5228e8a580953ee73fcd0f134",
       "publisher": "CN=\"Notion Labs, Inc.\", O=\"Notion Labs, Inc.\", L=San Francisco, S=California, C=US",
-      "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000BFBE956ABBDE25A1FF5840000000BFBE9",
-      "thumbprint": "683A0809720BC3C687A9CFA0421B58389D0024D6",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-06T01:53:45Z"
+      "issuer": "CN=Microsoft ID Verified CS AOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000F5FDE92131F193C2B6A4A0000000F5FDE",
+      "thumbprint": "91D90FC75B2F9B786E9408E0A01FAC545B7780C3",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-16T05:57:54Z"
     },
     {
       "slug": "notunes/darwin",
@@ -11346,6 +11358,13 @@
       "signingId": "Y9MY52XZDB:tv.parsec.www",
       "teamId": "Y9MY52XZDB",
       "lastUpdated": "2026-11-21T00:00:37Z"
+    },
+    {
+      "slug": "paseo-arm64/windows",
+      "name": "Paseo (ARM64)",
+      "version": "0.21.1",
+      "sha256": "28ada9a7c8f2c21894394b57228f21298329e0b3ac63834e75d4bd3b67b477b7",
+      "lastUpdated": "2026-12-16T05:58:07Z"
     },
     {
       "slug": "password-safe/windows",
