@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T16:03:17Z",
+  "lastUpdated": "2026-12-16T16:09:33Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -159,6 +159,16 @@
       "thumbprint": "10E27B97FED6D31EE603C91FCBB518231F8E7FE9",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
       "lastUpdated": "2026-12-09T00:57:21Z"
+    },
+    {
+      "slug": "a-better-finder-rename/darwin",
+      "name": "A Better Finder Rename",
+      "version": "12.36",
+      "sha256": "1f30ead5ccca85841f75c1c851451a478050a09865e09a05332a55ecf7596556",
+      "cdhash": "9f33a9606fd49b95ee422a54ce122ce6687c3695",
+      "signingId": "7Y9KW4ND8W:net.publicspace.abfr12",
+      "teamId": "7Y9KW4ND8W",
+      "lastUpdated": "2026-12-16T16:03:40Z"
     },
     {
       "slug": "ableton-live-suite/darwin",
@@ -646,12 +656,12 @@
     {
       "slug": "alcove/darwin",
       "name": "Alcove",
-      "version": "1.7.7",
-      "sha256": "f8c83e2473d4ce9b9ba11f597cdbac6be84aeb127946fc55d12a449098bd032f",
-      "cdhash": "b820fe5c4979bea4b63e05b63474cc6e41238c39",
+      "version": "1.7.10",
+      "sha256": "dd97277934b559bf90d6194cb0f568b854645495fc36be09d4b0edd150871b75",
+      "cdhash": "67521b402d11892dd02bad253a9a5651fcee8a29",
       "signingId": "287NUTSP69:com.henrikruscon.Alcove",
       "teamId": "287NUTSP69",
-      "lastUpdated": "2026-06-26T20:45:47Z"
+      "lastUpdated": "2026-12-16T16:05:37Z"
     },
     {
       "slug": "aldente/darwin",
@@ -2531,12 +2541,12 @@
     {
       "slug": "chatgpt/darwin",
       "name": "ChatGPT Desktop",
-      "version": "26.1212.32238",
-      "sha256": "572fd016916c5b8ddd25565f89e02430649b8f1dc8be55b11e4bc0fd9a2c19ba",
-      "cdhash": "3c1a90645159f36af63f8b76d45fb836148d9709",
+      "version": "26.1212.41730",
+      "sha256": "c46f1e9aa392f9a2bfba62ad47611b7960d7cc2245a4ce5db8280aad54420663",
+      "cdhash": "990e85c977bf7928ccb07356ce0e79b7b93da111",
       "signingId": "2DC432GLL2:com.openai.codex",
       "teamId": "2DC432GLL2",
-      "lastUpdated": "2026-12-16T05:11:56Z"
+      "lastUpdated": "2026-12-16T16:06:17Z"
     },
     {
       "slug": "chatgpt/windows",
@@ -3463,13 +3473,13 @@
     },
     {
       "slug": "cursor/darwin",
-      "name": "Cursor",
-      "version": "3.34.23",
-      "sha256": "89a10331cb3f6cf820f4800c95a10aa638db30bbfc4aba8523839bad220a4372",
-      "cdhash": "08d27631fd36c76ca85a748043f07331c1cc05ff",
+      "name": "Grok Build",
+      "version": "3.35.4",
+      "sha256": "9082eb964d58e9852c6a68a0fc49d2f7517f1f26d2f3fbf7951f3d3f1783f1be",
+      "cdhash": "6500e419e8ffdefe7574b7fc51f2b0e8be489aad",
       "signingId": "VDXQ22DGB9:com.todesktop.230313mzl4w4u92",
       "teamId": "VDXQ22DGB9",
-      "lastUpdated": "2026-12-15T10:52:58Z"
+      "lastUpdated": "2026-12-16T16:06:52Z"
     },
     {
       "slug": "cursor/windows",
@@ -4545,12 +4555,12 @@
     {
       "slug": "dropbox/darwin",
       "name": "Dropbox",
-      "version": "282.4.9012",
-      "sha256": "096a42127f51812f2dfe6706146d77381ae4c11d892ffb7243dfd13523efc501",
-      "cdhash": "fbd3c19faad0c71fe0460580db233f00f58dd5a2",
+      "version": "283.4.6223",
+      "sha256": "9dd58add036e1a3a8bac8adee65c328b0eccfbf0272f02dda4d55c5eb48103ce",
+      "cdhash": "0d46e789a171da4b71126b1bf4d1890bd1a771ce",
       "signingId": "G7HH3F8CAK:com.getdropbox.dropbox",
       "teamId": "G7HH3F8CAK",
-      "lastUpdated": "2026-12-11T04:22:33Z"
+      "lastUpdated": "2026-12-16T16:07:23Z"
     },
     {
       "slug": "dropbox/windows",
@@ -5273,12 +5283,12 @@
     {
       "slug": "farrago/darwin",
       "name": "Farrago",
-      "version": "2.2.0",
-      "sha256": "ce625431ab1772f6095f30fa3268c3668fc7112627f12f4a5c38e8d7b6a0db21",
-      "cdhash": "72ba497ab2a402969208ae9ff89b821198a5db7c",
+      "version": "2.2.1",
+      "sha256": "88947caebec4fc9ca846b6fab62e83dcdc432e6e4c393cb23c40f1a7677125c7",
+      "cdhash": "e87b4885aa7b972b711758b09f925d764b2ede27",
       "signingId": "7266XEXAPM:com.rogueamoeba.farrago",
       "teamId": "7266XEXAPM",
-      "lastUpdated": "2026-09-09T23:15:23Z"
+      "lastUpdated": "2026-12-16T16:07:46Z"
     },
     {
       "slug": "fastmail/darwin",
@@ -6301,12 +6311,12 @@
     {
       "slug": "gitkraken/darwin",
       "name": "GitKraken",
-      "version": "12.7.1",
-      "sha256": "61e9d5b347e218023b6bcb99d70a2a7b682bcefecdc5b953815b948338257fbf",
-      "cdhash": "07e97fce4f0c9d81558a7cd97d8775d6b88b43e5",
+      "version": "12.8.0",
+      "sha256": "685911c3ee60bdd4defccee5a1f587b1d54959425b21a84a9e83ca4719622011",
+      "cdhash": "3e3aed1eeeb74c0d9c5c6c29cfe7c2c00e5efc42",
       "signingId": "T7QVVUTZQ8:com.axosoft.gitkraken",
       "teamId": "T7QVVUTZQ8",
-      "lastUpdated": "2026-12-02T21:03:09Z"
+      "lastUpdated": "2026-12-16T16:08:18Z"
     },
     {
       "slug": "gitkraken/windows",
@@ -6518,12 +6528,12 @@
     {
       "slug": "google-chrome/darwin",
       "name": "Google Chrome",
-      "version": "159.0.8154.59",
-      "sha256": "0e89ab2263bb2714635bea8f4387fe7e0bf9493862eb92ffb229fb0c23379e6c",
-      "cdhash": "23346b037db111adc03b0e383dea488989eb1481",
+      "version": "159.0.8154.108",
+      "sha256": "af19de78c78f4b894f6588390d6a808f6c98966d95e74fceaf487f47ba6fb933",
+      "cdhash": "4e8064744e6d3b19a75878ab67c8d9d1fe58e244",
       "signingId": "EQHXZ8M8AV:com.google.Chrome",
       "teamId": "EQHXZ8M8AV",
-      "lastUpdated": "2026-12-11T04:29:32Z"
+      "lastUpdated": "2026-12-16T16:09:08Z"
     },
     {
       "slug": "google-chrome/windows",
@@ -8735,12 +8745,12 @@
     {
       "slug": "loopback/darwin",
       "name": "Loopback",
-      "version": "2.5.1",
-      "sha256": "226d827226c17f1efcb9ceef113a0d90ae408cc7eaabda55b5993553750c787a",
-      "cdhash": "4738c696ce57e6b6c5f7f5eb1a8a9f4382050ee8",
+      "version": "2.5.2",
+      "sha256": "5e1583b4fc455d518291089e8eb2ba1ee22bbe0011adb3810d083f740cd65d08",
+      "cdhash": "055a209caeea8e96a777906c79d97cffa987714d",
       "signingId": "7266XEXAPM:com.rogueamoeba.Loopback",
       "teamId": "7266XEXAPM",
-      "lastUpdated": "2026-10-27T07:40:20Z"
+      "lastUpdated": "2026-12-16T16:09:31Z"
     },
     {
       "slug": "losslesscut/darwin",
