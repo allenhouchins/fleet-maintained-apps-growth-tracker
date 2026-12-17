@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T10:53:37Z",
+  "lastUpdated": "2026-12-17T17:12:22Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -14,6 +14,13 @@
       "platform": "windows",
       "version": "17.0.3",
       "installerUrl": "https://download.sweetscape.com/010EditorWin64Installer17.0.3.exe"
+    },
+    {
+      "slug": "1password-cli/windows",
+      "name": "1Password CLI",
+      "platform": "windows",
+      "version": "2.43.0",
+      "installerUrl": "https://cache.agilebits.com/dist/1P/op2/pkg/v2.43.0/op_windows_amd64_v2.43.0.zip"
     },
     {
       "slug": "1password/darwin",
@@ -1216,8 +1223,8 @@
       "slug": "biscuit/windows",
       "name": "Biscuit",
       "platform": "windows",
-      "version": "2.2.14",
-      "installerUrl": "https://github.com/agata/dl.biscuit/releases/download/2.2.14/Biscuit-2.2.14-setup.exe"
+      "version": "2.2.15",
+      "installerUrl": "https://github.com/agata/dl.biscuit/releases/download/2.2.15/Biscuit-2.2.15-setup.exe"
     },
     {
       "slug": "bitbox/darwin",
@@ -1419,8 +1426,8 @@
       "slug": "brave-browser/windows",
       "name": "Brave",
       "platform": "windows",
-      "version": "159.1.101.63",
-      "installerUrl": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserStandaloneSilentSetup.exe"
+      "version": "159.1.101.66",
+      "installerUrl": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveBrowserStandaloneSilentSetup.exe"
     },
     {
       "slug": "breaktimer/darwin",
@@ -1629,8 +1636,8 @@
       "slug": "cardhop/darwin",
       "name": "Cardhop",
       "platform": "darwin",
-      "version": "2.5.2",
-      "installerUrl": "https://cdn.flexibits.com/Cardhop_2.5.2.zip"
+      "version": "2.5.3",
+      "installerUrl": "https://cdn.flexibits.com/Cardhop_2.5.3_1435.zip"
     },
     {
       "slug": "cato-client/windows",
@@ -2014,8 +2021,8 @@
       "slug": "cmtrace-open/windows",
       "name": "CMTrace Open",
       "platform": "windows",
-      "version": "1.6.3",
-      "installerUrl": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.3/CMTrace-Open_1.6.3_x64.msi"
+      "version": "1.6.4",
+      "installerUrl": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace-Open_1.6.4_x64.msi"
     },
     {
       "slug": "cmux/darwin",
@@ -2707,8 +2714,8 @@
       "slug": "devolutions-launcher/windows",
       "name": "Devolutions Launcher",
       "platform": "windows",
-      "version": "2027.1.5.0",
-      "installerUrl": "https://cdn.devolutions.net/download/Setup.Devolutions.Launcher.2027.1.5.0.msi"
+      "version": "2027.1.7.0",
+      "installerUrl": "https://cdn.devolutions.net/download/Setup.Devolutions.Launcher.2027.1.7.0.msi"
     },
     {
       "slug": "devolutions-workspace/windows",
@@ -4492,15 +4499,15 @@
       "slug": "grok-bot/darwin",
       "name": "Grok Bot",
       "platform": "darwin",
-      "version": "1.11.3",
-      "installerUrl": "https://downloads.cursor.com/sand/stable/darwin-arm64/1.11.3/Grok_Bot_1.11.3.dmg"
+      "version": "1.12.1",
+      "installerUrl": "https://downloads.cursor.com/sand/stable/darwin-arm64/1.12.1/Grok_Bot_1.12.1.dmg"
     },
     {
       "slug": "grok-bot/windows",
       "name": "Grok Bot",
       "platform": "windows",
-      "version": "1.11.3",
-      "installerUrl": "https://downloads.cursor.com/grokbot/stable/win32-x64/1.11.3/Grok_Bot_1.11.3_Setup.exe"
+      "version": "1.12.1",
+      "installerUrl": "https://downloads.cursor.com/grokbot/stable/win32-x64/1.12.1/Grok_Bot_1.12.1_Setup.exe"
     },
     {
       "slug": "groove-omnidialer/darwin",
@@ -6025,8 +6032,8 @@
       "slug": "mattermost/windows",
       "name": "Mattermost",
       "platform": "windows",
-      "version": "6.4.2",
-      "installerUrl": "https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-win-x64.msi"
+      "version": "6.4.3",
+      "installerUrl": "https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-win-x64.msi"
     },
     {
       "slug": "mediainfo/windows",
@@ -6326,8 +6333,8 @@
       "slug": "microsoft-teams-arm64/windows",
       "name": "Microsoft Teams (ARM64)",
       "platform": "windows",
-      "version": "26304.1215.5447.8183",
-      "installerUrl": "https://teamsinstaller.public.onecdn.static.microsoft/production-windows-arm64/26304.1215.5447.8183/MSTeams-arm64.msix"
+      "version": "26334.1703.5459.7547",
+      "installerUrl": "https://teamsinstaller.public.onecdn.static.microsoft/production-windows-arm64/26334.1703.5459.7547/MSTeams-arm64.msix"
     },
     {
       "slug": "microsoft-teams/darwin",
@@ -6340,8 +6347,8 @@
       "slug": "microsoft-teams/windows",
       "name": "Microsoft Teams",
       "platform": "windows",
-      "version": "26304.1215.5447.8183",
-      "installerUrl": "https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x64/26304.1215.5447.8183/MSTeams-x64.msix"
+      "version": "26334.1703.5459.7547",
+      "installerUrl": "https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x64/26334.1703.5459.7547/MSTeams-x64.msix"
     },
     {
       "slug": "microsoft-word/darwin",
@@ -6501,8 +6508,8 @@
       "slug": "mongodb-compass/windows",
       "name": "MongoDB Compass",
       "platform": "windows",
-      "version": "1.54.0.0",
-      "installerUrl": "https://github.com/mongodb-js/compass/releases/download/v1.54.0/mongodb-compass-1.54.0-win32-x64.msi"
+      "version": "1.54.1.0",
+      "installerUrl": "https://github.com/mongodb-js/compass/releases/download/v1.54.1/mongodb-compass-1.54.1-win32-x64.msi"
     },
     {
       "slug": "mongodb-database-tools/windows",
@@ -7208,8 +7215,8 @@
       "slug": "ollama/windows",
       "name": "Ollama",
       "platform": "windows",
-      "version": "0.40.22",
-      "installerUrl": "https://github.com/ollama/ollama/releases/download/v0.40.22/OllamaSetup.exe"
+      "version": "0.40.23",
+      "installerUrl": "https://github.com/ollama/ollama/releases/download/v0.40.23/OllamaSetup.exe"
     },
     {
       "slug": "omnidisksweeper/darwin",
@@ -7523,8 +7530,8 @@
       "slug": "pandoc/windows",
       "name": "Pandoc",
       "platform": "windows",
-      "version": "3.14",
-      "installerUrl": "https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-windows-x86_64.msi"
+      "version": "3.15",
+      "installerUrl": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-windows-x86_64.msi"
     },
     {
       "slug": "parallels-client/windows",
@@ -7929,15 +7936,15 @@
       "slug": "postman/darwin",
       "name": "Postman",
       "platform": "darwin",
-      "version": "12.41.2",
-      "installerUrl": "https://dl.pstmn.io/download/version/12.41.2/osx_arm64"
+      "version": "12.41.3",
+      "installerUrl": "https://dl.pstmn.io/download/version/12.41.3/osx_arm64"
     },
     {
       "slug": "postman/windows",
       "name": "Postman",
       "platform": "windows",
-      "version": "12.41.2",
-      "installerUrl": "https://dl.pstmn.io/download/version/12.41.2/windows_64"
+      "version": "12.41.3",
+      "installerUrl": "https://dl.pstmn.io/download/version/12.41.3/windows_64"
     },
     {
       "slug": "power-automate/windows",
@@ -8048,8 +8055,8 @@
       "slug": "prisma-browser-arm64/windows",
       "name": "Prisma Browser (ARM64)",
       "platform": "windows",
-      "version": "159.21.6.59",
-      "installerUrl": "https://updates.talon-sec.com/releases/Prisma%20Access%20Browser/win/packaged/arm64/crx_signed_o4_stable_prisma_access_browser_installer_159_21_6_59-159.21.6.59-12143538.msi"
+      "version": "159.21.8.108",
+      "installerUrl": "https://updates.talon-sec.com/releases/Prisma%20Access%20Browser/win/packaged/arm64/crx_signed_o4_stable_prisma_access_browser_installer_159_21_8_108-159.21.8.108-99edb23e.msi"
     },
     {
       "slug": "prisma-browser/darwin",
@@ -8062,8 +8069,8 @@
       "slug": "prisma-browser/windows",
       "name": "Prisma Browser",
       "platform": "windows",
-      "version": "159.21.6.59",
-      "installerUrl": "https://updates.talon-sec.com/releases/Prisma%20Access%20Browser/win/packaged/x64/crx_signed_o4_stable_prisma_access_browser_installer_159_21_6_59-159.21.6.59-ca4bb0ed.msi"
+      "version": "159.21.8.108",
+      "installerUrl": "https://updates.talon-sec.com/releases/Prisma%20Access%20Browser/win/packaged/x64/crx_signed_o4_stable_prisma_access_browser_installer_159_21_8_108-159.21.8.108-e1316391.msi"
     },
     {
       "slug": "pritunl/darwin",
@@ -8489,8 +8496,8 @@
       "slug": "raspberry-pi-imager/darwin",
       "name": "Raspberry Pi Imager",
       "platform": "darwin",
-      "version": "v2.0.12",
-      "installerUrl": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager-v2.0.12.dmg"
+      "version": "v2.1.0",
+      "installerUrl": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.dmg"
     },
     {
       "slug": "raspberry-pi-imager/windows",
@@ -8517,8 +8524,8 @@
       "slug": "read-ai/windows",
       "name": "Read AI",
       "platform": "windows",
-      "version": "1.50.1",
-      "installerUrl": "https://desktop.read.ai/updates/windows/x86_64/1.50.1/Read%20AI_1.50.1_x64-setup.exe"
+      "version": "1.51.0",
+      "installerUrl": "https://desktop.read.ai/updates/windows/x86_64/1.51.0/Read%20AI_1.51.0_x64-setup.exe"
     },
     {
       "slug": "readest/darwin",
@@ -8769,8 +8776,8 @@
       "slug": "rive/darwin",
       "name": "Rive",
       "platform": "darwin",
-      "version": "0.9.1088",
-      "installerUrl": "https://releases.rive.app/macos/0.9.1088/Rive.dmg"
+      "version": "0.9.1224",
+      "installerUrl": "https://releases.rive.app/macos/0.9.1224/Rive.dmg"
     },
     {
       "slug": "rize/darwin",
@@ -9609,7 +9616,7 @@
       "slug": "spotify/windows",
       "name": "Spotify",
       "platform": "windows",
-      "version": "1.3.13.2972.g6a2b09afd11e",
+      "version": "1.3.14.3042.gfdd7fef95d9f",
       "installerUrl": "https://download.scdn.co/SpotifyFullSetupX64.exe"
     },
     {
@@ -9889,8 +9896,8 @@
       "slug": "superwhisper/darwin",
       "name": "superwhisper",
       "platform": "darwin",
-      "version": "3.2.2",
-      "installerUrl": "https://builds.superwhisper.com/v3.2.2/superwhisper.zip"
+      "version": "3.9.0",
+      "installerUrl": "https://builds.superwhisper.com/v3.9.0/superwhisper.zip"
     },
     {
       "slug": "supportcompanion/darwin",
@@ -10912,7 +10919,7 @@
       "name": "Microsoft Visual Studio Code Insiders",
       "platform": "darwin",
       "version": "1.152.0-insider",
-      "installerUrl": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/86f21e2bcda198a999fc22383ce0ad879b07342e/VSCode-darwin-arm64.zip"
+      "installerUrl": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/b0f8bd86f70cc8f5d3be4ccd232147f61a5a20b9/VSCode-darwin-arm64.zip"
     },
     {
       "slug": "visual-studio-code@insiders/windows",
@@ -10995,8 +11002,8 @@
       "slug": "vnc-viewer/windows",
       "name": "RealVNC Connect Viewer",
       "platform": "windows",
-      "version": "8.6.2.18",
-      "installerUrl": "https://downloads.realvnc.com/download/file/realvnc-connect-viewer/RealVNC-Connect-Viewer-8.6.2-Windows.msi.zip"
+      "version": "8.7.0.16",
+      "installerUrl": "https://downloads.realvnc.com/download/file/realvnc-connect-viewer/RealVNC-Connect-Viewer-8.7.0-Windows.msi.zip"
     },
     {
       "slug": "voiceink/darwin",
@@ -11352,8 +11359,8 @@
       "slug": "wireshark/windows",
       "name": "Wireshark",
       "platform": "windows",
-      "version": "4.6.10",
-      "installerUrl": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.msi"
+      "version": "5.0.1",
+      "installerUrl": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-5.0.1-x64.msi"
     },
     {
       "slug": "wispr-flow/darwin",
