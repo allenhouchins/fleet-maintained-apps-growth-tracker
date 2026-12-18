@@ -2,78 +2,6 @@
   "changes": [
     {
       "date": "2026-12-08T23:58:23Z",
-      "appName": "Superhuman Docs",
-      "slug": "superhuman-docs/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.0.29",
-      "newVersion": "1.0.31",
-      "installerUrl": "https://docs-desktop.superhuman.com/releases/Superhuman-Docs-1.0.31-universal.dmg"
-    },
-    {
-      "date": "2026-12-08T23:58:23Z",
-      "appName": "Python Install Manager",
-      "slug": "python-install-manager/windows",
-      "platform": "windows",
-      "oldVersion": "",
-      "newVersion": "26.4.240.0",
-      "installerUrl": "https://www.python.org/ftp/python/pymanager/python-manager-26.4.msi"
-    },
-    {
-      "date": "2026-12-08T23:58:23Z",
-      "appName": "Tor Browser",
-      "slug": "tor-browser/darwin",
-      "platform": "darwin",
-      "oldVersion": "16.0.3",
-      "newVersion": "16.0.4",
-      "installerUrl": "https://www.torproject.org/dist/torbrowser/16.0.4/tor-browser-macos-16.0.4.dmg"
-    },
-    {
-      "date": "2026-12-08T23:58:23Z",
-      "appName": "Grok Bot",
-      "slug": "grok-bot/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.7.0",
-      "newVersion": "1.9.0",
-      "installerUrl": "https://downloads.cursor.com/sand/stable/darwin-arm64/1.9.0/Grok_Bot_1.9.0.dmg"
-    },
-    {
-      "date": "2026-12-08T23:58:23Z",
-      "appName": "QSpace Pro",
-      "slug": "qspace-pro/darwin",
-      "platform": "darwin",
-      "oldVersion": "7.0.4",
-      "newVersion": "7.1.2",
-      "installerUrl": "https://cdn.awehunt.com/qs/rel/QSpace%20Pro_V7.1.2.dmg"
-    },
-    {
-      "date": "2026-12-08T23:58:23Z",
-      "appName": "DBeaverEE",
-      "slug": "dbeaver-enterprise/darwin",
-      "platform": "darwin",
-      "oldVersion": "26.2.0",
-      "newVersion": "26.3.0",
-      "installerUrl": "https://downloads.dbeaver.net/enterprise/26.3.0/dbeaver-ee-26.3.0-macos-aarch64.dmg"
-    },
-    {
-      "date": "2026-12-08T23:58:23Z",
-      "appName": "Grok Bot",
-      "slug": "grok-bot/windows",
-      "platform": "windows",
-      "oldVersion": "1.7.0",
-      "newVersion": "1.9.0",
-      "installerUrl": "https://downloads.cursor.com/grokbot/stable/win32-x64/1.9.0/Grok_Bot_1.9.0_Setup.exe"
-    },
-    {
-      "date": "2026-12-08T23:58:23Z",
-      "appName": "Discord",
-      "slug": "discord/windows",
-      "platform": "windows",
-      "oldVersion": "1.0.9271",
-      "newVersion": "1.0.9272",
-      "installerUrl": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9272/DiscordSetup.exe"
-    },
-    {
-      "date": "2026-12-08T23:58:23Z",
       "appName": "FLEXOPTIX App",
       "slug": "flexoptix/darwin",
       "platform": "darwin",
@@ -8999,6 +8927,78 @@
       "oldVersion": "24.2.1",
       "newVersion": "24.3",
       "installerUrl": "https://storage.advancedupdater.cloud/downloads/24.3/advinst.msi"
+    },
+    {
+      "date": "2026-12-18T14:50:09Z",
+      "appName": "Microsoft Edge",
+      "slug": "microsoft-edge/windows",
+      "platform": "windows",
+      "oldVersion": "156.0.4314.58",
+      "newVersion": "159.0.4402.70",
+      "installerUrl": "https://download.microsoft.com/download/95817642-04c6-4382-ac01-c00310522ce2/MicrosoftEdgeEnterpriseX64.msi"
+    },
+    {
+      "date": "2026-12-18T14:50:09Z",
+      "appName": "IntelliJ IDEA",
+      "slug": "intellij-idea/windows",
+      "platform": "windows",
+      "oldVersion": "2026.3.1",
+      "newVersion": "2026.3.2",
+      "installerUrl": "https://download.jetbrains.com/idea/idea-2026.3.2.exe"
+    },
+    {
+      "date": "2026-12-18T14:50:09Z",
+      "appName": "IntelliJ IDEA (ARM64)",
+      "slug": "intellij-idea-arm64/windows",
+      "platform": "windows",
+      "oldVersion": "2026.3.1",
+      "newVersion": "2026.3.2",
+      "installerUrl": "https://download.jetbrains.com/idea/idea-2026.3.2-aarch64.exe"
+    },
+    {
+      "date": "2026-12-18T14:50:09Z",
+      "appName": "PyCharm",
+      "slug": "pycharm/windows",
+      "platform": "windows",
+      "oldVersion": "2026.3.1",
+      "newVersion": "2026.3.2",
+      "installerUrl": "https://download.jetbrains.com/python/pycharm-2026.3.2.exe"
+    },
+    {
+      "date": "2026-12-18T14:50:09Z",
+      "appName": "Melodics",
+      "slug": "melodics/darwin",
+      "platform": "darwin",
+      "oldVersion": "5.1.1",
+      "newVersion": "5.1.24",
+      "installerUrl": "https://web-cdn.melodics.com/download/34186C89-6B91-49BA-AB58-EBB43B7A0405.zip"
+    },
+    {
+      "date": "2026-12-18T14:50:09Z",
+      "appName": "Garmin Express",
+      "slug": "garmin-express/darwin",
+      "platform": "darwin",
+      "oldVersion": "8.0.0.0",
+      "newVersion": "8.0.1.0",
+      "installerUrl": "https://download.garmin.com/omt/express/GarminExpress.dmg"
+    },
+    {
+      "date": "2026-12-18T14:50:09Z",
+      "appName": "RubyMine",
+      "slug": "rubymine/windows",
+      "platform": "windows",
+      "oldVersion": "2026.3.1",
+      "newVersion": "2026.3.2",
+      "installerUrl": "https://download.jetbrains.com/ruby/RubyMine-2026.3.2.exe"
+    },
+    {
+      "date": "2026-12-18T14:50:09Z",
+      "appName": "Figma",
+      "slug": "figma/darwin",
+      "platform": "darwin",
+      "oldVersion": "126.12.8",
+      "newVersion": "126.13.7",
+      "installerUrl": "https://desktop.figma.com/mac-arm/Figma-126.13.7.zip"
     }
   ]
 }
