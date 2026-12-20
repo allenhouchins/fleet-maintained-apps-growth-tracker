@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:09:56Z",
+  "lastUpdated": "2026-12-20T19:08:44Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -658,6 +658,13 @@
       "platform": "darwin",
       "version": "3.10.2",
       "installerUrl": "https://downloads.veertu.com/anka/Anka-3.10.2.225.pkg"
+    },
+    {
+      "slug": "anki/darwin",
+      "name": "Anki",
+      "platform": "darwin",
+      "version": "26.11",
+      "installerUrl": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-apple.dmg"
     },
     {
       "slug": "anomaly-hex/darwin",
@@ -1916,8 +1923,8 @@
       "slug": "clion/windows",
       "name": "CLion",
       "platform": "windows",
-      "version": "2026.2.4",
-      "installerUrl": "https://download.jetbrains.com/cpp/CLion-2026.2.4.exe"
+      "version": "2026.3.1",
+      "installerUrl": "https://download.jetbrains.com/cpp/CLion-2026.3.1.exe"
     },
     {
       "slug": "clipboardfusion/windows",
@@ -2660,6 +2667,13 @@
       "platform": "windows",
       "version": "2.2.2.8",
       "installerUrl": "https://dl.dell.com/FOLDER14474164M/1/DDPM-Setup_2.2.2.8.exe"
+    },
+    {
+      "slug": "dell-optimizer/windows",
+      "name": "Dell Optimizer",
+      "platform": "windows",
+      "version": "6.3.7.0",
+      "installerUrl": "https://downloads.dell.com/FOLDER15262859M/1/Dell-Optimizer-Application_JRPNT_WIN64_6.3.7.0_A00.EXE"
     },
     {
       "slug": "descript/darwin",
@@ -3723,7 +3737,7 @@
       "name": "Mozilla Firefox Nightly",
       "platform": "darwin",
       "version": "164.0a1",
-      "installerUrl": "https://ftp.mozilla.org/pub/firefox/nightly/2026/12/2026-12-19-08-52-30-mozilla-central/firefox-164.0a1.en-US.mac.dmg"
+      "installerUrl": "https://ftp.mozilla.org/pub/firefox/nightly/2026/12/2026-12-19-21-34-07-mozilla-central/firefox-164.0a1.en-US.mac.dmg"
     },
     {
       "slug": "firefox@nightly/windows",
@@ -4513,8 +4527,8 @@
       "slug": "grok-bot/windows",
       "name": "Grok Bot",
       "platform": "windows",
-      "version": "1.13.1",
-      "installerUrl": "https://downloads.cursor.com/grokbot/stable/win32-x64/1.13.1/Grok_Bot_1.13.1_Setup.exe"
+      "version": "1.14.0",
+      "installerUrl": "https://downloads.cursor.com/grokbot/stable/win32-x64/1.14.0/Grok_Bot_1.14.0_Setup.exe"
     },
     {
       "slug": "groove-omnidialer/darwin",
@@ -5675,15 +5689,15 @@
       "slug": "lm-studio/darwin",
       "name": "LM Studio",
       "platform": "darwin",
-      "version": "0.4.31+1",
-      "installerUrl": "https://installers.lmstudio.ai/darwin/arm64/0.4.31-1/LM-Studio-0.4.31-1-arm64.dmg"
+      "version": "0.4.32+3",
+      "installerUrl": "https://installers.lmstudio.ai/darwin/arm64/0.4.32-3/LM-Studio-0.4.32-3-arm64.dmg"
     },
     {
       "slug": "lm-studio/windows",
       "name": "LM Studio",
       "platform": "windows",
-      "version": "0.4.31+1",
-      "installerUrl": "https://installers.lmstudio.ai/win32/x64/0.4.31-1/LM-Studio-0.4.31-1-x64.exe"
+      "version": "0.4.32+3",
+      "installerUrl": "https://installers.lmstudio.ai/win32/x64/0.4.32-3/LM-Studio-0.4.32-3-x64.exe"
     },
     {
       "slug": "local/darwin",
@@ -8769,8 +8783,8 @@
       "slug": "rider/windows",
       "name": "Rider",
       "platform": "windows",
-      "version": "2026.2.4.1",
-      "installerUrl": "https://download.jetbrains.com/rider/JetBrains.Rider-2026.2.4.1.exe"
+      "version": "2026.3.1",
+      "installerUrl": "https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.1.exe"
     },
     {
       "slug": "rightfont/darwin",
@@ -9637,8 +9651,8 @@
       "slug": "spyder/windows",
       "name": "Spyder",
       "platform": "windows",
-      "version": "6.1.8",
-      "installerUrl": "https://github.com/spyder-ide/spyder/releases/download/v6.1.8/Spyder-Windows-x86_64.exe"
+      "version": "6.1.9",
+      "installerUrl": "https://github.com/spyder-ide/spyder/releases/download/v6.1.9/Spyder-Windows-x86_64.exe"
     },
     {
       "slug": "sql-server-management-studio/windows",
@@ -10225,8 +10239,8 @@
       "slug": "tex-live-utility/darwin",
       "name": "TeX Live Utility",
       "platform": "darwin",
-      "version": "1.58",
-      "installerUrl": "https://github.com/amaxwell/tlutility/releases/download/1.58/TeX.Live.Utility.app-1.58.zip"
+      "version": "1.61",
+      "installerUrl": "https://github.com/amaxwell/tlutility/releases/download/1.61/TeX.Live.Utility.app-1.61.zip"
     },
     {
       "slug": "texmaker/windows",
