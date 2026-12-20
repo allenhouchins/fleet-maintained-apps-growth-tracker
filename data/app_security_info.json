@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:20:18Z",
+  "lastUpdated": "2026-12-20T19:24:24Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -3988,6 +3988,18 @@
       "lastUpdated": "2026-08-05T17:57:07Z"
     },
     {
+      "slug": "dell-optimizer/windows",
+      "name": "Dell Optimizer",
+      "version": "6.3.7.0",
+      "sha256": "2fda86424302627e4241499800d3ec871c599ec5fae912e63874cf3b3c74bdee",
+      "publisher": "CN=Dell Technologies Inc., OU=DUP Client Creation Service, O=Dell Technologies Inc., L=Round Rock, S=Texas, C=US",
+      "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
+      "serialNumber": "0F8F82D03DCC4ECDA0112F068EB16568",
+      "thumbprint": "D85ABD8113255F97DBAB349052DA99C1B85A7BBC",
+      "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "lastUpdated": "2026-12-20T19:20:47Z"
+    },
+    {
       "slug": "descript/darwin",
       "name": "Descript",
       "version": "114.0.4-release.20250509.32955",
@@ -6808,14 +6820,14 @@
     {
       "slug": "grok-bot/windows",
       "name": "Grok Bot",
-      "version": "1.13.1",
-      "sha256": "4c7377f5c29a9be102d0374af30ef1c79b3201953a48ac37c5ebec938173873f",
+      "version": "1.14.0",
+      "sha256": "6ff790a8720f48d56eabaaa2698c9e2446880506292ef83f8b7cbb62adfcf0c0",
       "publisher": "CN=\"Anysphere, Inc.\", O=\"Anysphere, Inc.\", L=San Francisco, S=California, C=US",
-      "issuer": "CN=Microsoft ID Verified CS EOC CA 03, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000D906E3866669A9749149B0000000D906E",
-      "thumbprint": "1FE527FD374961B2408BF8B37D7D28A1F67E8F32",
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000DE93E3521C5AD0D79B2750000000DE93E",
+      "thumbprint": "A0C184D44B767B5DAF2ACDDC893FB33D99892D6B",
       "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:A500-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-20T02:27:06Z"
+      "lastUpdated": "2026-12-20T19:22:57Z"
     },
     {
       "slug": "groove-omnidialer/darwin",
@@ -8583,14 +8595,14 @@
     {
       "slug": "lm-studio/windows",
       "name": "LM Studio",
-      "version": "0.4.31+1",
-      "sha256": "89b684c3b09154598345b79af3460b91f298a7d3dcb29c149c7e65500df087e4",
+      "version": "0.4.32+3",
+      "sha256": "5c6a1f4f3e0eb59f00665c698f6d981c7048a304c0c2940a93c2d8dbbcdfc05a",
       "publisher": "CN=Element Labs Inc., O=Element Labs Inc., L=Brooklyn, S=New York, C=US, SERIALNUMBER=6659187, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0B4BF7954C5FCA9F26D866099D760A5C",
       "thumbprint": "F0B7DA62DCEE8446AF5BC07F6F5076C8CBD49AAE",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-15T11:32:48Z"
+      "lastUpdated": "2026-12-20T19:23:13Z"
     },
     {
       "slug": "local/darwin",
@@ -13193,14 +13205,14 @@
     {
       "slug": "rider/windows",
       "name": "Rider",
-      "version": "2026.2.4.1",
-      "sha256": "7acd870cf6849328e3c6406c00fcb78d250d4e7123bc7a98557f3958e1a4f59b",
+      "version": "2026.3.1",
+      "sha256": "e6f74fdab83592b06dd6d0b911351c04386596b275c0a15ebf4e1f2c7bb73c35",
       "publisher": "CN=JetBrains s.r.o., O=JetBrains s.r.o., L=Prague, C=CZ, SERIALNUMBER=26502275, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=CZ",
       "issuer": "CN=DigiCert Trusted G4 Code Signing Europe RSA4096 SHA384 2023 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "083EA13884BDFFCE8E5D9D5CAD2EFBDE",
       "thumbprint": "8C1B506D0BD10A911D09FB7EDBCAB383F1CDAF20",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-11-24T13:34:18Z"
+      "lastUpdated": "2026-12-20T19:23:59Z"
     },
     {
       "slug": "rightfont/darwin",
@@ -14488,9 +14500,9 @@
     {
       "slug": "spyder/windows",
       "name": "Spyder",
-      "version": "6.1.8",
-      "sha256": "21d203fa1eeddb70a1a1db60c8a838ebf535f044b51c371dc148363eee28700b",
-      "lastUpdated": "2026-10-29T16:56:20Z"
+      "version": "6.1.9",
+      "sha256": "8fe92ed74d7f440cae76fe8fabe4e73e6547bcd74f294e9bb4b23821a3a8d605",
+      "lastUpdated": "2026-12-20T19:24:15Z"
     },
     {
       "slug": "sql-server-management-studio/windows",
