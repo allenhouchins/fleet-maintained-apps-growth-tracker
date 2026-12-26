@@ -2,69 +2,6 @@
   "changes": [
     {
       "date": "2026-12-15T10:41:14Z",
-      "appName": "Grok Build",
-      "slug": "cursor/windows",
-      "platform": "windows",
-      "oldVersion": "3.33.34",
-      "newVersion": "3.33.38",
-      "installerUrl": "https://downloads.cursor.com/production/a8bfc87b85413db79ee7568771c0de26b85f5150/win32/x64/system-setup/CursorSetup-x64-3.33.38.exe"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "Postman",
-      "slug": "postman/windows",
-      "platform": "windows",
-      "oldVersion": "12.40.4",
-      "newVersion": "12.41.0",
-      "installerUrl": "https://dl.pstmn.io/download/version/12.41.0/windows_64"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "HTTP Toolkit",
-      "slug": "http-toolkit/windows",
-      "platform": "windows",
-      "oldVersion": "",
-      "newVersion": "1.27.4",
-      "installerUrl": "https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4.exe"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "Logi Tune",
-      "slug": "logitune/darwin",
-      "platform": "darwin",
-      "oldVersion": "3.14.72",
-      "newVersion": "3.15.96",
-      "installerUrl": "https://software.vc.logitech.com/downloads/tune/LogiTuneInstaller.pkg"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "Google Chrome",
-      "slug": "google-chrome/windows",
-      "platform": "windows",
-      "oldVersion": "157.0.8103.79",
-      "newVersion": "159.0.8154.59",
-      "installerUrl": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "Karabiner-Elements",
-      "slug": "karabiner-elements/darwin",
-      "platform": "darwin",
-      "oldVersion": "",
-      "newVersion": "17.0.0",
-      "installerUrl": "https://github.com/pqrs-org/Karabiner-Elements/releases/download/v17.0.0/Karabiner-Elements-17.0.0.dmg"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "VNC Server",
-      "slug": "vnc-server/windows",
-      "platform": "windows",
-      "oldVersion": "7.19.0.13",
-      "newVersion": "7.20.0.14",
-      "installerUrl": "https://downloads.realvnc.com/download/file/vnc.files/VNC-Server-7.20.0-Windows-msi.zip"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
       "appName": "Superhuman Docs",
       "slug": "superhuman-docs/darwin",
       "platform": "darwin",
@@ -8999,6 +8936,69 @@
       "oldVersion": "4.4.26",
       "newVersion": "4.4.28",
       "installerUrl": "https://github.com/AppitStudio/extra-dock-updates/releases/download/v4.4.28/extraDock.dmg"
+    },
+    {
+      "date": "2026-12-26T17:29:27Z",
+      "appName": "WebCatalog",
+      "slug": "webcatalog/darwin",
+      "platform": "darwin",
+      "oldVersion": "85.4.1",
+      "newVersion": "85.5.0",
+      "installerUrl": "https://cdn-2.webcatalog.io/webcatalog/WebCatalog-85.5.0-universal.dmg"
+    },
+    {
+      "date": "2026-12-26T17:29:27Z",
+      "appName": "Spokenly",
+      "slug": "spokenly/darwin",
+      "platform": "darwin",
+      "oldVersion": "2.36.16",
+      "newVersion": "2.36.17",
+      "installerUrl": "https://cdn.spokenly.app/releases/macos/Spokenly-2.36.17.dmg"
+    },
+    {
+      "date": "2026-12-26T17:29:27Z",
+      "appName": "Wins",
+      "slug": "wins/darwin",
+      "platform": "darwin",
+      "oldVersion": "4.1",
+      "newVersion": "4.1.1",
+      "installerUrl": "https://winswebsite.s3.us-east-005.backblazeb2.com/Wins-4.1.1.zip"
+    },
+    {
+      "date": "2026-12-26T17:29:27Z",
+      "appName": "FluidVoice",
+      "slug": "fluidvoice/darwin",
+      "platform": "darwin",
+      "oldVersion": "1.6.15",
+      "newVersion": "1.6.16",
+      "installerUrl": "https://github.com/altic-dev/FluidVoice/releases/download/v1.6.16/Fluid-oss-1.6.16.dmg"
+    },
+    {
+      "date": "2026-12-26T17:29:27Z",
+      "appName": "OnlySwitch",
+      "slug": "only-switch/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.9.2",
+      "newVersion": "3.10.0",
+      "installerUrl": "https://github.com/jacklandrin/OnlySwitch/releases/download/release_3.10.0/OnlySwitch.dmg"
+    },
+    {
+      "date": "2026-12-26T17:29:27Z",
+      "appName": "Netron",
+      "slug": "netron/darwin",
+      "platform": "darwin",
+      "oldVersion": "9.4.1",
+      "newVersion": "9.4.2",
+      "installerUrl": "https://github.com/lutzroeder/netron/releases/download/v9.4.2/Netron-9.4.2-mac.zip"
+    },
+    {
+      "date": "2026-12-26T17:29:27Z",
+      "appName": "T3 Code",
+      "slug": "t3-code/darwin",
+      "platform": "darwin",
+      "oldVersion": "0.1.17",
+      "newVersion": "0.1.18",
+      "installerUrl": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-arm64.dmg"
     }
   ]
 }
