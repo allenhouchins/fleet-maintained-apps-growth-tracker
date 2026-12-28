@@ -2,69 +2,6 @@
   "changes": [
     {
       "date": "2026-12-15T10:41:14Z",
-      "appName": "Syncovery",
-      "slug": "syncovery/darwin",
-      "platform": "darwin",
-      "oldVersion": "12.12.0",
-      "newVersion": "12.12.1",
-      "installerUrl": "https://www.syncovery.com/release/SyncoveryMac12.12.1-Apple.dmg"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "Go",
-      "slug": "go/windows",
-      "platform": "windows",
-      "oldVersion": "1.27.4",
-      "newVersion": "1.27.5",
-      "installerUrl": "https://go.dev/dl/go1.27.5.windows-amd64.msi"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "Python 3.14",
-      "slug": "python-3.14/windows",
-      "platform": "windows",
-      "oldVersion": "3.14.10",
-      "newVersion": "3.14.11",
-      "installerUrl": "https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.exe"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "JetBrains Toolbox",
-      "slug": "jetbrains-toolbox/darwin",
-      "platform": "darwin",
-      "oldVersion": "3.10",
-      "newVersion": "3.10.1",
-      "installerUrl": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.1.90348-arm64.dmg"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "Grok Build (ARM64)",
-      "slug": "cursor-arm64/windows",
-      "platform": "windows",
-      "oldVersion": "3.33.34",
-      "newVersion": "3.33.38",
-      "installerUrl": "https://downloads.cursor.com/production/a8bfc87b85413db79ee7568771c0de26b85f5150/win32/arm64/system-setup/CursorSetup-arm64-3.33.38.exe"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "HTTP Toolkit",
-      "slug": "http-toolkit/darwin",
-      "platform": "darwin",
-      "oldVersion": "",
-      "newVersion": "1.27.4",
-      "installerUrl": "https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-arm64.dmg"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "AirBuddy",
-      "slug": "airbuddy/darwin",
-      "platform": "darwin",
-      "oldVersion": "3.1",
-      "newVersion": "3.2",
-      "installerUrl": "https://su.airbuddy.app/lleMaylxgd/AirBuddy_v3.2-1133.dmg"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
       "appName": "Bambu Studio",
       "slug": "bambu-studio/darwin",
       "platform": "darwin",
@@ -8999,6 +8936,69 @@
       "oldVersion": "1.4.2",
       "newVersion": "2.0.0",
       "installerUrl": "https://github.com/Clipy/Clipy/releases/download/2.0.0/Clipy_2.0.0.dmg"
+    },
+    {
+      "date": "2026-12-28T18:43:16Z",
+      "appName": "Superset",
+      "slug": "superset/darwin",
+      "platform": "darwin",
+      "oldVersion": "2.0.25",
+      "newVersion": "2.1.0",
+      "installerUrl": "https://github.com/ParadevAI/Paradev/releases/download/desktop-v2.1.0/Paradev-arm64.dmg"
+    },
+    {
+      "date": "2026-12-28T18:43:16Z",
+      "appName": "TablePlus",
+      "slug": "tableplus/windows",
+      "platform": "windows",
+      "oldVersion": "27.6.0",
+      "newVersion": "27.6.2",
+      "installerUrl": "https://files.tableplus.com/windows/27.6.2/TablePlusSetup.exe"
+    },
+    {
+      "date": "2026-12-28T18:43:16Z",
+      "appName": "Grok Build",
+      "slug": "cursor/windows",
+      "platform": "windows",
+      "oldVersion": "3.36.4",
+      "newVersion": "3.36.16",
+      "installerUrl": "https://downloads.cursor.com/production/8e1f540a5e4b70ab51906d5d002d36fe642e5d47/win32/x64/system-setup/CursorSetup-x64-3.36.16.exe"
+    },
+    {
+      "date": "2026-12-28T18:43:16Z",
+      "appName": "Zoom Rooms",
+      "slug": "zoom-rooms/windows",
+      "platform": "windows",
+      "oldVersion": "7.2.7",
+      "newVersion": "7.3.0",
+      "installerUrl": "https://cdn.zoom.us/prod/7.3.0.8998/x64/zoomrooms-7.3.0.8998-x64.msi"
+    },
+    {
+      "date": "2026-12-28T18:43:16Z",
+      "appName": "Grok Build (ARM64)",
+      "slug": "cursor-arm64/windows",
+      "platform": "windows",
+      "oldVersion": "3.36.4",
+      "newVersion": "3.36.16",
+      "installerUrl": "https://downloads.cursor.com/production/8e1f540a5e4b70ab51906d5d002d36fe642e5d47/win32/arm64/system-setup/CursorSetup-arm64-3.36.16.exe"
+    },
+    {
+      "date": "2026-12-28T18:43:16Z",
+      "appName": "NetBird",
+      "slug": "netbird-app/windows",
+      "platform": "windows",
+      "oldVersion": "0.86.0",
+      "newVersion": "0.86.1",
+      "installerUrl": "https://github.com/netbirdio/netbird/releases/download/v0.86.1/netbird_installer_0.86.1_windows_amd64.msi"
+    },
+    {
+      "date": "2026-12-28T18:43:16Z",
+      "appName": "Clockify Desktop",
+      "slug": "clockify/windows",
+      "platform": "windows",
+      "oldVersion": "2.4.6",
+      "newVersion": "2.4.7",
+      "installerUrl": "https://clockify.me/downloads/clockify-setup.msi"
     }
   ]
 }
