@@ -2,33 +2,6 @@
   "changes": [
     {
       "date": "2026-12-15T10:41:14Z",
-      "appName": "Bambu Studio",
-      "slug": "bambu-studio/darwin",
-      "platform": "darwin",
-      "oldVersion": "02.09.02.62",
-      "newVersion": "02.09.02.65",
-      "installerUrl": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.65/Bambu_Studio_v02.09.02.65-20261207204539.dmg"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "Superhuman",
-      "slug": "superhuman/windows",
-      "platform": "windows",
-      "oldVersion": "1045.0.10",
-      "newVersion": "1045.0.12",
-      "installerUrl": "https://download.superhuman.com/native-update/Superhuman%20Setup%201045.0.12-latest.exe"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
-      "appName": "ChatGPT Desktop",
-      "slug": "chatgpt/darwin",
-      "platform": "darwin",
-      "oldVersion": "26.1209.41427",
-      "newVersion": "26.1212.21740",
-      "installerUrl": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1212.21740.zip"
-    },
-    {
-      "date": "2026-12-15T10:41:14Z",
       "appName": "Rocket.Chat",
       "slug": "rocket-chat/darwin",
       "platform": "darwin",
@@ -8999,6 +8972,33 @@
       "oldVersion": "2.4.6",
       "newVersion": "2.4.7",
       "installerUrl": "https://clockify.me/downloads/clockify-setup.msi"
+    },
+    {
+      "date": "2026-12-29T02:16:16Z",
+      "appName": "Claude",
+      "slug": "claude/darwin",
+      "platform": "darwin",
+      "oldVersion": "20.3155.1",
+      "newVersion": "20.3155.2",
+      "installerUrl": "https://downloads.claude.ai/releases/darwin/universal/20.3155.2/Claude-1847149e60d3b83cb48e04053a2fc80581d4eea5.zip"
+    },
+    {
+      "date": "2026-12-29T02:16:16Z",
+      "appName": "Claude",
+      "slug": "claude/windows",
+      "platform": "windows",
+      "oldVersion": "19.39161.7",
+      "newVersion": "20.3155.2",
+      "installerUrl": "https://downloads.claude.ai/releases/win32/x64/20.3155.2/Claude-1847149e60d3b83cb48e04053a2fc80581d4eea5.msix"
+    },
+    {
+      "date": "2026-12-29T02:16:16Z",
+      "appName": "Claude (ARM64)",
+      "slug": "claude-arm64/windows",
+      "platform": "windows",
+      "oldVersion": "19.39161.7",
+      "newVersion": "20.3155.2",
+      "installerUrl": "https://downloads.claude.ai/releases/win32/arm64/20.3155.2/Claude-1847149e60d3b83cb48e04053a2fc80581d4eea5.msix"
     }
   ]
 }
