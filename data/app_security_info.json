@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T18:39:19Z",
+  "lastUpdated": "2026-12-29T18:40:12Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -3359,14 +3359,14 @@
     {
       "slug": "creative-force-triad/windows",
       "name": "Creative Force Triad",
-      "version": "4.8.0",
-      "sha256": "2d68316939f7eb5ddaab3fef663a6d7d43b5d7746dd5828fa110b57afe9e8d8f",
+      "version": "4.9.0",
+      "sha256": "eede61bcb0b2cb176f135be2043d85ce484b4e130847fc75c5e308b7b712681b",
       "publisher": "CN=\"Creativeforce.io, Inc.\", O=\"Creativeforce.io, Inc.\", L=San Francisco, S=California, C=US",
-      "issuer": "CN=Microsoft ID Verified CS AOC CA 04, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000F458A49E0C32A22BD06E20000000F458A",
-      "thumbprint": "21D2FFF7EBDAA2BCED0B66BF1139657486FA6BF8",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A1A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-16T05:55:53Z"
+      "issuer": "CN=Microsoft ID Verified CS AOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "330010F99FA736361C08BD087300000010F99F",
+      "thumbprint": "7A018E126055C2B949D003B833E061180A98B8BD",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-29T18:39:26Z"
     },
     {
       "slug": "crest-browser/darwin",
@@ -3502,14 +3502,14 @@
     {
       "slug": "cursor-arm64/windows",
       "name": "Grok Build (ARM64)",
-      "version": "3.36.17",
-      "sha256": "b2cf2d8e98a860783a8baba4a955131daa0d9146298321334c98fdc28ed409db",
+      "version": "3.36.19",
+      "sha256": "58c5d7e5e72489b8363c8e3083878bf27a23ec78a2b5993b07ebde5991a67d0c",
       "publisher": "CN=\"Anysphere, Inc.\", O=\"Anysphere, Inc.\", L=San Francisco, S=California, C=US",
-      "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000EE3040E9FB096321108B50000000EE304",
-      "thumbprint": "A81BF5B2E5BB2E9989C25AE176EAE563A642AD9C",
+      "issuer": "CN=Microsoft ID Verified CS AOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "3300113076132AE4B1830A99B3000000113076",
+      "thumbprint": "73071EDD2CA4CD35F7C84F4E95CD46902B62DC0D",
       "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7800-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-29T10:53:10Z"
+      "lastUpdated": "2026-12-29T18:39:31Z"
     },
     {
       "slug": "cursor/darwin",
@@ -3524,14 +3524,14 @@
     {
       "slug": "cursor/windows",
       "name": "Grok Build",
-      "version": "3.36.17",
-      "sha256": "8f8f812caf2a6d3098f7d250420c52ca5b35e5e76944d0cf6da922c82e3cb87e",
+      "version": "3.36.19",
+      "sha256": "3ccd5b9ff1743f13fd269c5d447627eb0b3da79aad92716a529ad3e64ac00a73",
       "publisher": "CN=\"Anysphere, Inc.\", O=\"Anysphere, Inc.\", L=San Francisco, S=California, C=US",
-      "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
-      "serialNumber": "33000EE3040E9FB096321108B50000000EE304",
-      "thumbprint": "A81BF5B2E5BB2E9989C25AE176EAE563A642AD9C",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7800-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-29T10:53:15Z"
+      "issuer": "CN=Microsoft ID Verified CS AOC CA 03, O=Microsoft Corporation, C=US",
+      "serialNumber": "3300113076132AE4B1830A99B3000000113076",
+      "thumbprint": "73071EDD2CA4CD35F7C84F4E95CD46902B62DC0D",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-29T18:39:36Z"
     },
     {
       "slug": "cursorsense/darwin",
@@ -7695,9 +7695,9 @@
     {
       "slug": "ironpython/windows",
       "name": "IronPython 3",
-      "version": "3.4.2.1000",
+      "version": "3.4.3.1000",
       "sha256": "b2e32b3fa44b3a9a8fdfa906627355f6f48b4821929f9bce5ded2d07894361d4",
-      "lastUpdated": "2026-07-25T04:28:48Z"
+      "lastUpdated": "2026-12-29T18:39:46Z"
     },
     {
       "slug": "isobuster/windows",
@@ -14758,14 +14758,14 @@
     {
       "slug": "stellarium/windows",
       "name": "Stellarium",
-      "version": "26.3",
-      "sha256": "06d0444e02bca3ad9703e08a641270576c1df581088eb3e7549870887e039cd8",
+      "version": "26.4",
+      "sha256": "ee633d61b90e6f63ae70e851ae1d3e54ec14109501ef29c8f9d1ddeecca6023f",
       "publisher": "CN=SignPath Foundation, O=SignPath Foundation, L=Lewes, S=Delaware, C=US",
       "issuer": "CN=GlobalSign GCC R45 CodeSigning CA 2020, O=GlobalSign nv-sa, C=BE",
       "serialNumber": "17178EE6A8E9F644173E094B",
       "thumbprint": "F2B8C48C5EEA7658FB2D68CBEE056C7809D283E2",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-11T05:17:57Z"
+      "lastUpdated": "2026-12-29T18:40:04Z"
     },
     {
       "slug": "stillcolor/darwin",
