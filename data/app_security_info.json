@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T10:50:33Z",
+  "lastUpdated": "2026-12-29T10:53:38Z",
   "apps": [
     {
       "slug": "010-editor/darwin",
@@ -564,14 +564,14 @@
     {
       "slug": "airparrot/windows",
       "name": "AirParrot",
-      "version": "3.1.11",
-      "sha256": "07eaa416497679b4d754eb8da9076a0e84a078e2d10d25cbee706d6e4af66e3d",
+      "version": "3.1.12",
+      "sha256": "a97b5dd9c64969249d3bd6bb43f2a10aa0c64100beb07db676ec84e0623ced87",
       "publisher": "CN=Squirrels LLC, O=Squirrels LLC, L=North Canton, S=Ohio, C=US, SERIALNUMBER=2096335, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Ohio, OID.1.3.6.1.4.1.311.60.2.1.3=US",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "03DBC1229429B1BEC852772021F78873",
       "thumbprint": "6C7593B708A797C868257A7144A5AFB64B62736D",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-10-24T05:56:53Z"
+      "lastUpdated": "2026-12-29T10:51:00Z"
     },
     {
       "slug": "airserver/darwin",
@@ -2539,14 +2539,14 @@
     {
       "slug": "chatgpt-arm64/windows",
       "name": "ChatGPT Desktop (ARM64)",
-      "version": "26.1218.6710.0",
-      "sha256": "4009bdfc74261dde48973a1a1bf7bb5d04a10bee9fa86c462a6286859e5484db",
+      "version": "26.1218.14179.0",
+      "sha256": "eb99c9320c06798707ed5a8e2907d9c7f98effea852c9bbe1d180d00e69ec421",
       "publisher": "CN=50BDFD77-8903-4850-9FFE-6E8522F64D5B",
-      "issuer": "CN=Microsoft Marketplace CA G 023, OU=AOC, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "serialNumber": "33006062ECDC3D5CF82C76AD300001006062EC",
-      "thumbprint": "E7E1B3596C5EB224A24BD2F5A40BD27D6110FE5A",
-      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:8D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-24T06:16:36Z"
+      "issuer": "CN=Microsoft Marketplace CA G 022, OU=AOC, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "serialNumber": "33006010C50CAECBB281F2DDE00001006010C5",
+      "thumbprint": "076852CB2452E68DDDC1E9B39B9A9C412D1303BE",
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:3703-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-29T10:51:20Z"
     },
     {
       "slug": "chatgpt-atlas/darwin",
@@ -2571,14 +2571,14 @@
     {
       "slug": "chatgpt/windows",
       "name": "ChatGPT Desktop",
-      "version": "26.1218.6710.0",
-      "sha256": "d98ac5f5b85e76103f81706838c31a6efb944c6ae358f1cfad10b2970bbdf912",
+      "version": "26.1218.14179.0",
+      "sha256": "616b57398349bc3585363302bf6033517cb80a796fa4b2ee545b9415c12f2fd4",
       "publisher": "CN=50BDFD77-8903-4850-9FFE-6E8522F64D5B",
-      "issuer": "CN=Microsoft Marketplace CA G 024, OU=AOC, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "serialNumber": "33005EFF0215ADFE9971D45DF60001005EFF02",
-      "thumbprint": "43B00FFB115E96E14C3A4E7A9E2B2774E985CF08",
-      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:2D1A-05E0-D947, OU=Microsoft Ireland Operations Limited, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-24T06:16:55Z"
+      "issuer": "CN=Microsoft Marketplace CA G 022, OU=AOC, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "serialNumber": "33006010C6E7352DF70D72BC260001006010C6",
+      "thumbprint": "585F147161F9FE5CBB27DA5F5788DA2F4C035536",
+      "timestamp": "CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:E002-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-29T10:51:39Z"
     },
     {
       "slug": "chatwise/darwin",
@@ -3502,14 +3502,14 @@
     {
       "slug": "cursor-arm64/windows",
       "name": "Grok Build (ARM64)",
-      "version": "3.36.16",
-      "sha256": "ef2d4e66923591bb695f610167e2662942240f754fc3de9e700aeaea537be47f",
+      "version": "3.36.17",
+      "sha256": "b2cf2d8e98a860783a8baba4a955131daa0d9146298321334c98fdc28ed409db",
       "publisher": "CN=\"Anysphere, Inc.\", O=\"Anysphere, Inc.\", L=San Francisco, S=California, C=US",
       "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
       "serialNumber": "33000EE3040E9FB096321108B50000000EE304",
       "thumbprint": "A81BF5B2E5BB2E9989C25AE176EAE563A642AD9C",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-28T19:05:41Z"
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7800-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-29T10:53:10Z"
     },
     {
       "slug": "cursor/darwin",
@@ -3524,14 +3524,14 @@
     {
       "slug": "cursor/windows",
       "name": "Grok Build",
-      "version": "3.36.16",
-      "sha256": "1220f83ec55a3b704cfff64a606b6c07d87bc17aeba8e5d8489cd79df1d1b74c",
+      "version": "3.36.17",
+      "sha256": "8f8f812caf2a6d3098f7d250420c52ca5b35e5e76944d0cf6da922c82e3cb87e",
       "publisher": "CN=\"Anysphere, Inc.\", O=\"Anysphere, Inc.\", L=San Francisco, S=California, C=US",
       "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
       "serialNumber": "33000EE3040E9FB096321108B50000000EE304",
       "thumbprint": "A81BF5B2E5BB2E9989C25AE176EAE563A642AD9C",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-28T19:05:45Z"
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7800-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-29T10:53:15Z"
     },
     {
       "slug": "cursorsense/darwin",
@@ -4471,26 +4471,26 @@
     {
       "slug": "dotpeek/windows",
       "name": "dotPeek",
-      "version": "2026.3.2",
-      "sha256": "f7a41f71fb8e79760e8ab4e4b8915e3fab105b2434a65e731588f1ba3d11986a",
+      "version": "2026.3.2.1",
+      "sha256": "e8b8ba0147f3ac52db49450a639a8256c22238b0ac4e29124c7ac761f1d5ae32",
       "publisher": "CN=JetBrains s.r.o., O=JetBrains s.r.o., L=Prague, C=CZ, SERIALNUMBER=26502275, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=CZ",
       "issuer": "CN=DigiCert Trusted G4 Code Signing Europe RSA4096 SHA384 2023 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "083EA13884BDFFCE8E5D9D5CAD2EFBDE",
       "thumbprint": "8C1B506D0BD10A911D09FB7EDBCAB383F1CDAF20",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-18T09:16:16Z"
+      "lastUpdated": "2026-12-29T10:53:21Z"
     },
     {
       "slug": "dottrace/windows",
       "name": "dotTrace",
-      "version": "2026.3.2",
-      "sha256": "953f5c395ca83d1fdc69c8e7731ab6915c45b1d4e6aec5c60e3cf2c86b4a9efb",
+      "version": "2026.3.2.1",
+      "sha256": "3b9af0de4c365946df0a19f6a4f98695a4297699988c6fc62a6fdab13959556a",
       "publisher": "CN=JetBrains s.r.o., O=JetBrains s.r.o., L=Prague, C=CZ, SERIALNUMBER=26502275, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.3=CZ",
       "issuer": "CN=DigiCert Trusted G4 Code Signing Europe RSA4096 SHA384 2023 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "083EA13884BDFFCE8E5D9D5CAD2EFBDE",
       "thumbprint": "8C1B506D0BD10A911D09FB7EDBCAB383F1CDAF20",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-18T09:16:20Z"
+      "lastUpdated": "2026-12-29T10:53:24Z"
     },
     {
       "slug": "double-commander/windows",
@@ -6850,14 +6850,14 @@
     {
       "slug": "grok-bot/windows",
       "name": "Grok Bot",
-      "version": "1.15.1",
-      "sha256": "20ef5f96f8dd5e4093baf5b91729a103852467effac2f59a2c8253d2437ccb33",
+      "version": "1.16.0",
+      "sha256": "5f4df5e0957e488063640467fed819f42b239e15397a9acb5fde01d09d9324d8",
       "publisher": "CN=\"Anysphere, Inc.\", O=\"Anysphere, Inc.\", L=San Francisco, S=California, C=US",
-      "issuer": "CN=Microsoft ID Verified CS AOC CA 03, O=Microsoft Corporation, C=US",
-      "serialNumber": "3300108C370A88FF98F7C0A231000000108C37",
-      "thumbprint": "D3CD0EC5E86F3CF77B6D422D9F4829BDFAFD61AC",
-      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7A00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
-      "lastUpdated": "2026-12-25T00:18:45Z"
+      "issuer": "CN=Microsoft ID Verified CS EOC CA 04, O=Microsoft Corporation, C=US",
+      "serialNumber": "33000EE3040E9FB096321108B50000000EE304",
+      "thumbprint": "A81BF5B2E5BB2E9989C25AE176EAE563A642AD9C",
+      "timestamp": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7800-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "lastUpdated": "2026-12-29T10:53:28Z"
     },
     {
       "slug": "groove-omnidialer/darwin",
@@ -7512,14 +7512,14 @@
     {
       "slug": "imazing/windows",
       "name": "iMazing",
-      "version": "3.7.2.0",
-      "sha256": "a9b9dea33b315b0f6c5e25aa50c1723c4e69659f848b1be6fea7f5e6f220022c",
+      "version": "3.7.3.0",
+      "sha256": "382bcfd5541fefd66db29c4b46d5c075c12ca53f5035e6d560679f6a02288640",
       "publisher": "CN=DigiDNA Ltd, O=DigiDNA Ltd, L=Genève, C=CH, SERIALNUMBER=CHE-344.478.874, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Genève, OID.1.3.6.1.4.1.311.60.2.1.3=CH",
       "issuer": "CN=DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1, O=\"DigiCert, Inc.\", C=US",
       "serialNumber": "0867265F6FD4B94B80F837594A8BC2A4",
       "thumbprint": "6F8A48AC2E7C224FBB8231BC4F4C18DC03D1272E",
       "timestamp": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
-      "lastUpdated": "2026-12-23T05:28:13Z"
+      "lastUpdated": "2026-12-29T10:53:38Z"
     },
     {
       "slug": "imhex/darwin",
