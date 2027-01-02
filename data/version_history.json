@@ -2,105 +2,6 @@
   "changes": [
     {
       "date": "2026-12-16T15:56:06Z",
-      "appName": "Miro",
-      "slug": "miro/windows",
-      "platform": "windows",
-      "oldVersion": "0.11.213",
-      "newVersion": "0.11.215",
-      "installerUrl": "https://desktop.miro.com/platforms/win32-nsis-pu/Miro-setup.exe"
-    },
-    {
-      "date": "2026-12-16T15:56:06Z",
-      "appName": "Elgato Control Center",
-      "slug": "elgato-control-center/windows",
-      "platform": "windows",
-      "oldVersion": "1.9.1.878",
-      "newVersion": "1.9.2.905",
-      "installerUrl": "https://edge.elgato.com/egc/windows/eccw/1.9.2/Elgato.ControlCenter_1.9.2.905_x64.msi"
-    },
-    {
-      "date": "2026-12-16T15:56:06Z",
-      "appName": "Multitouch",
-      "slug": "multitouch/darwin",
-      "platform": "darwin",
-      "oldVersion": "2.2",
-      "newVersion": "2.4",
-      "installerUrl": "https://multitouch.app/downloads/multitouch2.4.dmg"
-    },
-    {
-      "date": "2026-12-16T15:56:06Z",
-      "appName": "Google Chrome",
-      "slug": "google-chrome/darwin",
-      "platform": "darwin",
-      "oldVersion": "159.0.8154.59",
-      "newVersion": "159.0.8154.108",
-      "installerUrl": "https://dl.google.com/dl/chrome/mac/universal/stable/gcem/GoogleChrome.pkg"
-    },
-    {
-      "date": "2026-12-16T15:56:06Z",
-      "appName": "Kdenlive",
-      "slug": "kdenlive/windows",
-      "platform": "windows",
-      "oldVersion": "26.08.3",
-      "newVersion": "26.12.0",
-      "installerUrl": "https://download.kde.org/stable/kdenlive/26.12/windows/kdenlive-26.12.0.exe"
-    },
-    {
-      "date": "2026-12-16T15:56:06Z",
-      "appName": "LibreWolf",
-      "slug": "librewolf/windows",
-      "platform": "windows",
-      "oldVersion": "162.0-1",
-      "newVersion": "162.0.1-1",
-      "installerUrl": "https://dl.librewolf.net/librewolf/162.0.1-1/librewolf-162.0.1-1-windows-x86_64-setup.exe"
-    },
-    {
-      "date": "2026-12-16T15:56:06Z",
-      "appName": "CPU-Z",
-      "slug": "cpu-z/windows",
-      "platform": "windows",
-      "oldVersion": "3.02",
-      "newVersion": "3.02.1",
-      "installerUrl": "https://download.cpuid.com/cpu-z/cpu-z_3.02.1-en.exe"
-    },
-    {
-      "date": "2026-12-16T15:56:06Z",
-      "appName": "Microsoft Azure Storage Explorer",
-      "slug": "microsoft-azure-storage-explorer/darwin",
-      "platform": "darwin",
-      "oldVersion": "1.47.1",
-      "newVersion": "1.48.0",
-      "installerUrl": "https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-darwin-arm64.zip"
-    },
-    {
-      "date": "2026-12-16T15:56:06Z",
-      "appName": "GitKraken",
-      "slug": "gitkraken/darwin",
-      "platform": "darwin",
-      "oldVersion": "12.7.1",
-      "newVersion": "12.8.0",
-      "installerUrl": "https://api.gitkraken.dev/releases/production/darwin/arm64/12.8.0/GitKraken-v12.8.0.zip"
-    },
-    {
-      "date": "2026-12-16T15:56:06Z",
-      "appName": "Galaxy Modeler",
-      "slug": "galaxy-modeler/windows",
-      "platform": "windows",
-      "oldVersion": "13.7.0",
-      "newVersion": "14.0.0",
-      "installerUrl": "https://www.datensen.com/downloads/Galaxy%20Modeler-14.0.0-x64.exe"
-    },
-    {
-      "date": "2026-12-16T15:56:06Z",
-      "appName": "New Relic Infrastructure Agent",
-      "slug": "new-relic-infrastructure-agent/windows",
-      "platform": "windows",
-      "oldVersion": "2.2.2",
-      "newVersion": "2.3.0",
-      "installerUrl": "https://download.newrelic.com/infrastructure_agent/windows/newrelic-infra.2.3.0.msi"
-    },
-    {
-      "date": "2026-12-16T15:56:06Z",
       "appName": "GLPI Agent",
       "slug": "glpi-agent/windows",
       "platform": "windows",
@@ -8999,6 +8900,105 @@
       "oldVersion": "9.21.0",
       "newVersion": "9.22.0",
       "installerUrl": "https://download.calibre-ebook.com/9.22.0/calibre-9.22.0.dmg"
+    },
+    {
+      "date": "2027-01-02T03:09:59Z",
+      "appName": "Grok Build",
+      "slug": "cursor/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.37.9",
+      "newVersion": "3.37.16",
+      "installerUrl": "https://downloads.cursor.com/production/b7b4243f6016b72ab537fdd4a5a646f1efb5997d/darwin/arm64/Cursor-darwin-arm64.zip"
+    },
+    {
+      "date": "2027-01-02T03:09:59Z",
+      "appName": "Versions",
+      "slug": "versions/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.0.5",
+      "newVersion": "3.0.6",
+      "installerUrl": "https://updates.versionsapp.com/v3/prod/Versions-3.0.6-3016.zip"
+    },
+    {
+      "date": "2027-01-02T03:09:59Z",
+      "appName": "Joplin",
+      "slug": "joplin/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.7.27",
+      "newVersion": "3.7.28",
+      "installerUrl": "https://github.com/laurent22/joplin/releases/download/v3.7.28/Joplin-3.7.28-arm64.DMG"
+    },
+    {
+      "date": "2027-01-02T03:09:59Z",
+      "appName": "MacPilot",
+      "slug": "macpilot/darwin",
+      "platform": "darwin",
+      "oldVersion": "18.2.6",
+      "newVersion": "18.2.9",
+      "installerUrl": "https://www.koingosw.com/products/macpilot/download/macpilot.dmg"
+    },
+    {
+      "date": "2027-01-02T03:09:59Z",
+      "appName": "Actual",
+      "slug": "actual/darwin",
+      "platform": "darwin",
+      "oldVersion": "26.12.0",
+      "newVersion": "27.1.0",
+      "installerUrl": "https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-mac-arm64.dmg"
+    },
+    {
+      "date": "2027-01-02T03:09:59Z",
+      "appName": "OnlySwitch",
+      "slug": "only-switch/darwin",
+      "platform": "darwin",
+      "oldVersion": "3.10.3",
+      "newVersion": "3.11.0",
+      "installerUrl": "https://github.com/jacklandrin/OnlySwitch/releases/download/release_3.11.0/OnlySwitch.dmg"
+    },
+    {
+      "date": "2027-01-02T03:09:59Z",
+      "appName": "WorkFlowy",
+      "slug": "workflowy/darwin",
+      "platform": "darwin",
+      "oldVersion": "4.3.2612241227",
+      "newVersion": "4.3.2612291407",
+      "installerUrl": "https://github.com/workflowy/desktop/releases/download/v4.3.2612291407/WorkFlowy.zip"
+    },
+    {
+      "date": "2027-01-02T03:09:59Z",
+      "appName": "coconutBattery",
+      "slug": "coconutbattery/darwin",
+      "platform": "darwin",
+      "oldVersion": "4.5.0",
+      "newVersion": "4.5.1",
+      "installerUrl": "https://www.coconut-flavour.com/downloads/coconutBattery_451_531.zip"
+    },
+    {
+      "date": "2027-01-02T03:09:59Z",
+      "appName": "Mellel",
+      "slug": "mellel/darwin",
+      "platform": "darwin",
+      "oldVersion": "6.8.1",
+      "newVersion": "6.8.2",
+      "installerUrl": "https://d1riogbqt3a9uw.cloudfront.net/mellel_68204.dmg"
+    },
+    {
+      "date": "2027-01-02T03:09:59Z",
+      "appName": "Hermes Agent",
+      "slug": "hermes-desktop/darwin",
+      "platform": "darwin",
+      "oldVersion": "1.1.2",
+      "newVersion": "1.1.3",
+      "installerUrl": "https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.1.3/HermesBundled-1.1.3-mac-arm64.dmg"
+    },
+    {
+      "date": "2027-01-02T03:09:59Z",
+      "appName": "VueScan",
+      "slug": "vuescan/darwin",
+      "platform": "darwin",
+      "oldVersion": "9.8.60",
+      "newVersion": "9.8.61",
+      "installerUrl": "https://www.hamrick.com/files/vuea6498.dmg"
     }
   ]
 }
